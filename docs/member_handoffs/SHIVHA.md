@@ -1,0 +1,17 @@
+# Shivha Handoff
+
+## WHAT I IMPLEMENTED
+
+Assigned ownership: Git-history mining.
+
+## FILES I ADDED/MODIFIED
+
+## HOW TO RUN IT
+
+## EXPERIMENT PERFORMED
+
+## RESULTS
+
+## KNOWN LIMITATIONS
+
+## NEXT VERSION CAN ASSUME

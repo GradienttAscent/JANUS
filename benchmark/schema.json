@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "JANUS Benchmark Case",
+  "type": "object",
+  "required": [
+    "case_id",
+    "repository",
+    "historical_commit",
+    "target_commit",
+    "file",
+    "symbol",
+    "historical_signature",
+    "target_signature",
+    "historical_snippet",
+    "evolution_type",
+    "api_changed",
+    "ground_truth_compatible",
+    "ground_truth_reason",
+    "source",
+    "commit_distance",
+    "metadata"
+  ],
+  "properties": {
+    "case_id": {"type": "string"},
+    "repository": {"type": "string"},
+    "historical_commit": {"type": "string"},
+    "target_commit": {"type": "string"},
+    "file": {"type": "string"},
+    "symbol": {"type": "string"},
+    "historical_signature": {"type": ["string", "null"]},
+    "target_signature": {"type": ["string", "null"]},
+    "historical_snippet": {"type": "string"},
+    "evolution_type": {"type": "string"},
+    "api_changed": {"type": "boolean"},
+    "ground_truth_compatible": {"type": "boolean", "description": "Primary label."},
+    "ground_truth_reason": {"type": "string"},
+    "source": {"enum": ["controlled", "real", "mined"]},
+    "commit_distance": {"type": "integer", "minimum": 0},
+    "metadata": {"type": "object"}
+  },
+  "additionalProperties": false
+}

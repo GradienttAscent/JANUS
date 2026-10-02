@@ -1,0 +1,1 @@
+"""Compatibility-aware scoring components."""
