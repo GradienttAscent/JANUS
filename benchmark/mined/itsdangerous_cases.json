@@ -1,0 +1,463 @@
+[
+  {
+    "case_id": "itsdangerous-0b6975b5-jsonwebsignatureserializer-01",
+    "repository": "itsdangerous",
+    "historical_commit": "f513b48dba9a5adb02380873f44f57d3d495e40f",
+    "target_commit": "0b6975b570cea81ff4dd7d5f78fe2052001663c6",
+    "file": "itsdangerous.py",
+    "symbol": "idmod.JSONWebSignatureSerializer",
+    "historical_signature": "class JSONWebSignatureSerializer:\n    def __init__(self, secret_key, salt=..., serializer=..., serializer_kwargs=..., signer=..., signer_kwargs=..., algorithm_name=..., media_type=...): ...",
+    "target_signature": "class JSONWebSignatureSerializer:\n    def __init__(self, secret_key, salt=..., serializer=..., serializer_kwargs=..., signer=..., signer_kwargs=..., algorithm_name=...): ...",
+    "historical_snippet": "idmod.JSONWebSignatureSerializer('secret')",
+    "evolution_type": "parameter_removed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "itsdangerous:f513b48dba9a5adb02380873f44f57d3d495e40f..0b6975b570cea81ff4dd7d5f78fe2052001663c6:itsdangerous.py#JSONWebSignatureSerializer",
+      "evolution_category": "parameter_removed",
+      "evolution_events": [
+        "PARAMETER_REMOVED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "JSONWebSignatureSerializer",
+      "symbol_kind": "constructor",
+      "defining_module": "itsdangerous",
+      "callee": "idmod.JSONWebSignatureSerializer",
+      "call_site_path": "tests.py",
+      "call_site_line": 272,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pallets/itsdangerous.git",
+      "mined_revision": "672971d66a2ef9f85151e53283113f33d642dabd",
+      "provenance": "itsdangerous@f513b48dba9a..0b6975b570ce"
+    }
+  },
+  {
+    "case_id": "itsdangerous-f513b48d-jsonwebsignatureserializer-01",
+    "repository": "itsdangerous",
+    "historical_commit": "ec69312709b42add477a6c00131c3d2155b2fe23",
+    "target_commit": "f513b48dba9a5adb02380873f44f57d3d495e40f",
+    "file": "itsdangerous.py",
+    "symbol": "idmod.JSONWebSignatureSerializer",
+    "historical_signature": "class JSONWebSignatureSerializer:\n    def __init__(self, secret_key, salt=..., serializer=..., serializer_kwargs=..., signer=..., signer_kwargs=..., algorithm_name=...): ...",
+    "target_signature": "class JSONWebSignatureSerializer:\n    def __init__(self, secret_key, salt=..., serializer=..., serializer_kwargs=..., signer=..., signer_kwargs=..., algorithm_name=..., media_type=...): ...",
+    "historical_snippet": "idmod.JSONWebSignatureSerializer('secret')",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "itsdangerous:ec69312709b42add477a6c00131c3d2155b2fe23..f513b48dba9a5adb02380873f44f57d3d495e40f:itsdangerous.py#JSONWebSignatureSerializer",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "JSONWebSignatureSerializer",
+      "symbol_kind": "constructor",
+      "defining_module": "itsdangerous",
+      "callee": "idmod.JSONWebSignatureSerializer",
+      "call_site_path": "tests.py",
+      "call_site_line": 258,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pallets/itsdangerous.git",
+      "mined_revision": "672971d66a2ef9f85151e53283113f33d642dabd",
+      "provenance": "itsdangerous@ec69312709b4..f513b48dba9a"
+    }
+  },
+  {
+    "case_id": "itsdangerous-a1f192ff-serializer-01",
+    "repository": "itsdangerous",
+    "historical_commit": "07cfb648bd407ec493d60c442222deb880dcc1a6",
+    "target_commit": "a1f192ff7946f07fc514f80f3647875d5c2d543b",
+    "file": "itsdangerous.py",
+    "symbol": "idmod.Serializer",
+    "historical_signature": "class Serializer:\n    def __init__(self, secret_key, salt=..., serializer=..., signer=..., signer_kwargs=..., serializer_kwargs=...): ...",
+    "target_signature": "class Serializer:\n    def __init__(self, secret_key, salt=..., serializer=..., serializer_kwargs=..., signer=..., signer_kwargs=...): ...",
+    "historical_snippet": "idmod.Serializer(secret_key)",
+    "evolution_type": "parameter_renamed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "itsdangerous:07cfb648bd407ec493d60c442222deb880dcc1a6..a1f192ff7946f07fc514f80f3647875d5c2d543b:itsdangerous.py#Serializer",
+      "evolution_category": "parameter_renamed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "Serializer",
+      "symbol_kind": "constructor",
+      "defining_module": "itsdangerous",
+      "callee": "idmod.Serializer",
+      "call_site_path": "tests.py",
+      "call_site_line": 150,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pallets/itsdangerous.git",
+      "mined_revision": "672971d66a2ef9f85151e53283113f33d642dabd",
+      "provenance": "itsdangerous@07cfb648bd40..a1f192ff7946"
+    }
+  },
+  {
+    "case_id": "itsdangerous-a1f192ff-jsonwebsignatureserializer-01",
+    "repository": "itsdangerous",
+    "historical_commit": "07cfb648bd407ec493d60c442222deb880dcc1a6",
+    "target_commit": "a1f192ff7946f07fc514f80f3647875d5c2d543b",
+    "file": "itsdangerous.py",
+    "symbol": "idmod.JSONWebSignatureSerializer",
+    "historical_signature": "class JSONWebSignatureSerializer:\n    def __init__(self, secret_key, salt=..., serializer=..., signer=..., signer_kwargs=..., serializer_kwargs=..., algorithm_name=...): ...",
+    "target_signature": "class JSONWebSignatureSerializer:\n    def __init__(self, secret_key, salt=..., serializer=..., serializer_kwargs=..., signer=..., signer_kwargs=..., algorithm_name=...): ...",
+    "historical_snippet": "idmod.JSONWebSignatureSerializer('secret')",
+    "evolution_type": "parameter_renamed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "itsdangerous:07cfb648bd407ec493d60c442222deb880dcc1a6..a1f192ff7946f07fc514f80f3647875d5c2d543b:itsdangerous.py#JSONWebSignatureSerializer",
+      "evolution_category": "parameter_renamed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "JSONWebSignatureSerializer",
+      "symbol_kind": "constructor",
+      "defining_module": "itsdangerous",
+      "callee": "idmod.JSONWebSignatureSerializer",
+      "call_site_path": "tests.py",
+      "call_site_line": 256,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pallets/itsdangerous.git",
+      "mined_revision": "672971d66a2ef9f85151e53283113f33d642dabd",
+      "provenance": "itsdangerous@07cfb648bd40..a1f192ff7946"
+    }
+  },
+  {
+    "case_id": "itsdangerous-07cfb648-serializer-01",
+    "repository": "itsdangerous",
+    "historical_commit": "3b531f1a25950953df6a200aa9d93cd23b936c11",
+    "target_commit": "07cfb648bd407ec493d60c442222deb880dcc1a6",
+    "file": "itsdangerous.py",
+    "symbol": "idmod.Serializer",
+    "historical_signature": "class Serializer:\n    def __init__(self, secret_key, salt=..., serializer=..., signer=..., signer_kwargs=...): ...",
+    "target_signature": "class Serializer:\n    def __init__(self, secret_key, salt=..., serializer=..., signer=..., signer_kwargs=..., serializer_kwargs=...): ...",
+    "historical_snippet": "idmod.Serializer(secret_key)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "itsdangerous:3b531f1a25950953df6a200aa9d93cd23b936c11..07cfb648bd407ec493d60c442222deb880dcc1a6:itsdangerous.py#Serializer",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "Serializer",
+      "symbol_kind": "constructor",
+      "defining_module": "itsdangerous",
+      "callee": "idmod.Serializer",
+      "call_site_path": "tests.py",
+      "call_site_line": 140,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pallets/itsdangerous.git",
+      "mined_revision": "672971d66a2ef9f85151e53283113f33d642dabd",
+      "provenance": "itsdangerous@3b531f1a2595..07cfb648bd40"
+    }
+  },
+  {
+    "case_id": "itsdangerous-07cfb648-jsonwebsignatureserializer-01",
+    "repository": "itsdangerous",
+    "historical_commit": "3b531f1a25950953df6a200aa9d93cd23b936c11",
+    "target_commit": "07cfb648bd407ec493d60c442222deb880dcc1a6",
+    "file": "itsdangerous.py",
+    "symbol": "idmod.JSONWebSignatureSerializer",
+    "historical_signature": "class JSONWebSignatureSerializer:\n    def __init__(self, secret_key, salt=..., serializer=..., signer=..., signer_kwargs=..., algorithm_name=...): ...",
+    "target_signature": "class JSONWebSignatureSerializer:\n    def __init__(self, secret_key, salt=..., serializer=..., signer=..., signer_kwargs=..., serializer_kwargs=..., algorithm_name=...): ...",
+    "historical_snippet": "idmod.JSONWebSignatureSerializer('secret')",
+    "evolution_type": "parameter_renamed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "itsdangerous:3b531f1a25950953df6a200aa9d93cd23b936c11..07cfb648bd407ec493d60c442222deb880dcc1a6:itsdangerous.py#JSONWebSignatureSerializer",
+      "evolution_category": "parameter_renamed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "JSONWebSignatureSerializer",
+      "symbol_kind": "constructor",
+      "defining_module": "itsdangerous",
+      "callee": "idmod.JSONWebSignatureSerializer",
+      "call_site_path": "tests.py",
+      "call_site_line": 246,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pallets/itsdangerous.git",
+      "mined_revision": "672971d66a2ef9f85151e53283113f33d642dabd",
+      "provenance": "itsdangerous@3b531f1a2595..07cfb648bd40"
+    }
+  },
+  {
+    "case_id": "itsdangerous-2397209e-bytes-to-int-01",
+    "repository": "itsdangerous",
+    "historical_commit": "10972c200b1d31e16c344d840acee913109f732b",
+    "target_commit": "2397209e4062f94944b0168e919f84de395ad171",
+    "file": "itsdangerous.py",
+    "symbol": "bytes_to_int",
+    "historical_signature": "def bytes_to_int(bytes): ...",
+    "target_signature": "def bytes_to_int(bytestr): ...",
+    "historical_snippet": "bytes_to_int(base64_decode(timestamp))",
+    "evolution_type": "parameter_renamed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "itsdangerous:10972c200b1d31e16c344d840acee913109f732b..2397209e4062f94944b0168e919f84de395ad171:itsdangerous.py#bytes_to_int",
+      "evolution_category": "parameter_renamed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "bytes_to_int",
+      "symbol_kind": "function",
+      "defining_module": "itsdangerous",
+      "callee": "bytes_to_int",
+      "call_site_path": "itsdangerous.py",
+      "call_site_line": 353,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pallets/itsdangerous.git",
+      "mined_revision": "672971d66a2ef9f85151e53283113f33d642dabd",
+      "provenance": "itsdangerous@10972c200b1d..2397209e4062"
+    }
+  },
+  {
+    "case_id": "itsdangerous-0030c0bd-signer-01",
+    "repository": "itsdangerous",
+    "historical_commit": "fb96906c9cd58a1631709ddc8027e8b46abd7016",
+    "target_commit": "0030c0bd9c05c8b02458ca2116dd9870c2e4d36b",
+    "file": "itsdangerous.py",
+    "symbol": "Signer",
+    "historical_signature": "class Signer:\n    def __init__(self, secret_key, salt=..., sep=...): ...",
+    "target_signature": "class Signer:\n    def __init__(self, secret_key, salt=..., sep=..., key_derivation=..., digest_method=...): ...",
+    "historical_snippet": "Signer(self.secret_key, self.salt)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "itsdangerous:fb96906c9cd58a1631709ddc8027e8b46abd7016..0030c0bd9c05c8b02458ca2116dd9870c2e4d36b:itsdangerous.py#Signer",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "Signer",
+      "symbol_kind": "constructor",
+      "defining_module": "itsdangerous",
+      "callee": "Signer",
+      "call_site_path": "itsdangerous.py",
+      "call_site_line": 239,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 2,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pallets/itsdangerous.git",
+      "mined_revision": "672971d66a2ef9f85151e53283113f33d642dabd",
+      "provenance": "itsdangerous@fb96906c9cd5..0030c0bd9c05"
+    }
+  },
+  {
+    "case_id": "itsdangerous-0030c0bd-serializer-01",
+    "repository": "itsdangerous",
+    "historical_commit": "fb96906c9cd58a1631709ddc8027e8b46abd7016",
+    "target_commit": "0030c0bd9c05c8b02458ca2116dd9870c2e4d36b",
+    "file": "itsdangerous.py",
+    "symbol": "idmod.Serializer",
+    "historical_signature": "class Serializer:\n    def __init__(self, secret_key, salt=..., serializer=...): ...",
+    "target_signature": "class Serializer:\n    def __init__(self, secret_key, salt=..., serializer=..., signer=..., signer_kwargs=...): ...",
+    "historical_snippet": "idmod.Serializer(secret_key)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "itsdangerous:fb96906c9cd58a1631709ddc8027e8b46abd7016..0030c0bd9c05c8b02458ca2116dd9870c2e4d36b:itsdangerous.py#Serializer",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "Serializer",
+      "symbol_kind": "constructor",
+      "defining_module": "itsdangerous",
+      "callee": "idmod.Serializer",
+      "call_site_path": "tests.py",
+      "call_site_line": 67,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pallets/itsdangerous.git",
+      "mined_revision": "672971d66a2ef9f85151e53283113f33d642dabd",
+      "provenance": "itsdangerous@fb96906c9cd5..0030c0bd9c05"
+    }
+  },
+  {
+    "case_id": "itsdangerous-f5a21581-serializer-01",
+    "repository": "itsdangerous",
+    "historical_commit": "6648bc08f22cc3092f3a4174f8d8fd735f4ee0f2",
+    "target_commit": "f5a21581cbf64d795a884e962a3f628bea924d68",
+    "file": "itsdangerous.py",
+    "symbol": "idmod.Serializer",
+    "historical_signature": "class Serializer:\n    def __init__(self, secret_key, salt=...): ...",
+    "target_signature": "class Serializer:\n    def __init__(self, secret_key, salt=..., serializer=...): ...",
+    "historical_snippet": "idmod.Serializer(secret_key)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "itsdangerous:6648bc08f22cc3092f3a4174f8d8fd735f4ee0f2..f5a21581cbf64d795a884e962a3f628bea924d68:itsdangerous.py#Serializer",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "Serializer",
+      "symbol_kind": "constructor",
+      "defining_module": "itsdangerous",
+      "callee": "idmod.Serializer",
+      "call_site_path": "tests.py",
+      "call_site_line": 57,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pallets/itsdangerous.git",
+      "mined_revision": "672971d66a2ef9f85151e53283113f33d642dabd",
+      "provenance": "itsdangerous@6648bc08f22c..f5a21581cbf6"
+    }
+  }
+]

@@ -1,0 +1,1338 @@
+[
+  {
+    "case_id": "dateutil-6f9422a0-main-01",
+    "repository": "dateutil",
+    "historical_commit": "27730189f3bdc8a386b73e0cc97ee64801090f68",
+    "target_commit": "6f9422a0bb398573eee9a81b47e4ac98abc17246",
+    "file": "updatezinfo.py",
+    "symbol": "main",
+    "historical_signature": "def main(): ...",
+    "target_signature": "def main(metadata_file): ...",
+    "historical_snippet": "main()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'metadata_file'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:27730189f3bdc8a386b73e0cc97ee64801090f68..6f9422a0bb398573eee9a81b47e4ac98abc17246:updatezinfo.py#main",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "main",
+      "symbol_kind": "function",
+      "defining_module": "updatezinfo",
+      "callee": "main",
+      "call_site_path": "updatezinfo.py",
+      "call_site_line": 55,
+      "call_site_count": 1,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 1,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'metadata_file'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@27730189f3bd..6f9422a0bb39"
+    }
+  },
+  {
+    "case_id": "dateutil-4f9e2352-timelex-01",
+    "repository": "dateutil",
+    "historical_commit": "1b678d4bf5983111367f5a2a1943d7d504ce11cf",
+    "target_commit": "4f9e2352ca9ad13618b11eceef1c1dc48777bb8f",
+    "file": "dateutil/parser/_parser.py",
+    "symbol": "_timelex",
+    "historical_signature": "class _timelex:\n    def __init__(self, instream, join_numeric_separated_by_comma=...): ...",
+    "target_signature": "class _timelex:\n    def __init__(self, instream): ...",
+    "historical_snippet": "_timelex('2014-03-03')",
+    "evolution_type": "parameter_removed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:1b678d4bf5983111367f5a2a1943d7d504ce11cf..4f9e2352ca9ad13618b11eceef1c1dc48777bb8f:dateutil/parser/_parser.py#_timelex",
+      "evolution_category": "parameter_removed",
+      "evolution_events": [
+        "PARAMETER_REMOVED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_timelex",
+      "symbol_kind": "constructor",
+      "defining_module": "dateutil.parser._parser",
+      "callee": "_timelex",
+      "call_site_path": "dateutil/test/test_internals.py",
+      "call_site_line": 60,
+      "call_site_count": 2,
+      "event_compatible_count": 2,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@1b678d4bf598..4f9e2352ca9a"
+    }
+  },
+  {
+    "case_id": "dateutil-4f9e2352-timelex-02",
+    "repository": "dateutil",
+    "historical_commit": "1b678d4bf5983111367f5a2a1943d7d504ce11cf",
+    "target_commit": "4f9e2352ca9ad13618b11eceef1c1dc48777bb8f",
+    "file": "dateutil/parser/_parser.py",
+    "symbol": "_timelex",
+    "historical_signature": "class _timelex:\n    def __init__(self, instream, join_numeric_separated_by_comma=...): ...",
+    "target_signature": "class _timelex:\n    def __init__(self, instream): ...",
+    "historical_snippet": "_timelex('2014-03-03')",
+    "evolution_type": "parameter_removed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:1b678d4bf5983111367f5a2a1943d7d504ce11cf..4f9e2352ca9ad13618b11eceef1c1dc48777bb8f:dateutil/parser/_parser.py#_timelex",
+      "evolution_category": "parameter_removed",
+      "evolution_events": [
+        "PARAMETER_REMOVED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_timelex",
+      "symbol_kind": "constructor",
+      "defining_module": "dateutil.parser._parser",
+      "callee": "_timelex",
+      "call_site_path": "dateutil/test/test_internals.py",
+      "call_site_line": 76,
+      "call_site_count": 2,
+      "event_compatible_count": 2,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@1b678d4bf598..4f9e2352ca9a"
+    }
+  },
+  {
+    "case_id": "dateutil-1b678d4b-timelex-01",
+    "repository": "dateutil",
+    "historical_commit": "04d9c2ea3e037a2952050549ae18f93a32a12fd9",
+    "target_commit": "1b678d4bf5983111367f5a2a1943d7d504ce11cf",
+    "file": "dateutil/parser/_parser.py",
+    "symbol": "_timelex",
+    "historical_signature": "class _timelex:\n    def __init__(self, instream): ...",
+    "target_signature": "class _timelex:\n    def __init__(self, instream, join_numeric_separated_by_comma=...): ...",
+    "historical_snippet": "_timelex('2014-03-03')",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:04d9c2ea3e037a2952050549ae18f93a32a12fd9..1b678d4bf5983111367f5a2a1943d7d504ce11cf:dateutil/parser/_parser.py#_timelex",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_timelex",
+      "symbol_kind": "constructor",
+      "defining_module": "dateutil.parser._parser",
+      "callee": "_timelex",
+      "call_site_path": "dateutil/test/test_internals.py",
+      "call_site_line": 60,
+      "call_site_count": 2,
+      "event_compatible_count": 2,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@04d9c2ea3e03..1b678d4bf598"
+    }
+  },
+  {
+    "case_id": "dateutil-1b678d4b-timelex-02",
+    "repository": "dateutil",
+    "historical_commit": "04d9c2ea3e037a2952050549ae18f93a32a12fd9",
+    "target_commit": "1b678d4bf5983111367f5a2a1943d7d504ce11cf",
+    "file": "dateutil/parser/_parser.py",
+    "symbol": "_timelex",
+    "historical_signature": "class _timelex:\n    def __init__(self, instream): ...",
+    "target_signature": "class _timelex:\n    def __init__(self, instream, join_numeric_separated_by_comma=...): ...",
+    "historical_snippet": "_timelex('2014-03-03')",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:04d9c2ea3e037a2952050549ae18f93a32a12fd9..1b678d4bf5983111367f5a2a1943d7d504ce11cf:dateutil/parser/_parser.py#_timelex",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_timelex",
+      "symbol_kind": "constructor",
+      "defining_module": "dateutil.parser._parser",
+      "callee": "_timelex",
+      "call_site_path": "dateutil/test/test_internals.py",
+      "call_site_line": 76,
+      "call_site_count": 2,
+      "event_compatible_count": 2,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@04d9c2ea3e03..1b678d4bf598"
+    }
+  },
+  {
+    "case_id": "dateutil-fcc61608-isoparser-01",
+    "repository": "dateutil",
+    "historical_commit": "5bf007f68a67c9fdcb0e4f0b668d4b39a7f70170",
+    "target_commit": "fcc616087952c41dc8f14370fd4f19072444397e",
+    "file": "dateutil/parser/isoparser.py",
+    "symbol": "isoparser",
+    "historical_signature": "class isoparser:\n    def __init__(self, sep=..., default_year=...): ...",
+    "target_signature": "class isoparser:\n    def __init__(self, sep=...): ...",
+    "historical_snippet": "isoparser()",
+    "evolution_type": "parameter_removed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:5bf007f68a67c9fdcb0e4f0b668d4b39a7f70170..fcc616087952c41dc8f14370fd4f19072444397e:dateutil/parser/isoparser.py#isoparser",
+      "evolution_category": "parameter_removed",
+      "evolution_events": [
+        "PARAMETER_REMOVED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "isoparser",
+      "symbol_kind": "constructor",
+      "defining_module": "dateutil.parser.isoparser",
+      "callee": "isoparser",
+      "call_site_path": "dateutil/parser/isoparser.py",
+      "call_site_line": 412,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@5bf007f68a67..fcc616087952"
+    }
+  },
+  {
+    "case_id": "dateutil-e077d05a-isoparser-01",
+    "repository": "dateutil",
+    "historical_commit": "f2261cf37c0bb01b8383d5e5eaef8a667b6642a5",
+    "target_commit": "e077d05ab640d97b0ca426e9142cb8d81dacaf2a",
+    "file": "dateutil/parser/isoparser.py",
+    "symbol": "Isoparser",
+    "historical_signature": "class Isoparser:\n    def __init__(self, sep=...): ...",
+    "target_signature": "class Isoparser:\n    def __init__(self, sep=..., default_year=...): ...",
+    "historical_snippet": "Isoparser()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:f2261cf37c0bb01b8383d5e5eaef8a667b6642a5..e077d05ab640d97b0ca426e9142cb8d81dacaf2a:dateutil/parser/isoparser.py#Isoparser",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "Isoparser",
+      "symbol_kind": "constructor",
+      "defining_module": "dateutil.parser.isoparser",
+      "callee": "Isoparser",
+      "call_site_path": "dateutil/parser/isoparser.py",
+      "call_site_line": 197,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@f2261cf37c0b..e077d05ab640"
+    }
+  },
+  {
+    "case_id": "dateutil-bfa44c77-ymd-01",
+    "repository": "dateutil",
+    "historical_commit": "64c6c85ded28dea8a617b91258aabf269d1ca34a",
+    "target_commit": "bfa44c7717367dcf5af17947d4894c239ff95638",
+    "file": "dateutil/parser/_parser.py",
+    "symbol": "_ymd",
+    "historical_signature": "class _ymd:\n    def __init__(self, tzstr, *args, **kwargs): ...",
+    "target_signature": "class _ymd:\n    def __init__(self, *args, **kwargs): ...",
+    "historical_snippet": "_ymd(timestr)",
+    "evolution_type": "parameter_removed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:64c6c85ded28dea8a617b91258aabf269d1ca34a..bfa44c7717367dcf5af17947d4894c239ff95638:dateutil/parser/_parser.py#_ymd",
+      "evolution_category": "parameter_removed",
+      "evolution_events": [
+        "PARAMETER_REMOVED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_ymd",
+      "symbol_kind": "constructor",
+      "defining_module": "dateutil.parser._parser",
+      "callee": "_ymd",
+      "call_site_path": "dateutil/parser/_parser.py",
+      "call_site_line": 728,
+      "call_site_count": 3,
+      "event_compatible_count": 3,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@64c6c85ded28..bfa44c771736"
+    }
+  },
+  {
+    "case_id": "dateutil-bfa44c77-ymd-02",
+    "repository": "dateutil",
+    "historical_commit": "64c6c85ded28dea8a617b91258aabf269d1ca34a",
+    "target_commit": "bfa44c7717367dcf5af17947d4894c239ff95638",
+    "file": "dateutil/parser/_parser.py",
+    "symbol": "_ymd",
+    "historical_signature": "class _ymd:\n    def __init__(self, tzstr, *args, **kwargs): ...",
+    "target_signature": "class _ymd:\n    def __init__(self, *args, **kwargs): ...",
+    "historical_snippet": "_ymd('foo bar 124 baz')",
+    "evolution_type": "parameter_removed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:64c6c85ded28dea8a617b91258aabf269d1ca34a..bfa44c7717367dcf5af17947d4894c239ff95638:dateutil/parser/_parser.py#_ymd",
+      "evolution_category": "parameter_removed",
+      "evolution_events": [
+        "PARAMETER_REMOVED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_ymd",
+      "symbol_kind": "constructor",
+      "defining_module": "dateutil.parser._parser",
+      "callee": "_ymd",
+      "call_site_path": "dateutil/test/test_internals.py",
+      "call_site_line": 19,
+      "call_site_count": 3,
+      "event_compatible_count": 3,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@64c6c85ded28..bfa44c771736"
+    }
+  },
+  {
+    "case_id": "dateutil-bfa44c77-ymd-03",
+    "repository": "dateutil",
+    "historical_commit": "64c6c85ded28dea8a617b91258aabf269d1ca34a",
+    "target_commit": "bfa44c7717367dcf5af17947d4894c239ff95638",
+    "file": "dateutil/parser/_parser.py",
+    "symbol": "_ymd",
+    "historical_signature": "class _ymd:\n    def __init__(self, tzstr, *args, **kwargs): ...",
+    "target_signature": "class _ymd:\n    def __init__(self, *args, **kwargs): ...",
+    "historical_snippet": "_ymd('foo bar 124 baz')",
+    "evolution_type": "parameter_removed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:64c6c85ded28dea8a617b91258aabf269d1ca34a..bfa44c7717367dcf5af17947d4894c239ff95638:dateutil/parser/_parser.py#_ymd",
+      "evolution_category": "parameter_removed",
+      "evolution_events": [
+        "PARAMETER_REMOVED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_ymd",
+      "symbol_kind": "constructor",
+      "defining_module": "dateutil.parser._parser",
+      "callee": "_ymd",
+      "call_site_path": "dateutil/test/test_internals.py",
+      "call_site_line": 39,
+      "call_site_count": 3,
+      "event_compatible_count": 3,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@64c6c85ded28..bfa44c771736"
+    }
+  },
+  {
+    "case_id": "dateutil-0686d8cc-parse-hms-01",
+    "repository": "dateutil",
+    "historical_commit": "123bcd2f95633862f9a2e86696e961467ae1a72c",
+    "target_commit": "0686d8cc52f3231086cf42214d2ec00848c1e0ee",
+    "file": "dateutil/parser.py",
+    "symbol": "_parse_hms",
+    "historical_signature": "def _parse_hms(i, l, info, res): ...",
+    "target_signature": "def _parse_hms(idx, tokens, info, hms_idx): ...",
+    "historical_snippet": "_parse_hms(i, l, info, res)",
+    "evolution_type": "parameter_renamed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:123bcd2f95633862f9a2e86696e961467ae1a72c..0686d8cc52f3231086cf42214d2ec00848c1e0ee:dateutil/parser.py#_parse_hms",
+      "evolution_category": "parameter_renamed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_parse_hms",
+      "symbol_kind": "function",
+      "defining_module": "dateutil.parser",
+      "callee": "_parse_hms",
+      "call_site_path": "dateutil/parser.py",
+      "call_site_line": 774,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 4,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@123bcd2f9563..0686d8cc52f3"
+    }
+  },
+  {
+    "case_id": "dateutil-b7de8ea6-weekday-01",
+    "repository": "dateutil",
+    "historical_commit": "1d0b15ca9dbbc7148aff61cfa6b7ed5cf2858031",
+    "target_commit": "b7de8ea612e6e0162ea72153a9cf4e2cff60a1b6",
+    "file": "dateutil/rrule.py",
+    "symbol": "weekday",
+    "historical_signature": "class weekday:\n    def __init__(self, weekday, n=...): ...",
+    "target_signature": "class weekday:\n    def __init__(self, wkday, n=...): ...",
+    "historical_snippet": "weekday(x)",
+    "evolution_type": "parameter_renamed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:1d0b15ca9dbbc7148aff61cfa6b7ed5cf2858031..b7de8ea612e6e0162ea72153a9cf4e2cff60a1b6:dateutil/rrule.py#weekday",
+      "evolution_category": "parameter_renamed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "weekday",
+      "symbol_kind": "constructor",
+      "defining_module": "dateutil.rrule",
+      "callee": "weekday",
+      "call_site_path": "dateutil/rrule.py",
+      "call_site_line": 93,
+      "call_site_count": 6,
+      "event_compatible_count": 5,
+      "event_incompatible_count": 1,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@1d0b15ca9dbb..b7de8ea612e6"
+    }
+  },
+  {
+    "case_id": "dateutil-b7de8ea6-weekday-02",
+    "repository": "dateutil",
+    "historical_commit": "1d0b15ca9dbbc7148aff61cfa6b7ed5cf2858031",
+    "target_commit": "b7de8ea612e6e0162ea72153a9cf4e2cff60a1b6",
+    "file": "dateutil/rrule.py",
+    "symbol": "weekday",
+    "historical_signature": "class weekday:\n    def __init__(self, weekday, n=...): ...",
+    "target_signature": "class weekday:\n    def __init__(self, wkday, n=...): ...",
+    "historical_snippet": "weekday(x)",
+    "evolution_type": "parameter_renamed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:1d0b15ca9dbbc7148aff61cfa6b7ed5cf2858031..b7de8ea612e6e0162ea72153a9cf4e2cff60a1b6:dateutil/rrule.py#weekday",
+      "evolution_category": "parameter_renamed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "weekday",
+      "symbol_kind": "constructor",
+      "defining_module": "dateutil.rrule",
+      "callee": "weekday",
+      "call_site_path": "dateutil/rrule.py",
+      "call_site_line": 603,
+      "call_site_count": 6,
+      "event_compatible_count": 5,
+      "event_incompatible_count": 1,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@1d0b15ca9dbb..b7de8ea612e6"
+    }
+  },
+  {
+    "case_id": "dateutil-b7de8ea6-weekday-03",
+    "repository": "dateutil",
+    "historical_commit": "1d0b15ca9dbbc7148aff61cfa6b7ed5cf2858031",
+    "target_commit": "b7de8ea612e6e0162ea72153a9cf4e2cff60a1b6",
+    "file": "dateutil/rrule.py",
+    "symbol": "weekday",
+    "historical_signature": "class weekday:\n    def __init__(self, weekday, n=...): ...",
+    "target_signature": "class weekday:\n    def __init__(self, wkday, n=...): ...",
+    "historical_snippet": "weekday(*x)",
+    "evolution_type": "parameter_renamed",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Variadic call expansions are unsupported in V1.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:1d0b15ca9dbbc7148aff61cfa6b7ed5cf2858031..b7de8ea612e6e0162ea72153a9cf4e2cff60a1b6:dateutil/rrule.py#weekday",
+      "evolution_category": "parameter_renamed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "weekday",
+      "symbol_kind": "constructor",
+      "defining_module": "dateutil.rrule",
+      "callee": "weekday",
+      "call_site_path": "dateutil/rrule.py",
+      "call_site_line": 609,
+      "call_site_count": 6,
+      "event_compatible_count": 5,
+      "event_incompatible_count": 1,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Variadic call expansions are unsupported in V1."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@1d0b15ca9dbb..b7de8ea612e6"
+    }
+  },
+  {
+    "case_id": "dateutil-b7de8ea6-weekday-04",
+    "repository": "dateutil",
+    "historical_commit": "1d0b15ca9dbbc7148aff61cfa6b7ed5cf2858031",
+    "target_commit": "b7de8ea612e6e0162ea72153a9cf4e2cff60a1b6",
+    "file": "dateutil/rrule.py",
+    "symbol": "weekday",
+    "historical_signature": "class weekday:\n    def __init__(self, weekday, n=...): ...",
+    "target_signature": "class weekday:\n    def __init__(self, wkday, n=...): ...",
+    "historical_snippet": "weekday(self._wkst)",
+    "evolution_type": "parameter_renamed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:1d0b15ca9dbbc7148aff61cfa6b7ed5cf2858031..b7de8ea612e6e0162ea72153a9cf4e2cff60a1b6:dateutil/rrule.py#weekday",
+      "evolution_category": "parameter_renamed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "weekday",
+      "symbol_kind": "constructor",
+      "defining_module": "dateutil.rrule",
+      "callee": "weekday",
+      "call_site_path": "dateutil/rrule.py",
+      "call_site_line": 710,
+      "call_site_count": 6,
+      "event_compatible_count": 5,
+      "event_incompatible_count": 1,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@1d0b15ca9dbb..b7de8ea612e6"
+    }
+  },
+  {
+    "case_id": "dateutil-b7de8ea6-weekday-05",
+    "repository": "dateutil",
+    "historical_commit": "1d0b15ca9dbbc7148aff61cfa6b7ed5cf2858031",
+    "target_commit": "b7de8ea612e6e0162ea72153a9cf4e2cff60a1b6",
+    "file": "dateutil/rrule.py",
+    "symbol": "weekday",
+    "historical_signature": "class weekday:\n    def __init__(self, weekday, n=...): ...",
+    "target_signature": "class weekday:\n    def __init__(self, wkday, n=...): ...",
+    "historical_snippet": "weekday(4, 3)",
+    "evolution_type": "parameter_renamed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:1d0b15ca9dbbc7148aff61cfa6b7ed5cf2858031..b7de8ea612e6e0162ea72153a9cf4e2cff60a1b6:dateutil/rrule.py#weekday",
+      "evolution_category": "parameter_renamed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "weekday",
+      "symbol_kind": "constructor",
+      "defining_module": "dateutil.rrule",
+      "callee": "weekday",
+      "call_site_path": "dateutil/test/test_rrule.py",
+      "call_site_line": 4654,
+      "call_site_count": 6,
+      "event_compatible_count": 5,
+      "event_incompatible_count": 1,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 2,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@1d0b15ca9dbb..b7de8ea612e6"
+    }
+  },
+  {
+    "case_id": "dateutil-b7de8ea6-weekday-06",
+    "repository": "dateutil",
+    "historical_commit": "1d0b15ca9dbbc7148aff61cfa6b7ed5cf2858031",
+    "target_commit": "b7de8ea612e6e0162ea72153a9cf4e2cff60a1b6",
+    "file": "dateutil/rrule.py",
+    "symbol": "weekday",
+    "historical_signature": "class weekday:\n    def __init__(self, weekday, n=...): ...",
+    "target_signature": "class weekday:\n    def __init__(self, wkday, n=...): ...",
+    "historical_snippet": "weekday(0, 1)",
+    "evolution_type": "parameter_renamed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:1d0b15ca9dbbc7148aff61cfa6b7ed5cf2858031..b7de8ea612e6e0162ea72153a9cf4e2cff60a1b6:dateutil/rrule.py#weekday",
+      "evolution_category": "parameter_renamed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "weekday",
+      "symbol_kind": "constructor",
+      "defining_module": "dateutil.rrule",
+      "callee": "weekday",
+      "call_site_path": "dateutil/test/test_rrule.py",
+      "call_site_line": 4650,
+      "call_site_count": 6,
+      "event_compatible_count": 5,
+      "event_incompatible_count": 1,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 2,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@1d0b15ca9dbb..b7de8ea612e6"
+    }
+  },
+  {
+    "case_id": "dateutil-c92cb00c-tzstr-01",
+    "repository": "dateutil",
+    "historical_commit": "e3c1c70d5f8897265ae3cc854052527f26cf8ea9",
+    "target_commit": "c92cb00c11702f82713cf0367cdf75d7d887d484",
+    "file": "dateutil/tz/tz.py",
+    "symbol": "tzstr",
+    "historical_signature": "class tzstr:\n    def __init__(self, s): ...",
+    "target_signature": "class tzstr:\n    def __init__(self, s, posix_offset=...): ...",
+    "historical_snippet": "tzstr(name)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:e3c1c70d5f8897265ae3cc854052527f26cf8ea9..c92cb00c11702f82713cf0367cdf75d7d887d484:dateutil/tz/tz.py#tzstr",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "tzstr",
+      "symbol_kind": "constructor",
+      "defining_module": "dateutil.tz.tz",
+      "callee": "tzstr",
+      "call_site_path": "dateutil/tz/tz.py",
+      "call_site_line": 1084,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@e3c1c70d5f88..c92cb00c1170"
+    }
+  },
+  {
+    "case_id": "dateutil-2719fabc-tzfile-01",
+    "repository": "dateutil",
+    "historical_commit": "3105b669f909cedca8a5f169c454b2ca7a7419f4",
+    "target_commit": "2719fabcd4b8f5dacb2946c746972e87f0587f75",
+    "file": "dateutil/tz/tz.py",
+    "symbol": "_tzfile",
+    "historical_signature": "class _tzfile:\n    def __init__(self, trans_list=..., trans_idx=..., ttinfo_list=..., ttinfo_std=..., ttinfo_dst=..., ttinfo_before=..., ttinfo_first=...): ...",
+    "target_signature": "class _tzfile:\n    def __init__(self, **kwargs): ...",
+    "historical_snippet": "_tzfile()",
+    "evolution_type": "parameter_removed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:3105b669f909cedca8a5f169c454b2ca7a7419f4..2719fabcd4b8f5dacb2946c746972e87f0587f75:dateutil/tz/tz.py#_tzfile",
+      "evolution_category": "parameter_removed",
+      "evolution_events": [
+        "PARAMETER_REMOVED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_tzfile",
+      "symbol_kind": "constructor",
+      "defining_module": "dateutil.tz.tz",
+      "callee": "_tzfile",
+      "call_site_path": "dateutil/tz/tz.py",
+      "call_site_line": 259,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@3105b669f909..2719fabcd4b8"
+    }
+  },
+  {
+    "case_id": "dateutil-1622e2b4-parserinfo-01",
+    "repository": "dateutil",
+    "historical_commit": "ad8c7447efc57dffb237db8239879b969889f2b7",
+    "target_commit": "1622e2b4c596a863928e4c37a353e0a1677d46f1",
+    "file": "dateutil/parser.py",
+    "symbol": "parserinfo",
+    "historical_signature": "class parserinfo:\n    def __init__(self, dayfirst=..., yearfirst=..., smart_defaults=...): ...",
+    "target_signature": "class parserinfo:\n    def __init__(self, dayfirst=..., yearfirst=...): ...",
+    "historical_snippet": "parserinfo()",
+    "evolution_type": "parameter_removed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:ad8c7447efc57dffb237db8239879b969889f2b7..1622e2b4c596a863928e4c37a353e0a1677d46f1:dateutil/parser.py#parserinfo",
+      "evolution_category": "parameter_removed",
+      "evolution_events": [
+        "PARAMETER_REMOVED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "parserinfo",
+      "symbol_kind": "constructor",
+      "defining_module": "dateutil.parser",
+      "callee": "parserinfo",
+      "call_site_path": "dateutil/parser.py",
+      "call_site_line": 495,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@ad8c7447efc5..1622e2b4c596"
+    }
+  },
+  {
+    "case_id": "dateutil-4704a151-ymd-01",
+    "repository": "dateutil",
+    "historical_commit": "fc6962540e2ca256eafe25778c13425c8f3bbd2e",
+    "target_commit": "4704a151ade5e5c0ad262e2e34bfd6506e7e4419",
+    "file": "dateutil/parser.py",
+    "symbol": "_ymd",
+    "historical_signature": "class _ymd:\n    def __init__(self, *args, **kwargs): ...",
+    "target_signature": "class _ymd:\n    def __init__(self, tzstr, *args, **kwargs): ...",
+    "historical_snippet": "_ymd()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'tzstr'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:fc6962540e2ca256eafe25778c13425c8f3bbd2e..4704a151ade5e5c0ad262e2e34bfd6506e7e4419:dateutil/parser.py#_ymd",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_ymd",
+      "symbol_kind": "constructor",
+      "defining_module": "dateutil.parser",
+      "callee": "_ymd",
+      "call_site_path": "dateutil/parser.py",
+      "call_site_line": 761,
+      "call_site_count": 1,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 1,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'tzstr'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@fc6962540e2c..4704a151ade5"
+    }
+  },
+  {
+    "case_id": "dateutil-a0e8518a-rebuild-01",
+    "repository": "dateutil",
+    "historical_commit": "f7a1d4efa774ef3408b77c4dfd467c5225c3c4b6",
+    "target_commit": "a0e8518a203c71e549439772630e9e26d4bc0614",
+    "file": "dateutil/zoneinfo/__init__.py",
+    "symbol": "rebuild",
+    "historical_signature": "def rebuild(filename, tag=..., format=..., zonegroups=...): ...",
+    "target_signature": "def rebuild(filename, tag=..., format=..., zonegroups=..., metadata=...): ...",
+    "historical_snippet": "rebuild(metadata['tzdata_file'], zonegroups=metadata['zonegroups'])",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:f7a1d4efa774ef3408b77c4dfd467c5225c3c4b6..a0e8518a203c71e549439772630e9e26d4bc0614:dateutil/zoneinfo/__init__.py#rebuild",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "rebuild",
+      "symbol_kind": "function",
+      "defining_module": "dateutil.zoneinfo",
+      "callee": "rebuild",
+      "call_site_path": "updatezinfo.py",
+      "call_site_line": 29,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": [
+          "zonegroups"
+        ]
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@f7a1d4efa774..a0e8518a203c"
+    }
+  },
+  {
+    "case_id": "dateutil-1652d81f-parserinfo-01",
+    "repository": "dateutil",
+    "historical_commit": "29876e42884625ccdbac8aa3ec6c82e814b36036",
+    "target_commit": "1652d81f0d982f9f73aea4082c15584b22bacf36",
+    "file": "dateutil/parser.py",
+    "symbol": "parserinfo",
+    "historical_signature": "class parserinfo:\n    def __init__(self, dayfirst=..., yearfirst=...): ...",
+    "target_signature": "class parserinfo:\n    def __init__(self, dayfirst=..., yearfirst=..., smart_defaults=...): ...",
+    "historical_snippet": "parserinfo()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:29876e42884625ccdbac8aa3ec6c82e814b36036..1652d81f0d982f9f73aea4082c15584b22bacf36:dateutil/parser.py#parserinfo",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "parserinfo",
+      "symbol_kind": "constructor",
+      "defining_module": "dateutil.parser",
+      "callee": "parserinfo",
+      "call_site_path": "dateutil/parser.py",
+      "call_site_line": 341,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@29876e428846..1652d81f0d98"
+    }
+  },
+  {
+    "case_id": "dateutil-b759afd4-zoneinfofile-01",
+    "repository": "dateutil",
+    "historical_commit": "549dcc81b57d7a6469dab6f771a152633977f894",
+    "target_commit": "b759afd4f3a17ab9b3d9107f5d9cce350da51bee",
+    "file": "dateutil/zoneinfo/__init__.py",
+    "symbol": "ZoneInfoFile",
+    "historical_signature": "class ZoneInfoFile:\n    def __init__(self, zonefile=...): ...",
+    "target_signature": "class ZoneInfoFile:\n    def __init__(self, zonefile_stream=...): ...",
+    "historical_snippet": "ZoneInfoFile(getzoneinfofile())",
+    "evolution_type": "parameter_renamed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:549dcc81b57d7a6469dab6f771a152633977f894..b759afd4f3a17ab9b3d9107f5d9cce350da51bee:dateutil/zoneinfo/__init__.py#ZoneInfoFile",
+      "evolution_category": "parameter_renamed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "ZoneInfoFile",
+      "symbol_kind": "constructor",
+      "defining_module": "dateutil.zoneinfo",
+      "callee": "ZoneInfoFile",
+      "call_site_path": "dateutil/zoneinfo/__init__.py",
+      "call_site_line": 38,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@549dcc81b57d..b759afd4f3a1"
+    }
+  },
+  {
+    "case_id": "dateutil-549dcc81-tzfile-01",
+    "repository": "dateutil",
+    "historical_commit": "61118923218429fffed2146997d8162fe3fee4d0",
+    "target_commit": "549dcc81b57d7a6469dab6f771a152633977f894",
+    "file": "dateutil/tz.py",
+    "symbol": "tzfile",
+    "historical_signature": "class tzfile:\n    def __init__(self, fileobj): ...",
+    "target_signature": "class tzfile:\n    def __init__(self, fileobj, filename=...): ...",
+    "historical_snippet": "tzfile(name)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:61118923218429fffed2146997d8162fe3fee4d0..549dcc81b57d7a6469dab6f771a152633977f894:dateutil/tz.py#tzfile",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "tzfile",
+      "symbol_kind": "constructor",
+      "defining_module": "dateutil.tz",
+      "callee": "tzfile",
+      "call_site_path": "dateutil/tz.py",
+      "call_site_line": 917,
+      "call_site_count": 4,
+      "event_compatible_count": 4,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@611189232184..549dcc81b57d"
+    }
+  },
+  {
+    "case_id": "dateutil-549dcc81-tzfile-02",
+    "repository": "dateutil",
+    "historical_commit": "61118923218429fffed2146997d8162fe3fee4d0",
+    "target_commit": "549dcc81b57d7a6469dab6f771a152633977f894",
+    "file": "dateutil/tz.py",
+    "symbol": "tzfile",
+    "historical_signature": "class tzfile:\n    def __init__(self, fileobj): ...",
+    "target_signature": "class tzfile:\n    def __init__(self, fileobj, filename=...): ...",
+    "historical_snippet": "tzfile(filepath)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:61118923218429fffed2146997d8162fe3fee4d0..549dcc81b57d7a6469dab6f771a152633977f894:dateutil/tz.py#tzfile",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "tzfile",
+      "symbol_kind": "constructor",
+      "defining_module": "dateutil.tz",
+      "callee": "tzfile",
+      "call_site_path": "dateutil/tz.py",
+      "call_site_line": 906,
+      "call_site_count": 4,
+      "event_compatible_count": 4,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@611189232184..549dcc81b57d"
+    }
+  },
+  {
+    "case_id": "dateutil-549dcc81-tzfile-03",
+    "repository": "dateutil",
+    "historical_commit": "61118923218429fffed2146997d8162fe3fee4d0",
+    "target_commit": "549dcc81b57d7a6469dab6f771a152633977f894",
+    "file": "dateutil/tz.py",
+    "symbol": "tzfile",
+    "historical_signature": "class tzfile:\n    def __init__(self, fileobj): ...",
+    "target_signature": "class tzfile:\n    def __init__(self, fileobj, filename=...): ...",
+    "historical_snippet": "tzfile(filepath)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:61118923218429fffed2146997d8162fe3fee4d0..549dcc81b57d7a6469dab6f771a152633977f894:dateutil/tz.py#tzfile",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "tzfile",
+      "symbol_kind": "constructor",
+      "defining_module": "dateutil.tz",
+      "callee": "tzfile",
+      "call_site_path": "dateutil/tz.py",
+      "call_site_line": 928,
+      "call_site_count": 4,
+      "event_compatible_count": 4,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@611189232184..549dcc81b57d"
+    }
+  },
+  {
+    "case_id": "dateutil-549dcc81-tzfile-04",
+    "repository": "dateutil",
+    "historical_commit": "61118923218429fffed2146997d8162fe3fee4d0",
+    "target_commit": "549dcc81b57d7a6469dab6f771a152633977f894",
+    "file": "dateutil/tz.py",
+    "symbol": "tzfile",
+    "historical_signature": "class tzfile:\n    def __init__(self, fileobj): ...",
+    "target_signature": "class tzfile:\n    def __init__(self, fileobj, filename=...): ...",
+    "historical_snippet": "tzfile(tf.extractfile(zf))",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:61118923218429fffed2146997d8162fe3fee4d0..549dcc81b57d7a6469dab6f771a152633977f894:dateutil/tz.py#tzfile",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "tzfile",
+      "symbol_kind": "constructor",
+      "defining_module": "dateutil.tz",
+      "callee": "tzfile",
+      "call_site_path": "dateutil/zoneinfo/__init__.py",
+      "call_site_line": 29,
+      "call_site_count": 4,
+      "event_compatible_count": 4,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@611189232184..549dcc81b57d"
+    }
+  },
+  {
+    "case_id": "dateutil-61118923-rebuild-01",
+    "repository": "dateutil",
+    "historical_commit": "4f81f55a6e123c5f079d5a5eeb6a6ea1f58fe644",
+    "target_commit": "61118923218429fffed2146997d8162fe3fee4d0",
+    "file": "dateutil/zoneinfo/__init__.py",
+    "symbol": "rebuild",
+    "historical_signature": "def rebuild(filename, tag=..., format=...): ...",
+    "target_signature": "def rebuild(filename, tag=..., format=..., zonegroups=...): ...",
+    "historical_snippet": "rebuild(TZFILE, TZTAG)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "dateutil:4f81f55a6e123c5f079d5a5eeb6a6ea1f58fe644..61118923218429fffed2146997d8162fe3fee4d0:dateutil/zoneinfo/__init__.py#rebuild",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "rebuild",
+      "symbol_kind": "function",
+      "defining_module": "dateutil.zoneinfo",
+      "callee": "rebuild",
+      "call_site_path": "updatezinfo.py",
+      "call_site_line": 28,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 2,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/dateutil/dateutil.git",
+      "mined_revision": "2642afacc33fb839c404b75b230fff58b79793f2",
+      "provenance": "dateutil@4f81f55a6e12..611189232184"
+    }
+  }
+]

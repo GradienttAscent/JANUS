@@ -1,0 +1,4069 @@
+[
+  {
+    "case_id": "packaging-58c6cd70-rich-specifier-sets-01",
+    "repository": "packaging",
+    "historical_commit": "09cd322453d90bc234d08c8e32e1fb6a41786ee7",
+    "target_commit": "58c6cd700bdfd33cb3ebfbb9ad5d8cfde4e82f08",
+    "file": "tests/property/strategies.py",
+    "symbol": "rich_specifier_sets",
+    "historical_signature": "def rich_specifier_sets(draw, *, include_arbitrary=...): ...",
+    "target_signature": "def rich_specifier_sets(draw, *, include_arbitrary=..., vary_prereleases=...): ...",
+    "historical_snippet": "rich_specifier_sets()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'draw'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:09cd322453d90bc234d08c8e32e1fb6a41786ee7..58c6cd700bdfd33cb3ebfbb9ad5d8cfde4e82f08:tests/property/strategies.py#rich_specifier_sets",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "rich_specifier_sets",
+      "symbol_kind": "function",
+      "defining_module": "tests.property.strategies",
+      "callee": "rich_specifier_sets",
+      "call_site_path": "tests/property/test_ranges_cross_epoch.py",
+      "call_site_line": 57,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'draw'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@09cd322453d9..58c6cd700bdf"
+    }
+  },
+  {
+    "case_id": "packaging-58c6cd70-rich-specifier-sets-02",
+    "repository": "packaging",
+    "historical_commit": "09cd322453d90bc234d08c8e32e1fb6a41786ee7",
+    "target_commit": "58c6cd700bdfd33cb3ebfbb9ad5d8cfde4e82f08",
+    "file": "tests/property/strategies.py",
+    "symbol": "rich_specifier_sets",
+    "historical_signature": "def rich_specifier_sets(draw, *, include_arbitrary=...): ...",
+    "target_signature": "def rich_specifier_sets(draw, *, include_arbitrary=..., vary_prereleases=...): ...",
+    "historical_snippet": "rich_specifier_sets()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'draw'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:09cd322453d90bc234d08c8e32e1fb6a41786ee7..58c6cd700bdfd33cb3ebfbb9ad5d8cfde4e82f08:tests/property/strategies.py#rich_specifier_sets",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "rich_specifier_sets",
+      "symbol_kind": "function",
+      "defining_module": "tests.property.strategies",
+      "callee": "rich_specifier_sets",
+      "call_site_path": "tests/property/test_ranges_cross_epoch.py",
+      "call_site_line": 57,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'draw'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@09cd322453d9..58c6cd700bdf"
+    }
+  },
+  {
+    "case_id": "packaging-58c6cd70-rich-specifier-sets-03",
+    "repository": "packaging",
+    "historical_commit": "09cd322453d90bc234d08c8e32e1fb6a41786ee7",
+    "target_commit": "58c6cd700bdfd33cb3ebfbb9ad5d8cfde4e82f08",
+    "file": "tests/property/strategies.py",
+    "symbol": "rich_specifier_sets",
+    "historical_signature": "def rich_specifier_sets(draw, *, include_arbitrary=...): ...",
+    "target_signature": "def rich_specifier_sets(draw, *, include_arbitrary=..., vary_prereleases=...): ...",
+    "historical_snippet": "rich_specifier_sets()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'draw'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:09cd322453d90bc234d08c8e32e1fb6a41786ee7..58c6cd700bdfd33cb3ebfbb9ad5d8cfde4e82f08:tests/property/strategies.py#rich_specifier_sets",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "rich_specifier_sets",
+      "symbol_kind": "function",
+      "defining_module": "tests.property.strategies",
+      "callee": "rich_specifier_sets",
+      "call_site_path": "tests/property/test_ranges_cross_epoch.py",
+      "call_site_line": 71,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'draw'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@09cd322453d9..58c6cd700bdf"
+    }
+  },
+  {
+    "case_id": "packaging-58c6cd70-rich-specifier-sets-04",
+    "repository": "packaging",
+    "historical_commit": "09cd322453d90bc234d08c8e32e1fb6a41786ee7",
+    "target_commit": "58c6cd700bdfd33cb3ebfbb9ad5d8cfde4e82f08",
+    "file": "tests/property/strategies.py",
+    "symbol": "rich_specifier_sets",
+    "historical_signature": "def rich_specifier_sets(draw, *, include_arbitrary=...): ...",
+    "target_signature": "def rich_specifier_sets(draw, *, include_arbitrary=..., vary_prereleases=...): ...",
+    "historical_snippet": "rich_specifier_sets()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'draw'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:09cd322453d90bc234d08c8e32e1fb6a41786ee7..58c6cd700bdfd33cb3ebfbb9ad5d8cfde4e82f08:tests/property/strategies.py#rich_specifier_sets",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "rich_specifier_sets",
+      "symbol_kind": "function",
+      "defining_module": "tests.property.strategies",
+      "callee": "rich_specifier_sets",
+      "call_site_path": "tests/property/test_ranges_cross_epoch.py",
+      "call_site_line": 72,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'draw'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@09cd322453d9..58c6cd700bdf"
+    }
+  },
+  {
+    "case_id": "packaging-58c6cd70-rich-specifier-sets-05",
+    "repository": "packaging",
+    "historical_commit": "09cd322453d90bc234d08c8e32e1fb6a41786ee7",
+    "target_commit": "58c6cd700bdfd33cb3ebfbb9ad5d8cfde4e82f08",
+    "file": "tests/property/strategies.py",
+    "symbol": "rich_specifier_sets",
+    "historical_signature": "def rich_specifier_sets(draw, *, include_arbitrary=...): ...",
+    "target_signature": "def rich_specifier_sets(draw, *, include_arbitrary=..., vary_prereleases=...): ...",
+    "historical_snippet": "rich_specifier_sets()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'draw'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:09cd322453d90bc234d08c8e32e1fb6a41786ee7..58c6cd700bdfd33cb3ebfbb9ad5d8cfde4e82f08:tests/property/strategies.py#rich_specifier_sets",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "rich_specifier_sets",
+      "symbol_kind": "function",
+      "defining_module": "tests.property.strategies",
+      "callee": "rich_specifier_sets",
+      "call_site_path": "tests/property/test_ranges_pep440_extended.py",
+      "call_site_line": 83,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'draw'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@09cd322453d9..58c6cd700bdf"
+    }
+  },
+  {
+    "case_id": "packaging-58c6cd70-rich-specifier-sets-06",
+    "repository": "packaging",
+    "historical_commit": "09cd322453d90bc234d08c8e32e1fb6a41786ee7",
+    "target_commit": "58c6cd700bdfd33cb3ebfbb9ad5d8cfde4e82f08",
+    "file": "tests/property/strategies.py",
+    "symbol": "rich_specifier_sets",
+    "historical_signature": "def rich_specifier_sets(draw, *, include_arbitrary=...): ...",
+    "target_signature": "def rich_specifier_sets(draw, *, include_arbitrary=..., vary_prereleases=...): ...",
+    "historical_snippet": "rich_specifier_sets()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'draw'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:09cd322453d90bc234d08c8e32e1fb6a41786ee7..58c6cd700bdfd33cb3ebfbb9ad5d8cfde4e82f08:tests/property/strategies.py#rich_specifier_sets",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "rich_specifier_sets",
+      "symbol_kind": "function",
+      "defining_module": "tests.property.strategies",
+      "callee": "rich_specifier_sets",
+      "call_site_path": "tests/property/test_ranges_pep440_extended.py",
+      "call_site_line": 95,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'draw'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@09cd322453d9..58c6cd700bdf"
+    }
+  },
+  {
+    "case_id": "packaging-58c6cd70-rich-specifier-sets-07",
+    "repository": "packaging",
+    "historical_commit": "09cd322453d90bc234d08c8e32e1fb6a41786ee7",
+    "target_commit": "58c6cd700bdfd33cb3ebfbb9ad5d8cfde4e82f08",
+    "file": "tests/property/strategies.py",
+    "symbol": "rich_specifier_sets",
+    "historical_signature": "def rich_specifier_sets(draw, *, include_arbitrary=...): ...",
+    "target_signature": "def rich_specifier_sets(draw, *, include_arbitrary=..., vary_prereleases=...): ...",
+    "historical_snippet": "rich_specifier_sets()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'draw'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:09cd322453d90bc234d08c8e32e1fb6a41786ee7..58c6cd700bdfd33cb3ebfbb9ad5d8cfde4e82f08:tests/property/strategies.py#rich_specifier_sets",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "rich_specifier_sets",
+      "symbol_kind": "function",
+      "defining_module": "tests.property.strategies",
+      "callee": "rich_specifier_sets",
+      "call_site_path": "tests/property/test_ranges_pep440_extended.py",
+      "call_site_line": 104,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'draw'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@09cd322453d9..58c6cd700bdf"
+    }
+  },
+  {
+    "case_id": "packaging-58c6cd70-rich-specifier-sets-08",
+    "repository": "packaging",
+    "historical_commit": "09cd322453d90bc234d08c8e32e1fb6a41786ee7",
+    "target_commit": "58c6cd700bdfd33cb3ebfbb9ad5d8cfde4e82f08",
+    "file": "tests/property/strategies.py",
+    "symbol": "rich_specifier_sets",
+    "historical_signature": "def rich_specifier_sets(draw, *, include_arbitrary=...): ...",
+    "target_signature": "def rich_specifier_sets(draw, *, include_arbitrary=..., vary_prereleases=...): ...",
+    "historical_snippet": "rich_specifier_sets()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'draw'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:09cd322453d90bc234d08c8e32e1fb6a41786ee7..58c6cd700bdfd33cb3ebfbb9ad5d8cfde4e82f08:tests/property/strategies.py#rich_specifier_sets",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "rich_specifier_sets",
+      "symbol_kind": "function",
+      "defining_module": "tests.property.strategies",
+      "callee": "rich_specifier_sets",
+      "call_site_path": "tests/property/test_ranges_pep440_extended.py",
+      "call_site_line": 104,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'draw'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@09cd322453d9..58c6cd700bdf"
+    }
+  },
+  {
+    "case_id": "packaging-c411a96f-filter-by-ranges-01",
+    "repository": "packaging",
+    "historical_commit": "9377ef40591513b0de635a9607491f32daf6d13f",
+    "target_commit": "c411a96fea8dd0091db7044c52d26bfb2e70cfa8",
+    "file": "src/packaging/_ranges.py",
+    "symbol": "filter_by_ranges",
+    "historical_signature": "def filter_by_ranges(ranges, iterable, key, prereleases): ...",
+    "target_signature": "def filter_by_ranges(ranges, iterable, key, prereleases, region=...): ...",
+    "historical_snippet": "filter_by_ranges(self._bounds, iterable, key, prereleases)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:9377ef40591513b0de635a9607491f32daf6d13f..c411a96fea8dd0091db7044c52d26bfb2e70cfa8:src/packaging/_ranges.py#filter_by_ranges",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "filter_by_ranges",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging._ranges",
+      "callee": "filter_by_ranges",
+      "call_site_path": "src/packaging/ranges.py",
+      "call_site_line": 891,
+      "call_site_count": 3,
+      "event_compatible_count": 3,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 4,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@9377ef405915..c411a96fea8d"
+    }
+  },
+  {
+    "case_id": "packaging-c411a96f-filter-by-ranges-02",
+    "repository": "packaging",
+    "historical_commit": "9377ef40591513b0de635a9607491f32daf6d13f",
+    "target_commit": "c411a96fea8dd0091db7044c52d26bfb2e70cfa8",
+    "file": "src/packaging/_ranges.py",
+    "symbol": "filter_by_ranges",
+    "historical_signature": "def filter_by_ranges(ranges, iterable, key, prereleases): ...",
+    "target_signature": "def filter_by_ranges(ranges, iterable, key, prereleases, region=...): ...",
+    "historical_snippet": "filter_by_ranges(self._to_ranges(), iterable, key, prereleases)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:9377ef40591513b0de635a9607491f32daf6d13f..c411a96fea8dd0091db7044c52d26bfb2e70cfa8:src/packaging/_ranges.py#filter_by_ranges",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "filter_by_ranges",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging._ranges",
+      "callee": "filter_by_ranges",
+      "call_site_path": "src/packaging/specifiers.py",
+      "call_site_line": 733,
+      "call_site_count": 3,
+      "event_compatible_count": 3,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 4,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@9377ef405915..c411a96fea8d"
+    }
+  },
+  {
+    "case_id": "packaging-c411a96f-filter-by-ranges-03",
+    "repository": "packaging",
+    "historical_commit": "9377ef40591513b0de635a9607491f32daf6d13f",
+    "target_commit": "c411a96fea8dd0091db7044c52d26bfb2e70cfa8",
+    "file": "src/packaging/_ranges.py",
+    "symbol": "filter_by_ranges",
+    "historical_signature": "def filter_by_ranges(ranges, iterable, key, prereleases): ...",
+    "target_signature": "def filter_by_ranges(ranges, iterable, key, prereleases, region=...): ...",
+    "historical_snippet": "filter_by_ranges(ranges, iterable, key, prereleases)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:9377ef40591513b0de635a9607491f32daf6d13f..c411a96fea8dd0091db7044c52d26bfb2e70cfa8:src/packaging/_ranges.py#filter_by_ranges",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "filter_by_ranges",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging._ranges",
+      "callee": "filter_by_ranges",
+      "call_site_path": "src/packaging/specifiers.py",
+      "call_site_line": 1327,
+      "call_site_count": 3,
+      "event_compatible_count": 3,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 4,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@9377ef405915..c411a96fea8d"
+    }
+  },
+  {
+    "case_id": "packaging-4c362e39-parse-tag-01",
+    "repository": "packaging",
+    "historical_commit": "84833cc16be84bc7f1d9f64e2818afe0dd48aade",
+    "target_commit": "4c362e39d4834d2973cd9b02a6f42a4cc6b937cf",
+    "file": "src/packaging/tags.py",
+    "symbol": "parse_tag",
+    "historical_signature": "def parse_tag(tag, *, validate_order=...): ...",
+    "target_signature": "def parse_tag(tag, *, validate_order=..., limit=...): ...",
+    "historical_snippet": "parse_tag(tag_str, validate_order=validate_order)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:84833cc16be84bc7f1d9f64e2818afe0dd48aade..4c362e39d4834d2973cd9b02a6f42a4cc6b937cf:src/packaging/tags.py#parse_tag",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "parse_tag",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging.tags",
+      "callee": "parse_tag",
+      "call_site_path": "src/packaging/utils.py",
+      "call_site_line": 255,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": [
+          "validate_order"
+        ]
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@84833cc16be8..4c362e39d483"
+    }
+  },
+  {
+    "case_id": "packaging-0d799f1a-release-versions-01",
+    "repository": "packaging",
+    "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
+    "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
+    "file": "tests/property/strategies.py",
+    "symbol": "release_versions",
+    "historical_signature": "def release_versions(draw, *, min_segments=...): ...",
+    "target_signature": "def release_versions(draw, *, min_segments=..., allow_epoch=...): ...",
+    "historical_snippet": "release_versions()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'draw'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:0cc1cc8eea11da73a3ae540b92c51255d7d1d690..0d799f1ae4ae15be8636ffb514dc014aa81c0b8e:tests/property/strategies.py#release_versions",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "release_versions",
+      "symbol_kind": "function",
+      "defining_module": "tests.property.strategies",
+      "callee": "release_versions",
+      "call_site_path": "tests/property/test_specifier_extended.py",
+      "call_site_line": 54,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'draw'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@0cc1cc8eea11..0d799f1ae4ae"
+    }
+  },
+  {
+    "case_id": "packaging-0d799f1a-release-versions-02",
+    "repository": "packaging",
+    "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
+    "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
+    "file": "tests/property/strategies.py",
+    "symbol": "release_versions",
+    "historical_signature": "def release_versions(draw, *, min_segments=...): ...",
+    "target_signature": "def release_versions(draw, *, min_segments=..., allow_epoch=...): ...",
+    "historical_snippet": "release_versions()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'draw'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:0cc1cc8eea11da73a3ae540b92c51255d7d1d690..0d799f1ae4ae15be8636ffb514dc014aa81c0b8e:tests/property/strategies.py#release_versions",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "release_versions",
+      "symbol_kind": "function",
+      "defining_module": "tests.property.strategies",
+      "callee": "release_versions",
+      "call_site_path": "tests/property/test_specifier_implied.py",
+      "call_site_line": 216,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'draw'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@0cc1cc8eea11..0d799f1ae4ae"
+    }
+  },
+  {
+    "case_id": "packaging-0d799f1a-release-versions-03",
+    "repository": "packaging",
+    "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
+    "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
+    "file": "tests/property/strategies.py",
+    "symbol": "release_versions",
+    "historical_signature": "def release_versions(draw, *, min_segments=...): ...",
+    "target_signature": "def release_versions(draw, *, min_segments=..., allow_epoch=...): ...",
+    "historical_snippet": "release_versions()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'draw'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:0cc1cc8eea11da73a3ae540b92c51255d7d1d690..0d799f1ae4ae15be8636ffb514dc014aa81c0b8e:tests/property/strategies.py#release_versions",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "release_versions",
+      "symbol_kind": "function",
+      "defining_module": "tests.property.strategies",
+      "callee": "release_versions",
+      "call_site_path": "tests/property/test_specifier_implied.py",
+      "call_site_line": 223,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'draw'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@0cc1cc8eea11..0d799f1ae4ae"
+    }
+  },
+  {
+    "case_id": "packaging-0d799f1a-release-versions-04",
+    "repository": "packaging",
+    "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
+    "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
+    "file": "tests/property/strategies.py",
+    "symbol": "release_versions",
+    "historical_signature": "def release_versions(draw, *, min_segments=...): ...",
+    "target_signature": "def release_versions(draw, *, min_segments=..., allow_epoch=...): ...",
+    "historical_snippet": "release_versions()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'draw'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:0cc1cc8eea11da73a3ae540b92c51255d7d1d690..0d799f1ae4ae15be8636ffb514dc014aa81c0b8e:tests/property/strategies.py#release_versions",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "release_versions",
+      "symbol_kind": "function",
+      "defining_module": "tests.property.strategies",
+      "callee": "release_versions",
+      "call_site_path": "tests/property/test_specifier_implied.py",
+      "call_site_line": 230,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'draw'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@0cc1cc8eea11..0d799f1ae4ae"
+    }
+  },
+  {
+    "case_id": "packaging-0d799f1a-release-versions-05",
+    "repository": "packaging",
+    "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
+    "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
+    "file": "tests/property/strategies.py",
+    "symbol": "release_versions",
+    "historical_signature": "def release_versions(draw, *, min_segments=...): ...",
+    "target_signature": "def release_versions(draw, *, min_segments=..., allow_epoch=...): ...",
+    "historical_snippet": "release_versions()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'draw'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:0cc1cc8eea11da73a3ae540b92c51255d7d1d690..0d799f1ae4ae15be8636ffb514dc014aa81c0b8e:tests/property/strategies.py#release_versions",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "release_versions",
+      "symbol_kind": "function",
+      "defining_module": "tests.property.strategies",
+      "callee": "release_versions",
+      "call_site_path": "tests/property/test_specifier_implied.py",
+      "call_site_line": 264,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'draw'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@0cc1cc8eea11..0d799f1ae4ae"
+    }
+  },
+  {
+    "case_id": "packaging-0d799f1a-release-versions-06",
+    "repository": "packaging",
+    "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
+    "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
+    "file": "tests/property/strategies.py",
+    "symbol": "release_versions",
+    "historical_signature": "def release_versions(draw, *, min_segments=...): ...",
+    "target_signature": "def release_versions(draw, *, min_segments=..., allow_epoch=...): ...",
+    "historical_snippet": "release_versions()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'draw'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:0cc1cc8eea11da73a3ae540b92c51255d7d1d690..0d799f1ae4ae15be8636ffb514dc014aa81c0b8e:tests/property/strategies.py#release_versions",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "release_versions",
+      "symbol_kind": "function",
+      "defining_module": "tests.property.strategies",
+      "callee": "release_versions",
+      "call_site_path": "tests/property/test_specifier_implied.py",
+      "call_site_line": 286,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'draw'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@0cc1cc8eea11..0d799f1ae4ae"
+    }
+  },
+  {
+    "case_id": "packaging-0d799f1a-release-versions-07",
+    "repository": "packaging",
+    "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
+    "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
+    "file": "tests/property/strategies.py",
+    "symbol": "release_versions",
+    "historical_signature": "def release_versions(draw, *, min_segments=...): ...",
+    "target_signature": "def release_versions(draw, *, min_segments=..., allow_epoch=...): ...",
+    "historical_snippet": "release_versions()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'draw'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:0cc1cc8eea11da73a3ae540b92c51255d7d1d690..0d799f1ae4ae15be8636ffb514dc014aa81c0b8e:tests/property/strategies.py#release_versions",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "release_versions",
+      "symbol_kind": "function",
+      "defining_module": "tests.property.strategies",
+      "callee": "release_versions",
+      "call_site_path": "tests/property/test_specifier_implied.py",
+      "call_site_line": 295,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'draw'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@0cc1cc8eea11..0d799f1ae4ae"
+    }
+  },
+  {
+    "case_id": "packaging-0d799f1a-release-versions-08",
+    "repository": "packaging",
+    "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
+    "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
+    "file": "tests/property/strategies.py",
+    "symbol": "release_versions",
+    "historical_signature": "def release_versions(draw, *, min_segments=...): ...",
+    "target_signature": "def release_versions(draw, *, min_segments=..., allow_epoch=...): ...",
+    "historical_snippet": "release_versions()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'draw'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:0cc1cc8eea11da73a3ae540b92c51255d7d1d690..0d799f1ae4ae15be8636ffb514dc014aa81c0b8e:tests/property/strategies.py#release_versions",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "release_versions",
+      "symbol_kind": "function",
+      "defining_module": "tests.property.strategies",
+      "callee": "release_versions",
+      "call_site_path": "tests/property/test_specifier_implied.py",
+      "call_site_line": 310,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'draw'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@0cc1cc8eea11..0d799f1ae4ae"
+    }
+  },
+  {
+    "case_id": "packaging-0d799f1a-specifier-sets-01",
+    "repository": "packaging",
+    "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
+    "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
+    "file": "tests/property/strategies.py",
+    "symbol": "specifier_sets",
+    "historical_signature": "def specifier_sets(draw): ...",
+    "target_signature": "def specifier_sets(draw, *, vary_prereleases=...): ...",
+    "historical_snippet": "specifier_sets()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'draw'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:0cc1cc8eea11da73a3ae540b92c51255d7d1d690..0d799f1ae4ae15be8636ffb514dc014aa81c0b8e:tests/property/strategies.py#specifier_sets",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "specifier_sets",
+      "symbol_kind": "function",
+      "defining_module": "tests.property.strategies",
+      "callee": "specifier_sets",
+      "call_site_path": "tests/property/test_specifier_comparison.py",
+      "call_site_line": 708,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'draw'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@0cc1cc8eea11..0d799f1ae4ae"
+    }
+  },
+  {
+    "case_id": "packaging-0d799f1a-specifier-sets-02",
+    "repository": "packaging",
+    "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
+    "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
+    "file": "tests/property/strategies.py",
+    "symbol": "specifier_sets",
+    "historical_signature": "def specifier_sets(draw): ...",
+    "target_signature": "def specifier_sets(draw, *, vary_prereleases=...): ...",
+    "historical_snippet": "specifier_sets()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'draw'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:0cc1cc8eea11da73a3ae540b92c51255d7d1d690..0d799f1ae4ae15be8636ffb514dc014aa81c0b8e:tests/property/strategies.py#specifier_sets",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "specifier_sets",
+      "symbol_kind": "function",
+      "defining_module": "tests.property.strategies",
+      "callee": "specifier_sets",
+      "call_site_path": "tests/property/test_specifier_extended.py",
+      "call_site_line": 79,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'draw'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@0cc1cc8eea11..0d799f1ae4ae"
+    }
+  },
+  {
+    "case_id": "packaging-0d799f1a-specifier-sets-03",
+    "repository": "packaging",
+    "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
+    "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
+    "file": "tests/property/strategies.py",
+    "symbol": "specifier_sets",
+    "historical_signature": "def specifier_sets(draw): ...",
+    "target_signature": "def specifier_sets(draw, *, vary_prereleases=...): ...",
+    "historical_snippet": "specifier_sets()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'draw'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:0cc1cc8eea11da73a3ae540b92c51255d7d1d690..0d799f1ae4ae15be8636ffb514dc014aa81c0b8e:tests/property/strategies.py#specifier_sets",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "specifier_sets",
+      "symbol_kind": "function",
+      "defining_module": "tests.property.strategies",
+      "callee": "specifier_sets",
+      "call_site_path": "tests/property/test_specifier_extended.py",
+      "call_site_line": 87,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'draw'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@0cc1cc8eea11..0d799f1ae4ae"
+    }
+  },
+  {
+    "case_id": "packaging-0d799f1a-specifier-sets-04",
+    "repository": "packaging",
+    "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
+    "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
+    "file": "tests/property/strategies.py",
+    "symbol": "specifier_sets",
+    "historical_signature": "def specifier_sets(draw): ...",
+    "target_signature": "def specifier_sets(draw, *, vary_prereleases=...): ...",
+    "historical_snippet": "specifier_sets()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'draw'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:0cc1cc8eea11da73a3ae540b92c51255d7d1d690..0d799f1ae4ae15be8636ffb514dc014aa81c0b8e:tests/property/strategies.py#specifier_sets",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "specifier_sets",
+      "symbol_kind": "function",
+      "defining_module": "tests.property.strategies",
+      "callee": "specifier_sets",
+      "call_site_path": "tests/property/test_specifier_extended.py",
+      "call_site_line": 96,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'draw'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@0cc1cc8eea11..0d799f1ae4ae"
+    }
+  },
+  {
+    "case_id": "packaging-0d799f1a-specifier-sets-05",
+    "repository": "packaging",
+    "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
+    "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
+    "file": "tests/property/strategies.py",
+    "symbol": "specifier_sets",
+    "historical_signature": "def specifier_sets(draw): ...",
+    "target_signature": "def specifier_sets(draw, *, vary_prereleases=...): ...",
+    "historical_snippet": "specifier_sets()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'draw'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:0cc1cc8eea11da73a3ae540b92c51255d7d1d690..0d799f1ae4ae15be8636ffb514dc014aa81c0b8e:tests/property/strategies.py#specifier_sets",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "specifier_sets",
+      "symbol_kind": "function",
+      "defining_module": "tests.property.strategies",
+      "callee": "specifier_sets",
+      "call_site_path": "tests/property/test_specifier_extended.py",
+      "call_site_line": 97,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'draw'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@0cc1cc8eea11..0d799f1ae4ae"
+    }
+  },
+  {
+    "case_id": "packaging-0d799f1a-specifier-sets-06",
+    "repository": "packaging",
+    "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
+    "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
+    "file": "tests/property/strategies.py",
+    "symbol": "specifier_sets",
+    "historical_signature": "def specifier_sets(draw): ...",
+    "target_signature": "def specifier_sets(draw, *, vary_prereleases=...): ...",
+    "historical_snippet": "specifier_sets()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'draw'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:0cc1cc8eea11da73a3ae540b92c51255d7d1d690..0d799f1ae4ae15be8636ffb514dc014aa81c0b8e:tests/property/strategies.py#specifier_sets",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "specifier_sets",
+      "symbol_kind": "function",
+      "defining_module": "tests.property.strategies",
+      "callee": "specifier_sets",
+      "call_site_path": "tests/property/test_specifier_extended.py",
+      "call_site_line": 121,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'draw'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@0cc1cc8eea11..0d799f1ae4ae"
+    }
+  },
+  {
+    "case_id": "packaging-0d799f1a-specifier-sets-07",
+    "repository": "packaging",
+    "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
+    "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
+    "file": "tests/property/strategies.py",
+    "symbol": "specifier_sets",
+    "historical_signature": "def specifier_sets(draw): ...",
+    "target_signature": "def specifier_sets(draw, *, vary_prereleases=...): ...",
+    "historical_snippet": "specifier_sets()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'draw'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:0cc1cc8eea11da73a3ae540b92c51255d7d1d690..0d799f1ae4ae15be8636ffb514dc014aa81c0b8e:tests/property/strategies.py#specifier_sets",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "specifier_sets",
+      "symbol_kind": "function",
+      "defining_module": "tests.property.strategies",
+      "callee": "specifier_sets",
+      "call_site_path": "tests/property/test_specifier_extended.py",
+      "call_site_line": 133,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'draw'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@0cc1cc8eea11..0d799f1ae4ae"
+    }
+  },
+  {
+    "case_id": "packaging-0d799f1a-specifier-sets-08",
+    "repository": "packaging",
+    "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
+    "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
+    "file": "tests/property/strategies.py",
+    "symbol": "specifier_sets",
+    "historical_signature": "def specifier_sets(draw): ...",
+    "target_signature": "def specifier_sets(draw, *, vary_prereleases=...): ...",
+    "historical_snippet": "specifier_sets()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'draw'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:0cc1cc8eea11da73a3ae540b92c51255d7d1d690..0d799f1ae4ae15be8636ffb514dc014aa81c0b8e:tests/property/strategies.py#specifier_sets",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "specifier_sets",
+      "symbol_kind": "function",
+      "defining_module": "tests.property.strategies",
+      "callee": "specifier_sets",
+      "call_site_path": "tests/property/test_specifier_implied.py",
+      "call_site_line": 34,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'draw'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@0cc1cc8eea11..0d799f1ae4ae"
+    }
+  },
+  {
+    "case_id": "packaging-905c90c1-parse-tag-01",
+    "repository": "packaging",
+    "historical_commit": "af0026cff97a8f28d165d6ac4afb58b2cdc8ffc5",
+    "target_commit": "905c90c1eb8c77dede11899194ca4b0f5eaf188d",
+    "file": "src/packaging/tags.py",
+    "symbol": "parse_tag",
+    "historical_signature": "def parse_tag(tag): ...",
+    "target_signature": "def parse_tag(tag, *, validate_order=...): ...",
+    "historical_snippet": "parse_tag(parts[-1])",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:af0026cff97a8f28d165d6ac4afb58b2cdc8ffc5..905c90c1eb8c77dede11899194ca4b0f5eaf188d:src/packaging/tags.py#parse_tag",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "parse_tag",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging.tags",
+      "callee": "parse_tag",
+      "call_site_path": "src/packaging/utils.py",
+      "call_site_line": 228,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@af0026cff97a..905c90c1eb8c"
+    }
+  },
+  {
+    "case_id": "packaging-905c90c1-parse-wheel-filename-01",
+    "repository": "packaging",
+    "historical_commit": "af0026cff97a8f28d165d6ac4afb58b2cdc8ffc5",
+    "target_commit": "905c90c1eb8c77dede11899194ca4b0f5eaf188d",
+    "file": "src/packaging/utils.py",
+    "symbol": "parse_wheel_filename",
+    "historical_signature": "def parse_wheel_filename(filename): ...",
+    "target_signature": "def parse_wheel_filename(filename, *, validate_order=...): ...",
+    "historical_snippet": "parse_wheel_filename(wheel.filename)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:af0026cff97a8f28d165d6ac4afb58b2cdc8ffc5..905c90c1eb8c77dede11899194ca4b0f5eaf188d:src/packaging/utils.py#parse_wheel_filename",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "parse_wheel_filename",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging.utils",
+      "callee": "parse_wheel_filename",
+      "call_site_path": "src/packaging/pylock.py",
+      "call_site_line": 599,
+      "call_site_count": 4,
+      "event_compatible_count": 4,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@af0026cff97a..905c90c1eb8c"
+    }
+  },
+  {
+    "case_id": "packaging-905c90c1-parse-wheel-filename-02",
+    "repository": "packaging",
+    "historical_commit": "af0026cff97a8f28d165d6ac4afb58b2cdc8ffc5",
+    "target_commit": "905c90c1eb8c77dede11899194ca4b0f5eaf188d",
+    "file": "src/packaging/utils.py",
+    "symbol": "parse_wheel_filename",
+    "historical_signature": "def parse_wheel_filename(filename): ...",
+    "target_signature": "def parse_wheel_filename(filename, *, validate_order=...): ...",
+    "historical_snippet": "parse_wheel_filename(wheel.filename)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:af0026cff97a8f28d165d6ac4afb58b2cdc8ffc5..905c90c1eb8c77dede11899194ca4b0f5eaf188d:src/packaging/utils.py#parse_wheel_filename",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "parse_wheel_filename",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging.utils",
+      "callee": "parse_wheel_filename",
+      "call_site_path": "src/packaging/pylock.py",
+      "call_site_line": 881,
+      "call_site_count": 4,
+      "event_compatible_count": 4,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@af0026cff97a..905c90c1eb8c"
+    }
+  },
+  {
+    "case_id": "packaging-905c90c1-parse-wheel-filename-03",
+    "repository": "packaging",
+    "historical_commit": "af0026cff97a8f28d165d6ac4afb58b2cdc8ffc5",
+    "target_commit": "905c90c1eb8c77dede11899194ca4b0f5eaf188d",
+    "file": "src/packaging/utils.py",
+    "symbol": "parse_wheel_filename",
+    "historical_signature": "def parse_wheel_filename(filename): ...",
+    "target_signature": "def parse_wheel_filename(filename, *, validate_order=...): ...",
+    "historical_snippet": "parse_wheel_filename(filename)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:af0026cff97a8f28d165d6ac4afb58b2cdc8ffc5..905c90c1eb8c77dede11899194ca4b0f5eaf188d:src/packaging/utils.py#parse_wheel_filename",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "parse_wheel_filename",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging.utils",
+      "callee": "parse_wheel_filename",
+      "call_site_path": "tests/test_utils.py",
+      "call_site_line": 159,
+      "call_site_count": 4,
+      "event_compatible_count": 4,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@af0026cff97a..905c90c1eb8c"
+    }
+  },
+  {
+    "case_id": "packaging-905c90c1-parse-wheel-filename-04",
+    "repository": "packaging",
+    "historical_commit": "af0026cff97a8f28d165d6ac4afb58b2cdc8ffc5",
+    "target_commit": "905c90c1eb8c77dede11899194ca4b0f5eaf188d",
+    "file": "src/packaging/utils.py",
+    "symbol": "parse_wheel_filename",
+    "historical_signature": "def parse_wheel_filename(filename): ...",
+    "target_signature": "def parse_wheel_filename(filename, *, validate_order=...): ...",
+    "historical_snippet": "parse_wheel_filename(filename)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:af0026cff97a8f28d165d6ac4afb58b2cdc8ffc5..905c90c1eb8c77dede11899194ca4b0f5eaf188d:src/packaging/utils.py#parse_wheel_filename",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "parse_wheel_filename",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging.utils",
+      "callee": "parse_wheel_filename",
+      "call_site_path": "tests/test_utils.py",
+      "call_site_line": 177,
+      "call_site_count": 4,
+      "event_compatible_count": 4,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@af0026cff97a..905c90c1eb8c"
+    }
+  },
+  {
+    "case_id": "packaging-b002be54-eval-op-01",
+    "repository": "packaging",
+    "historical_commit": "b20096ccce1ca389fa1d3c4290065ab4ede370cc",
+    "target_commit": "b002be54d39b675840ebbe725345a28195492bd4",
+    "file": "src/packaging/markers.py",
+    "symbol": "_eval_op",
+    "historical_signature": "def _eval_op(lhs, op, rhs): ...",
+    "target_signature": "def _eval_op(lhs, op, rhs, *, key): ...",
+    "historical_snippet": "_eval_op(lhs_value, op, rhs_value)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'key'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:b20096ccce1ca389fa1d3c4290065ab4ede370cc..b002be54d39b675840ebbe725345a28195492bd4:src/packaging/markers.py#_eval_op",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_eval_op",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging.markers",
+      "callee": "_eval_op",
+      "call_site_path": "src/packaging/markers.py",
+      "call_site_line": 247,
+      "call_site_count": 1,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 1,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'key'."
+      ],
+      "call_shape": {
+        "positional_count": 3,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@b20096ccce1c..b002be54d39b"
+    }
+  },
+  {
+    "case_id": "packaging-888eb145-parse-requirement-marker-01",
+    "repository": "packaging",
+    "historical_commit": "d08417c707d2d5355c85d58e588a1cbefcb3f432",
+    "target_commit": "888eb1452625196985701e2727c5416b70e969fd",
+    "file": "src/packaging/_parser.py",
+    "symbol": "_parse_requirement_marker",
+    "historical_signature": "def _parse_requirement_marker(tokenizer, *, span_start, after): ...",
+    "target_signature": "def _parse_requirement_marker(tokenizer, *, span_start, expected): ...",
+    "historical_snippet": "_parse_requirement_marker(\n            tokenizer, span_start=url_start, after=\"URL and whitespace\"\n        )",
+    "evolution_type": "parameter_renamed",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Keyword 'after' is not accepted by target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:d08417c707d2d5355c85d58e588a1cbefcb3f432..888eb1452625196985701e2727c5416b70e969fd:src/packaging/_parser.py#_parse_requirement_marker",
+      "evolution_category": "parameter_renamed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_parse_requirement_marker",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging._parser",
+      "callee": "_parse_requirement_marker",
+      "call_site_path": "src/packaging/_parser.py",
+      "call_site_line": 113,
+      "call_site_count": 2,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 2,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Keyword 'after' is not accepted by target signature.",
+        "Missing required argument 'expected'."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": [
+          "span_start",
+          "after"
+        ]
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@d08417c707d2..888eb1452625"
+    }
+  },
+  {
+    "case_id": "packaging-888eb145-parse-requirement-marker-02",
+    "repository": "packaging",
+    "historical_commit": "d08417c707d2d5355c85d58e588a1cbefcb3f432",
+    "target_commit": "888eb1452625196985701e2727c5416b70e969fd",
+    "file": "src/packaging/_parser.py",
+    "symbol": "_parse_requirement_marker",
+    "historical_signature": "def _parse_requirement_marker(tokenizer, *, span_start, after): ...",
+    "target_signature": "def _parse_requirement_marker(tokenizer, *, span_start, expected): ...",
+    "historical_snippet": "_parse_requirement_marker(\n            tokenizer,\n            span_start=specifier_start,\n            after=(\n                \"version specifier\"\n                if specifier\n                else \"name and no valid version specifier\"\n            ),\n        )",
+    "evolution_type": "parameter_renamed",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Keyword 'after' is not accepted by target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:d08417c707d2d5355c85d58e588a1cbefcb3f432..888eb1452625196985701e2727c5416b70e969fd:src/packaging/_parser.py#_parse_requirement_marker",
+      "evolution_category": "parameter_renamed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_parse_requirement_marker",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging._parser",
+      "callee": "_parse_requirement_marker",
+      "call_site_path": "src/packaging/_parser.py",
+      "call_site_line": 124,
+      "call_site_count": 2,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 2,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Keyword 'after' is not accepted by target signature.",
+        "Missing required argument 'expected'."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": [
+          "span_start",
+          "after"
+        ]
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@d08417c707d2..888eb1452625"
+    }
+  },
+  {
+    "case_id": "packaging-39101290-normalize-01",
+    "repository": "packaging",
+    "historical_commit": "8e49b4373731bffb110c9583e64ad802cb67c7ea",
+    "target_commit": "3910129009b25dd1aa1fe32e644bc891188c56fe",
+    "file": "src/packaging/markers.py",
+    "symbol": "_normalize",
+    "historical_signature": "def _normalize(*args, key): ...",
+    "target_signature": "def _normalize(lhs, rhs, key): ...",
+    "historical_snippet": "_normalize(lhs_value, rhs_value, key=environment_key)",
+    "evolution_type": "parameter_renamed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:8e49b4373731bffb110c9583e64ad802cb67c7ea..3910129009b25dd1aa1fe32e644bc891188c56fe:src/packaging/markers.py#_normalize",
+      "evolution_category": "parameter_renamed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_normalize",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging.markers",
+      "callee": "_normalize",
+      "call_site_path": "src/packaging/markers.py",
+      "call_site_line": 224,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 2,
+        "keywords": [
+          "key"
+        ]
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@8e49b4373731..3910129009b2"
+    }
+  },
+  {
+    "case_id": "packaging-7e4f2588-abi3-applies-01",
+    "repository": "packaging",
+    "historical_commit": "8e49113181b7f586a58c48338e3cafc6bb4f495f",
+    "target_commit": "7e4f2588923e647bb7c3d5b350473e39e4b279d4",
+    "file": "src/packaging/tags.py",
+    "symbol": "_abi3_applies",
+    "historical_signature": "def _abi3_applies(python_version): ...",
+    "target_signature": "def _abi3_applies(python_version, threading): ...",
+    "historical_snippet": "_abi3_applies(python_version)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'threading'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:8e49113181b7f586a58c48338e3cafc6bb4f495f..7e4f2588923e647bb7c3d5b350473e39e4b279d4:src/packaging/tags.py#_abi3_applies",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_abi3_applies",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging.tags",
+      "callee": "_abi3_applies",
+      "call_site_path": "src/packaging/tags.py",
+      "call_site_line": 216,
+      "call_site_count": 2,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 2,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'threading'."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@8e49113181b7..7e4f2588923e"
+    }
+  },
+  {
+    "case_id": "packaging-7e4f2588-abi3-applies-02",
+    "repository": "packaging",
+    "historical_commit": "8e49113181b7f586a58c48338e3cafc6bb4f495f",
+    "target_commit": "7e4f2588923e647bb7c3d5b350473e39e4b279d4",
+    "file": "src/packaging/tags.py",
+    "symbol": "_abi3_applies",
+    "historical_signature": "def _abi3_applies(python_version): ...",
+    "target_signature": "def _abi3_applies(python_version, threading): ...",
+    "historical_snippet": "_abi3_applies(python_version)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'threading'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:8e49113181b7f586a58c48338e3cafc6bb4f495f..7e4f2588923e647bb7c3d5b350473e39e4b279d4:src/packaging/tags.py#_abi3_applies",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_abi3_applies",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging.tags",
+      "callee": "_abi3_applies",
+      "call_site_path": "src/packaging/tags.py",
+      "call_site_line": 220,
+      "call_site_count": 2,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 2,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'threading'."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@8e49113181b7..7e4f2588923e"
+    }
+  },
+  {
+    "case_id": "packaging-61e6efb6-canonicalize-name-01",
+    "repository": "packaging",
+    "historical_commit": "33cc1f75a0b91113ca1feb0751416ec4a165e3f4",
+    "target_commit": "61e6efb6b6ee99e445f575bc522b716daeaa37cf",
+    "file": "src/packaging/utils.py",
+    "symbol": "canonicalize_name",
+    "historical_signature": "def canonicalize_name(name): ...",
+    "target_signature": "def canonicalize_name(name, *, validate=...): ...",
+    "historical_snippet": "canonicalize_name(rhs.value)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:33cc1f75a0b91113ca1feb0751416ec4a165e3f4..61e6efb6b6ee99e445f575bc522b716daeaa37cf:src/packaging/utils.py#canonicalize_name",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "canonicalize_name",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging.utils",
+      "callee": "canonicalize_name",
+      "call_site_path": "src/packaging/markers.py",
+      "call_site_line": 60,
+      "call_site_count": 8,
+      "event_compatible_count": 8,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@33cc1f75a0b9..61e6efb6b6ee"
+    }
+  },
+  {
+    "case_id": "packaging-61e6efb6-canonicalize-name-02",
+    "repository": "packaging",
+    "historical_commit": "33cc1f75a0b91113ca1feb0751416ec4a165e3f4",
+    "target_commit": "61e6efb6b6ee99e445f575bc522b716daeaa37cf",
+    "file": "src/packaging/utils.py",
+    "symbol": "canonicalize_name",
+    "historical_signature": "def canonicalize_name(name): ...",
+    "target_signature": "def canonicalize_name(name, *, validate=...): ...",
+    "historical_snippet": "canonicalize_name(lhs.value)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:33cc1f75a0b91113ca1feb0751416ec4a165e3f4..61e6efb6b6ee99e445f575bc522b716daeaa37cf:src/packaging/utils.py#canonicalize_name",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "canonicalize_name",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging.utils",
+      "callee": "canonicalize_name",
+      "call_site_path": "src/packaging/markers.py",
+      "call_site_line": 63,
+      "call_site_count": 8,
+      "event_compatible_count": 8,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@33cc1f75a0b9..61e6efb6b6ee"
+    }
+  },
+  {
+    "case_id": "packaging-61e6efb6-canonicalize-name-03",
+    "repository": "packaging",
+    "historical_commit": "33cc1f75a0b91113ca1feb0751416ec4a165e3f4",
+    "target_commit": "61e6efb6b6ee99e445f575bc522b716daeaa37cf",
+    "file": "src/packaging/utils.py",
+    "symbol": "canonicalize_name",
+    "historical_signature": "def canonicalize_name(name): ...",
+    "target_signature": "def canonicalize_name(name, *, validate=...): ...",
+    "historical_snippet": "canonicalize_name(v)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:33cc1f75a0b91113ca1feb0751416ec4a165e3f4..61e6efb6b6ee99e445f575bc522b716daeaa37cf:src/packaging/utils.py#canonicalize_name",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "canonicalize_name",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging.utils",
+      "callee": "canonicalize_name",
+      "call_site_path": "src/packaging/markers.py",
+      "call_site_line": 131,
+      "call_site_count": 8,
+      "event_compatible_count": 8,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@33cc1f75a0b9..61e6efb6b6ee"
+    }
+  },
+  {
+    "case_id": "packaging-61e6efb6-canonicalize-name-04",
+    "repository": "packaging",
+    "historical_commit": "33cc1f75a0b91113ca1feb0751416ec4a165e3f4",
+    "target_commit": "61e6efb6b6ee99e445f575bc522b716daeaa37cf",
+    "file": "src/packaging/utils.py",
+    "symbol": "canonicalize_name",
+    "historical_signature": "def canonicalize_name(name): ...",
+    "target_signature": "def canonicalize_name(name, *, validate=...): ...",
+    "historical_snippet": "canonicalize_name(self.name)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:33cc1f75a0b91113ca1feb0751416ec4a165e3f4..61e6efb6b6ee99e445f575bc522b716daeaa37cf:src/packaging/utils.py#canonicalize_name",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "canonicalize_name",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging.utils",
+      "callee": "canonicalize_name",
+      "call_site_path": "src/packaging/requirements.py",
+      "call_site_line": 85,
+      "call_site_count": 8,
+      "event_compatible_count": 8,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@33cc1f75a0b9..61e6efb6b6ee"
+    }
+  },
+  {
+    "case_id": "packaging-61e6efb6-canonicalize-name-05",
+    "repository": "packaging",
+    "historical_commit": "33cc1f75a0b91113ca1feb0751416ec4a165e3f4",
+    "target_commit": "61e6efb6b6ee99e445f575bc522b716daeaa37cf",
+    "file": "src/packaging/utils.py",
+    "symbol": "canonicalize_name",
+    "historical_signature": "def canonicalize_name(name): ...",
+    "target_signature": "def canonicalize_name(name, *, validate=...): ...",
+    "historical_snippet": "canonicalize_name(other.name)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:33cc1f75a0b91113ca1feb0751416ec4a165e3f4..61e6efb6b6ee99e445f575bc522b716daeaa37cf:src/packaging/utils.py#canonicalize_name",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "canonicalize_name",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging.utils",
+      "callee": "canonicalize_name",
+      "call_site_path": "src/packaging/requirements.py",
+      "call_site_line": 85,
+      "call_site_count": 8,
+      "event_compatible_count": 8,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@33cc1f75a0b9..61e6efb6b6ee"
+    }
+  },
+  {
+    "case_id": "packaging-61e6efb6-canonicalize-name-06",
+    "repository": "packaging",
+    "historical_commit": "33cc1f75a0b91113ca1feb0751416ec4a165e3f4",
+    "target_commit": "61e6efb6b6ee99e445f575bc522b716daeaa37cf",
+    "file": "src/packaging/utils.py",
+    "symbol": "canonicalize_name",
+    "historical_signature": "def canonicalize_name(name): ...",
+    "target_signature": "def canonicalize_name(name, *, validate=...): ...",
+    "historical_snippet": "canonicalize_name(self.name)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:33cc1f75a0b91113ca1feb0751416ec4a165e3f4..61e6efb6b6ee99e445f575bc522b716daeaa37cf:src/packaging/utils.py#canonicalize_name",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "canonicalize_name",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging.utils",
+      "callee": "canonicalize_name",
+      "call_site_path": "src/packaging/requirements.py",
+      "call_site_line": 76,
+      "call_site_count": 8,
+      "event_compatible_count": 8,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@33cc1f75a0b9..61e6efb6b6ee"
+    }
+  },
+  {
+    "case_id": "packaging-61e6efb6-canonicalize-name-07",
+    "repository": "packaging",
+    "historical_commit": "33cc1f75a0b91113ca1feb0751416ec4a165e3f4",
+    "target_commit": "61e6efb6b6ee99e445f575bc522b716daeaa37cf",
+    "file": "src/packaging/utils.py",
+    "symbol": "canonicalize_name",
+    "historical_signature": "def canonicalize_name(name): ...",
+    "target_signature": "def canonicalize_name(name, *, validate=...): ...",
+    "historical_snippet": "canonicalize_name(name_part)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:33cc1f75a0b91113ca1feb0751416ec4a165e3f4..61e6efb6b6ee99e445f575bc522b716daeaa37cf:src/packaging/utils.py#canonicalize_name",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "canonicalize_name",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging.utils",
+      "callee": "canonicalize_name",
+      "call_site_path": "src/packaging/utils.py",
+      "call_site_line": 106,
+      "call_site_count": 8,
+      "event_compatible_count": 8,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@33cc1f75a0b9..61e6efb6b6ee"
+    }
+  },
+  {
+    "case_id": "packaging-61e6efb6-canonicalize-name-08",
+    "repository": "packaging",
+    "historical_commit": "33cc1f75a0b91113ca1feb0751416ec4a165e3f4",
+    "target_commit": "61e6efb6b6ee99e445f575bc522b716daeaa37cf",
+    "file": "src/packaging/utils.py",
+    "symbol": "canonicalize_name",
+    "historical_signature": "def canonicalize_name(name): ...",
+    "target_signature": "def canonicalize_name(name, *, validate=...): ...",
+    "historical_snippet": "canonicalize_name(name_part)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:33cc1f75a0b91113ca1feb0751416ec4a165e3f4..61e6efb6b6ee99e445f575bc522b716daeaa37cf:src/packaging/utils.py#canonicalize_name",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "canonicalize_name",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging.utils",
+      "callee": "canonicalize_name",
+      "call_site_path": "src/packaging/utils.py",
+      "call_site_line": 139,
+      "call_site_count": 8,
+      "event_compatible_count": 8,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@33cc1f75a0b9..61e6efb6b6ee"
+    }
+  },
+  {
+    "case_id": "packaging-12779046-have-compatible-abi-01",
+    "repository": "packaging",
+    "historical_commit": "2f80de7fd2a8bc199dadf5cf3f5f302a17084792",
+    "target_commit": "1277904652c497ec84560a830a2e01d434358818",
+    "file": "src/packaging/_manylinux.py",
+    "symbol": "_have_compatible_abi",
+    "historical_signature": "def _have_compatible_abi(executable, arch): ...",
+    "target_signature": "def _have_compatible_abi(executable, archs): ...",
+    "historical_snippet": "_have_compatible_abi(sys.executable, arch)",
+    "evolution_type": "parameter_renamed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:2f80de7fd2a8bc199dadf5cf3f5f302a17084792..1277904652c497ec84560a830a2e01d434358818:src/packaging/_manylinux.py#_have_compatible_abi",
+      "evolution_category": "parameter_renamed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_have_compatible_abi",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging._manylinux",
+      "callee": "_have_compatible_abi",
+      "call_site_path": "src/packaging/_manylinux.py",
+      "call_site_line": 207,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 2,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@2f80de7fd2a8..1277904652c4"
+    }
+  },
+  {
+    "case_id": "packaging-12779046-platform-tags-01",
+    "repository": "packaging",
+    "historical_commit": "2f80de7fd2a8bc199dadf5cf3f5f302a17084792",
+    "target_commit": "1277904652c497ec84560a830a2e01d434358818",
+    "file": "src/packaging/_musllinux.py",
+    "symbol": "platform_tags",
+    "historical_signature": "def platform_tags(arch): ...",
+    "target_signature": "def platform_tags(archs): ...",
+    "historical_snippet": "platform_tags(re.sub(r\"[.-]\", \"_\", plat.split(\"-\", 1)[-1]))",
+    "evolution_type": "parameter_renamed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:2f80de7fd2a8bc199dadf5cf3f5f302a17084792..1277904652c497ec84560a830a2e01d434358818:src/packaging/_musllinux.py#platform_tags",
+      "evolution_category": "parameter_renamed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "platform_tags",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging._musllinux",
+      "callee": "platform_tags",
+      "call_site_path": "src/packaging/_musllinux.py",
+      "call_site_line": 79,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@2f80de7fd2a8..1277904652c4"
+    }
+  },
+  {
+    "case_id": "packaging-538cd15c-is-compatible-01",
+    "repository": "packaging",
+    "historical_commit": "2b389f3a1ae895d050e4afc5152877f2c100564a",
+    "target_commit": "538cd15c7d73d5a7466f8343e256923e77ab7113",
+    "file": "src/packaging/_manylinux.py",
+    "symbol": "_is_compatible",
+    "historical_signature": "def _is_compatible(name, arch, version): ...",
+    "target_signature": "def _is_compatible(arch, version): ...",
+    "historical_snippet": "_is_compatible(tag, arch, glibc_version)",
+    "evolution_type": "parameter_removed",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Too many positional arguments for target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:2b389f3a1ae895d050e4afc5152877f2c100564a..538cd15c7d73d5a7466f8343e256923e77ab7113:src/packaging/_manylinux.py#_is_compatible",
+      "evolution_category": "parameter_removed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "PARAMETER_REMOVED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_is_compatible",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging._manylinux",
+      "callee": "_is_compatible",
+      "call_site_path": "src/packaging/_manylinux.py",
+      "call_site_line": 234,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Too many positional arguments for target signature."
+      ],
+      "call_shape": {
+        "positional_count": 3,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@2b389f3a1ae8..538cd15c7d73"
+    }
+  },
+  {
+    "case_id": "packaging-538cd15c-is-compatible-02",
+    "repository": "packaging",
+    "historical_commit": "2b389f3a1ae895d050e4afc5152877f2c100564a",
+    "target_commit": "538cd15c7d73d5a7466f8343e256923e77ab7113",
+    "file": "src/packaging/_manylinux.py",
+    "symbol": "_is_compatible",
+    "historical_signature": "def _is_compatible(name, arch, version): ...",
+    "target_signature": "def _is_compatible(arch, version): ...",
+    "historical_snippet": "_is_compatible(legacy_tag, arch, glibc_version)",
+    "evolution_type": "parameter_removed",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Too many positional arguments for target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:2b389f3a1ae895d050e4afc5152877f2c100564a..538cd15c7d73d5a7466f8343e256923e77ab7113:src/packaging/_manylinux.py#_is_compatible",
+      "evolution_category": "parameter_removed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "PARAMETER_REMOVED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_is_compatible",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging._manylinux",
+      "callee": "_is_compatible",
+      "call_site_path": "src/packaging/_manylinux.py",
+      "call_site_line": 239,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Too many positional arguments for target signature."
+      ],
+      "call_shape": {
+        "positional_count": 3,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@2b389f3a1ae8..538cd15c7d73"
+    }
+  },
+  {
+    "case_id": "packaging-538cd15c-is-compatible-03",
+    "repository": "packaging",
+    "historical_commit": "2b389f3a1ae895d050e4afc5152877f2c100564a",
+    "target_commit": "538cd15c7d73d5a7466f8343e256923e77ab7113",
+    "file": "src/packaging/_manylinux.py",
+    "symbol": "_is_compatible",
+    "historical_signature": "def _is_compatible(name, arch, version): ...",
+    "target_signature": "def _is_compatible(arch, version): ...",
+    "historical_snippet": "_is_compatible(manylinux, \"x86_64\", glibc)",
+    "evolution_type": "parameter_removed",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Too many positional arguments for target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:2b389f3a1ae895d050e4afc5152877f2c100564a..538cd15c7d73d5a7466f8343e256923e77ab7113:src/packaging/_manylinux.py#_is_compatible",
+      "evolution_category": "parameter_removed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "PARAMETER_REMOVED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_is_compatible",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging._manylinux",
+      "callee": "_is_compatible",
+      "call_site_path": "tests/test_manylinux.py",
+      "call_site_line": 49,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Too many positional arguments for target signature."
+      ],
+      "call_shape": {
+        "positional_count": 3,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@2b389f3a1ae8..538cd15c7d73"
+    }
+  },
+  {
+    "case_id": "packaging-538cd15c-is-compatible-04",
+    "repository": "packaging",
+    "historical_commit": "2b389f3a1ae895d050e4afc5152877f2c100564a",
+    "target_commit": "538cd15c7d73d5a7466f8343e256923e77ab7113",
+    "file": "src/packaging/_manylinux.py",
+    "symbol": "_is_compatible",
+    "historical_signature": "def _is_compatible(name, arch, version): ...",
+    "target_signature": "def _is_compatible(arch, version): ...",
+    "historical_snippet": "_is_compatible(manylinux, \"x86_64\", glibc)",
+    "evolution_type": "parameter_removed",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Too many positional arguments for target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:2b389f3a1ae895d050e4afc5152877f2c100564a..538cd15c7d73d5a7466f8343e256923e77ab7113:src/packaging/_manylinux.py#_is_compatible",
+      "evolution_category": "parameter_removed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "PARAMETER_REMOVED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_is_compatible",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging._manylinux",
+      "callee": "_is_compatible",
+      "call_site_path": "tests/test_manylinux.py",
+      "call_site_line": 61,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Too many positional arguments for target signature."
+      ],
+      "call_shape": {
+        "positional_count": 3,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@2b389f3a1ae8..538cd15c7d73"
+    }
+  },
+  {
+    "case_id": "packaging-538cd15c-is-compatible-05",
+    "repository": "packaging",
+    "historical_commit": "2b389f3a1ae895d050e4afc5152877f2c100564a",
+    "target_commit": "538cd15c7d73d5a7466f8343e256923e77ab7113",
+    "file": "src/packaging/_manylinux.py",
+    "symbol": "_is_compatible",
+    "historical_signature": "def _is_compatible(name, arch, version): ...",
+    "target_signature": "def _is_compatible(arch, version): ...",
+    "historical_snippet": "_is_compatible(\"any\", \"any\", (2, 0))",
+    "evolution_type": "parameter_removed",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Too many positional arguments for target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:2b389f3a1ae895d050e4afc5152877f2c100564a..538cd15c7d73d5a7466f8343e256923e77ab7113:src/packaging/_manylinux.py#_is_compatible",
+      "evolution_category": "parameter_removed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "PARAMETER_REMOVED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_is_compatible",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging._manylinux",
+      "callee": "_is_compatible",
+      "call_site_path": "tests/test_manylinux.py",
+      "call_site_line": 155,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Too many positional arguments for target signature."
+      ],
+      "call_shape": {
+        "positional_count": 3,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@2b389f3a1ae8..538cd15c7d73"
+    }
+  },
+  {
+    "case_id": "packaging-538cd15c-is-compatible-06",
+    "repository": "packaging",
+    "historical_commit": "2b389f3a1ae895d050e4afc5152877f2c100564a",
+    "target_commit": "538cd15c7d73d5a7466f8343e256923e77ab7113",
+    "file": "src/packaging/_manylinux.py",
+    "symbol": "_is_compatible",
+    "historical_signature": "def _is_compatible(name, arch, version): ...",
+    "target_signature": "def _is_compatible(arch, version): ...",
+    "historical_snippet": "_is_compatible(\"\", \"any\", (2, 4))",
+    "evolution_type": "parameter_removed",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Too many positional arguments for target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:2b389f3a1ae895d050e4afc5152877f2c100564a..538cd15c7d73d5a7466f8343e256923e77ab7113:src/packaging/_manylinux.py#_is_compatible",
+      "evolution_category": "parameter_removed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "PARAMETER_REMOVED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_is_compatible",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging._manylinux",
+      "callee": "_is_compatible",
+      "call_site_path": "tests/test_manylinux.py",
+      "call_site_line": 160,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Too many positional arguments for target signature."
+      ],
+      "call_shape": {
+        "positional_count": 3,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@2b389f3a1ae8..538cd15c7d73"
+    }
+  },
+  {
+    "case_id": "packaging-538cd15c-is-compatible-07",
+    "repository": "packaging",
+    "historical_commit": "2b389f3a1ae895d050e4afc5152877f2c100564a",
+    "target_commit": "538cd15c7d73d5a7466f8343e256923e77ab7113",
+    "file": "src/packaging/_manylinux.py",
+    "symbol": "_is_compatible",
+    "historical_signature": "def _is_compatible(name, arch, version): ...",
+    "target_signature": "def _is_compatible(arch, version): ...",
+    "historical_snippet": "_is_compatible(\"any\", \"any\", (2, 4))",
+    "evolution_type": "parameter_removed",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Too many positional arguments for target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:2b389f3a1ae895d050e4afc5152877f2c100564a..538cd15c7d73d5a7466f8343e256923e77ab7113:src/packaging/_manylinux.py#_is_compatible",
+      "evolution_category": "parameter_removed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "PARAMETER_REMOVED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_is_compatible",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging._manylinux",
+      "callee": "_is_compatible",
+      "call_site_path": "tests/test_manylinux.py",
+      "call_site_line": 165,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Too many positional arguments for target signature."
+      ],
+      "call_shape": {
+        "positional_count": 3,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@2b389f3a1ae8..538cd15c7d73"
+    }
+  },
+  {
+    "case_id": "packaging-538cd15c-is-compatible-08",
+    "repository": "packaging",
+    "historical_commit": "2b389f3a1ae895d050e4afc5152877f2c100564a",
+    "target_commit": "538cd15c7d73d5a7466f8343e256923e77ab7113",
+    "file": "src/packaging/_manylinux.py",
+    "symbol": "_is_compatible",
+    "historical_signature": "def _is_compatible(name, arch, version): ...",
+    "target_signature": "def _is_compatible(arch, version): ...",
+    "historical_snippet": "_is_compatible(\"manylinux1\", \"any\", version)",
+    "evolution_type": "parameter_removed",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Too many positional arguments for target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:2b389f3a1ae895d050e4afc5152877f2c100564a..538cd15c7d73d5a7466f8343e256923e77ab7113:src/packaging/_manylinux.py#_is_compatible",
+      "evolution_category": "parameter_removed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "PARAMETER_REMOVED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_is_compatible",
+      "symbol_kind": "function",
+      "defining_module": "src.packaging._manylinux",
+      "callee": "_is_compatible",
+      "call_site_path": "tests/test_manylinux.py",
+      "call_site_line": 70,
+      "call_site_count": 8,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 8,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Too many positional arguments for target signature."
+      ],
+      "call_shape": {
+        "positional_count": 3,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@2b389f3a1ae8..538cd15c7d73"
+    }
+  },
+  {
+    "case_id": "packaging-31435f49-parse-requirement-01",
+    "repository": "packaging",
+    "historical_commit": "5b0f1b29d69be011ca7e3a9cc8178d473946e877",
+    "target_commit": "31435f490e0b82cb952997d1f4b941605e14e39b",
+    "file": "packaging/_parser.py",
+    "symbol": "_parse_requirement",
+    "historical_signature": "def _parse_requirement(tokens): ...",
+    "target_signature": "def _parse_requirement(tokenizer): ...",
+    "historical_snippet": "_parse_requirement(Tokenizer(source, rules=DEFAULT_RULES))",
+    "evolution_type": "parameter_renamed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:5b0f1b29d69be011ca7e3a9cc8178d473946e877..31435f490e0b82cb952997d1f4b941605e14e39b:packaging/_parser.py#_parse_requirement",
+      "evolution_category": "parameter_renamed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_parse_requirement",
+      "symbol_kind": "function",
+      "defining_module": "packaging._parser",
+      "callee": "_parse_requirement",
+      "call_site_path": "packaging/_parser.py",
+      "call_site_line": 66,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@5b0f1b29d69b..31435f490e0b"
+    }
+  },
+  {
+    "case_id": "packaging-31435f49-parse-marker-expr-01",
+    "repository": "packaging",
+    "historical_commit": "5b0f1b29d69be011ca7e3a9cc8178d473946e877",
+    "target_commit": "31435f490e0b82cb952997d1f4b941605e14e39b",
+    "file": "packaging/_parser.py",
+    "symbol": "_parse_marker_expr",
+    "historical_signature": "def _parse_marker_expr(tokens): ...",
+    "target_signature": "def _parse_marker_expr(tokenizer): ...",
+    "historical_snippet": "_parse_marker_expr(Tokenizer(source, rules=DEFAULT_RULES))",
+    "evolution_type": "parameter_renamed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:5b0f1b29d69be011ca7e3a9cc8178d473946e877..31435f490e0b82cb952997d1f4b941605e14e39b:packaging/_parser.py#_parse_marker_expr",
+      "evolution_category": "parameter_renamed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_parse_marker_expr",
+      "symbol_kind": "function",
+      "defining_module": "packaging._parser",
+      "callee": "_parse_marker_expr",
+      "call_site_path": "packaging/_parser.py",
+      "call_site_line": 147,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@5b0f1b29d69b..31435f490e0b"
+    }
+  },
+  {
+    "case_id": "packaging-31435f49-tokenizer-01",
+    "repository": "packaging",
+    "historical_commit": "5b0f1b29d69be011ca7e3a9cc8178d473946e877",
+    "target_commit": "31435f490e0b82cb952997d1f4b941605e14e39b",
+    "file": "packaging/_tokenizer.py",
+    "symbol": "Tokenizer",
+    "historical_signature": "class Tokenizer:\n    def __init__(self, source, *, rules=...): ...",
+    "target_signature": "class Tokenizer:\n    def __init__(self, source, *, rules): ...",
+    "historical_snippet": "Tokenizer(source, rules=DEFAULT_RULES)",
+    "evolution_type": "signature_changed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:5b0f1b29d69be011ca7e3a9cc8178d473946e877..31435f490e0b82cb952997d1f4b941605e14e39b:packaging/_tokenizer.py#Tokenizer",
+      "evolution_category": "signature_changed",
+      "evolution_events": [
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "Tokenizer",
+      "symbol_kind": "constructor",
+      "defining_module": "packaging._tokenizer",
+      "callee": "Tokenizer",
+      "call_site_path": "packaging/_parser.py",
+      "call_site_line": 66,
+      "call_site_count": 2,
+      "event_compatible_count": 2,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": [
+          "rules"
+        ]
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@5b0f1b29d69b..31435f490e0b"
+    }
+  },
+  {
+    "case_id": "packaging-31435f49-tokenizer-02",
+    "repository": "packaging",
+    "historical_commit": "5b0f1b29d69be011ca7e3a9cc8178d473946e877",
+    "target_commit": "31435f490e0b82cb952997d1f4b941605e14e39b",
+    "file": "packaging/_tokenizer.py",
+    "symbol": "Tokenizer",
+    "historical_signature": "class Tokenizer:\n    def __init__(self, source, *, rules=...): ...",
+    "target_signature": "class Tokenizer:\n    def __init__(self, source, *, rules): ...",
+    "historical_snippet": "Tokenizer(source, rules=DEFAULT_RULES)",
+    "evolution_type": "signature_changed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:5b0f1b29d69be011ca7e3a9cc8178d473946e877..31435f490e0b82cb952997d1f4b941605e14e39b:packaging/_tokenizer.py#Tokenizer",
+      "evolution_category": "signature_changed",
+      "evolution_events": [
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "Tokenizer",
+      "symbol_kind": "constructor",
+      "defining_module": "packaging._tokenizer",
+      "callee": "Tokenizer",
+      "call_site_path": "packaging/_parser.py",
+      "call_site_line": 147,
+      "call_site_count": 2,
+      "event_compatible_count": 2,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": [
+          "rules"
+        ]
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@5b0f1b29d69b..31435f490e0b"
+    }
+  },
+  {
+    "case_id": "packaging-6f820245-tokenizer-01",
+    "repository": "packaging",
+    "historical_commit": "dc8582dfa3ea5dd9b13651b8be2141a06ec1bc5a",
+    "target_commit": "6f82024515ca44eba2d659bfeaebe40fb6cfcbb7",
+    "file": "packaging/_tokenizer.py",
+    "symbol": "Tokenizer",
+    "historical_signature": "class Tokenizer:\n    def __init__(self, source, rules=...): ...",
+    "target_signature": "class Tokenizer:\n    def __init__(self, source, *, rules=...): ...",
+    "historical_snippet": "Tokenizer(requirement)",
+    "evolution_type": "signature_changed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:dc8582dfa3ea5dd9b13651b8be2141a06ec1bc5a..6f82024515ca44eba2d659bfeaebe40fb6cfcbb7:packaging/_tokenizer.py#Tokenizer",
+      "evolution_category": "signature_changed",
+      "evolution_events": [
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "Tokenizer",
+      "symbol_kind": "constructor",
+      "defining_module": "packaging._tokenizer",
+      "callee": "Tokenizer",
+      "call_site_path": "packaging/_parser.py",
+      "call_site_line": 70,
+      "call_site_count": 2,
+      "event_compatible_count": 2,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@dc8582dfa3ea..6f82024515ca"
+    }
+  },
+  {
+    "case_id": "packaging-6f820245-tokenizer-02",
+    "repository": "packaging",
+    "historical_commit": "dc8582dfa3ea5dd9b13651b8be2141a06ec1bc5a",
+    "target_commit": "6f82024515ca44eba2d659bfeaebe40fb6cfcbb7",
+    "file": "packaging/_tokenizer.py",
+    "symbol": "Tokenizer",
+    "historical_signature": "class Tokenizer:\n    def __init__(self, source, rules=...): ...",
+    "target_signature": "class Tokenizer:\n    def __init__(self, source, *, rules=...): ...",
+    "historical_snippet": "Tokenizer(marker)",
+    "evolution_type": "signature_changed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:dc8582dfa3ea5dd9b13651b8be2141a06ec1bc5a..6f82024515ca44eba2d659bfeaebe40fb6cfcbb7:packaging/_tokenizer.py#Tokenizer",
+      "evolution_category": "signature_changed",
+      "evolution_events": [
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "Tokenizer",
+      "symbol_kind": "constructor",
+      "defining_module": "packaging._tokenizer",
+      "callee": "Tokenizer",
+      "call_site_path": "packaging/markers.py",
+      "call_site_line": 190,
+      "call_site_count": 2,
+      "event_compatible_count": 2,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@dc8582dfa3ea..6f82024515ca"
+    }
+  },
+  {
+    "case_id": "packaging-93852765-is-linux-armhf-01",
+    "repository": "packaging",
+    "historical_commit": "cb2b89f5ac9faf5d87af0ab3d4c345bc2727a0c5",
+    "target_commit": "93852765222ba7b408a83de9d755924df627fc81",
+    "file": "packaging/_manylinux.py",
+    "symbol": "_is_linux_armhf",
+    "historical_signature": "def _is_linux_armhf(): ...",
+    "target_signature": "def _is_linux_armhf(executable): ...",
+    "historical_snippet": "_is_linux_armhf()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'executable'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:cb2b89f5ac9faf5d87af0ab3d4c345bc2727a0c5..93852765222ba7b408a83de9d755924df627fc81:packaging/_manylinux.py#_is_linux_armhf",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_is_linux_armhf",
+      "symbol_kind": "function",
+      "defining_module": "packaging._manylinux",
+      "callee": "_is_linux_armhf",
+      "call_site_path": "packaging/_manylinux.py",
+      "call_site_line": 116,
+      "call_site_count": 2,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 2,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'executable'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@cb2b89f5ac9f..93852765222b"
+    }
+  },
+  {
+    "case_id": "packaging-93852765-is-linux-armhf-02",
+    "repository": "packaging",
+    "historical_commit": "cb2b89f5ac9faf5d87af0ab3d4c345bc2727a0c5",
+    "target_commit": "93852765222ba7b408a83de9d755924df627fc81",
+    "file": "packaging/_manylinux.py",
+    "symbol": "_is_linux_armhf",
+    "historical_signature": "def _is_linux_armhf(): ...",
+    "target_signature": "def _is_linux_armhf(executable): ...",
+    "historical_snippet": "_is_linux_armhf()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'executable'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:cb2b89f5ac9faf5d87af0ab3d4c345bc2727a0c5..93852765222ba7b408a83de9d755924df627fc81:packaging/_manylinux.py#_is_linux_armhf",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_is_linux_armhf",
+      "symbol_kind": "function",
+      "defining_module": "packaging._manylinux",
+      "callee": "_is_linux_armhf",
+      "call_site_path": "tests/test_manylinux.py",
+      "call_site_line": 172,
+      "call_site_count": 2,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 2,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'executable'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@cb2b89f5ac9f..93852765222b"
+    }
+  },
+  {
+    "case_id": "packaging-93852765-is-linux-i686-01",
+    "repository": "packaging",
+    "historical_commit": "cb2b89f5ac9faf5d87af0ab3d4c345bc2727a0c5",
+    "target_commit": "93852765222ba7b408a83de9d755924df627fc81",
+    "file": "packaging/_manylinux.py",
+    "symbol": "_is_linux_i686",
+    "historical_signature": "def _is_linux_i686(): ...",
+    "target_signature": "def _is_linux_i686(executable): ...",
+    "historical_snippet": "_is_linux_i686()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'executable'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:cb2b89f5ac9faf5d87af0ab3d4c345bc2727a0c5..93852765222ba7b408a83de9d755924df627fc81:packaging/_manylinux.py#_is_linux_i686",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_is_linux_i686",
+      "symbol_kind": "function",
+      "defining_module": "packaging._manylinux",
+      "callee": "_is_linux_i686",
+      "call_site_path": "packaging/_manylinux.py",
+      "call_site_line": 118,
+      "call_site_count": 2,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 2,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'executable'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@cb2b89f5ac9f..93852765222b"
+    }
+  },
+  {
+    "case_id": "packaging-93852765-is-linux-i686-02",
+    "repository": "packaging",
+    "historical_commit": "cb2b89f5ac9faf5d87af0ab3d4c345bc2727a0c5",
+    "target_commit": "93852765222ba7b408a83de9d755924df627fc81",
+    "file": "packaging/_manylinux.py",
+    "symbol": "_is_linux_i686",
+    "historical_signature": "def _is_linux_i686(): ...",
+    "target_signature": "def _is_linux_i686(executable): ...",
+    "historical_snippet": "_is_linux_i686()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'executable'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:cb2b89f5ac9faf5d87af0ab3d4c345bc2727a0c5..93852765222ba7b408a83de9d755924df627fc81:packaging/_manylinux.py#_is_linux_i686",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_is_linux_i686",
+      "symbol_kind": "function",
+      "defining_module": "packaging._manylinux",
+      "callee": "_is_linux_i686",
+      "call_site_path": "tests/test_manylinux.py",
+      "call_site_line": 177,
+      "call_site_count": 2,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 2,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'executable'."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@cb2b89f5ac9f..93852765222b"
+    }
+  },
+  {
+    "case_id": "packaging-93852765-have-compatible-abi-01",
+    "repository": "packaging",
+    "historical_commit": "cb2b89f5ac9faf5d87af0ab3d4c345bc2727a0c5",
+    "target_commit": "93852765222ba7b408a83de9d755924df627fc81",
+    "file": "packaging/_manylinux.py",
+    "symbol": "_have_compatible_abi",
+    "historical_signature": "def _have_compatible_abi(arch): ...",
+    "target_signature": "def _have_compatible_abi(executable, arch): ...",
+    "historical_snippet": "_have_compatible_abi(arch)",
+    "evolution_type": "parameter_renamed",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'arch'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:cb2b89f5ac9faf5d87af0ab3d4c345bc2727a0c5..93852765222ba7b408a83de9d755924df627fc81:packaging/_manylinux.py#_have_compatible_abi",
+      "evolution_category": "parameter_renamed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_have_compatible_abi",
+      "symbol_kind": "function",
+      "defining_module": "packaging._manylinux",
+      "callee": "_have_compatible_abi",
+      "call_site_path": "packaging/_manylinux.py",
+      "call_site_line": 268,
+      "call_site_count": 1,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 1,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'arch'."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@cb2b89f5ac9f..93852765222b"
+    }
+  },
+  {
+    "case_id": "packaging-e99b37ea-canonicalize-version-01",
+    "repository": "packaging",
+    "historical_commit": "5984e3b25f4fdee64aad20e98668c402f7ed5041",
+    "target_commit": "e99b37eae68da4016d8d015452a3c031e5d75e5d",
+    "file": "packaging/utils.py",
+    "symbol": "canonicalize_version",
+    "historical_signature": "def canonicalize_version(version): ...",
+    "target_signature": "def canonicalize_version(version, *, strip_trailing_zero=...): ...",
+    "historical_snippet": "canonicalize_version(self._spec[1])",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:5984e3b25f4fdee64aad20e98668c402f7ed5041..e99b37eae68da4016d8d015452a3c031e5d75e5d:packaging/utils.py#canonicalize_version",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "canonicalize_version",
+      "symbol_kind": "function",
+      "defining_module": "packaging.utils",
+      "callee": "canonicalize_version",
+      "call_site_path": "packaging/specifiers.py",
+      "call_site_line": 122,
+      "call_site_count": 2,
+      "event_compatible_count": 2,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@5984e3b25f4f..e99b37eae68d"
+    }
+  },
+  {
+    "case_id": "packaging-e99b37ea-canonicalize-version-02",
+    "repository": "packaging",
+    "historical_commit": "5984e3b25f4fdee64aad20e98668c402f7ed5041",
+    "target_commit": "e99b37eae68da4016d8d015452a3c031e5d75e5d",
+    "file": "packaging/utils.py",
+    "symbol": "canonicalize_version",
+    "historical_signature": "def canonicalize_version(version): ...",
+    "target_signature": "def canonicalize_version(version, *, strip_trailing_zero=...): ...",
+    "historical_snippet": "canonicalize_version(version)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:5984e3b25f4fdee64aad20e98668c402f7ed5041..e99b37eae68da4016d8d015452a3c031e5d75e5d:packaging/utils.py#canonicalize_version",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "canonicalize_version",
+      "symbol_kind": "function",
+      "defining_module": "packaging.utils",
+      "callee": "canonicalize_version",
+      "call_site_path": "tests/test_utils.py",
+      "call_site_line": 56,
+      "call_site_count": 2,
+      "event_compatible_count": 2,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@5984e3b25f4f..e99b37eae68d"
+    }
+  },
+  {
+    "case_id": "packaging-320a305b-cpython-tags-01",
+    "repository": "packaging",
+    "historical_commit": "bcd68bca7cb3d855e98c1515349306fdc8647f3d",
+    "target_commit": "320a305b4d3066071aafa921b4641a68ede2c8ae",
+    "file": "packaging/tags.py",
+    "symbol": "cpython_tags",
+    "historical_signature": "def cpython_tags(python_version=..., abis=..., platforms=..., **kwargs): ...",
+    "target_signature": "def cpython_tags(python_version=..., abis=..., platforms=..., *, warn=...): ...",
+    "historical_snippet": "cpython_tags(warn=warn)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:bcd68bca7cb3d855e98c1515349306fdc8647f3d..320a305b4d3066071aafa921b4641a68ede2c8ae:packaging/tags.py#cpython_tags",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "cpython_tags",
+      "symbol_kind": "function",
+      "defining_module": "packaging.tags",
+      "callee": "cpython_tags",
+      "call_site_path": "packaging/tags.py",
+      "call_site_line": 794,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": [
+          "warn"
+        ]
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@bcd68bca7cb3..320a305b4d30"
+    }
+  },
+  {
+    "case_id": "packaging-320a305b-generic-tags-01",
+    "repository": "packaging",
+    "historical_commit": "bcd68bca7cb3d855e98c1515349306fdc8647f3d",
+    "target_commit": "320a305b4d3066071aafa921b4641a68ede2c8ae",
+    "file": "packaging/tags.py",
+    "symbol": "generic_tags",
+    "historical_signature": "def generic_tags(interpreter=..., abis=..., platforms=..., **kwargs): ...",
+    "target_signature": "def generic_tags(interpreter=..., abis=..., platforms=..., *, warn=...): ...",
+    "historical_snippet": "generic_tags()",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:bcd68bca7cb3d855e98c1515349306fdc8647f3d..320a305b4d3066071aafa921b4641a68ede2c8ae:packaging/tags.py#generic_tags",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "generic_tags",
+      "symbol_kind": "function",
+      "defining_module": "packaging.tags",
+      "callee": "generic_tags",
+      "call_site_path": "packaging/tags.py",
+      "call_site_line": 796,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@bcd68bca7cb3..320a305b4d30"
+    }
+  },
+  {
+    "case_id": "packaging-320a305b-interpreter-version-01",
+    "repository": "packaging",
+    "historical_commit": "bcd68bca7cb3d855e98c1515349306fdc8647f3d",
+    "target_commit": "320a305b4d3066071aafa921b4641a68ede2c8ae",
+    "file": "packaging/tags.py",
+    "symbol": "interpreter_version",
+    "historical_signature": "def interpreter_version(**kwargs): ...",
+    "target_signature": "def interpreter_version(*, warn=...): ...",
+    "historical_snippet": "interpreter_version(warn=warn)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:bcd68bca7cb3d855e98c1515349306fdc8647f3d..320a305b4d3066071aafa921b4641a68ede2c8ae:packaging/tags.py#interpreter_version",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "interpreter_version",
+      "symbol_kind": "function",
+      "defining_module": "packaging.tags",
+      "callee": "interpreter_version",
+      "call_site_path": "packaging/tags.py",
+      "call_site_line": 286,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 0,
+        "keywords": [
+          "warn"
+        ]
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@bcd68bca7cb3..320a305b4d30"
+    }
+  },
+  {
+    "case_id": "packaging-34ec49f0-canonicalize-version-01",
+    "repository": "packaging",
+    "historical_commit": "1a7f729d3b01acb0357a0a37b88c9befeceece22",
+    "target_commit": "34ec49f0b75990bae4db75769b49508bf8791513",
+    "file": "packaging/utils.py",
+    "symbol": "canonicalize_version",
+    "historical_signature": "def canonicalize_version(_version): ...",
+    "target_signature": "def canonicalize_version(version): ...",
+    "historical_snippet": "canonicalize_version(self._spec[1])",
+    "evolution_type": "parameter_renamed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:1a7f729d3b01acb0357a0a37b88c9befeceece22..34ec49f0b75990bae4db75769b49508bf8791513:packaging/utils.py#canonicalize_version",
+      "evolution_category": "parameter_renamed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "canonicalize_version",
+      "symbol_kind": "function",
+      "defining_module": "packaging.utils",
+      "callee": "canonicalize_version",
+      "call_site_path": "packaging/specifiers.py",
+      "call_site_line": 129,
+      "call_site_count": 2,
+      "event_compatible_count": 2,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@1a7f729d3b01..34ec49f0b759"
+    }
+  },
+  {
+    "case_id": "packaging-34ec49f0-canonicalize-version-02",
+    "repository": "packaging",
+    "historical_commit": "1a7f729d3b01acb0357a0a37b88c9befeceece22",
+    "target_commit": "34ec49f0b75990bae4db75769b49508bf8791513",
+    "file": "packaging/utils.py",
+    "symbol": "canonicalize_version",
+    "historical_signature": "def canonicalize_version(_version): ...",
+    "target_signature": "def canonicalize_version(version): ...",
+    "historical_snippet": "canonicalize_version(version)",
+    "evolution_type": "parameter_renamed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:1a7f729d3b01acb0357a0a37b88c9befeceece22..34ec49f0b75990bae4db75769b49508bf8791513:packaging/utils.py#canonicalize_version",
+      "evolution_category": "parameter_renamed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "canonicalize_version",
+      "symbol_kind": "function",
+      "defining_module": "packaging.utils",
+      "callee": "canonicalize_version",
+      "call_site_path": "tests/test_utils.py",
+      "call_site_line": 47,
+      "call_site_count": 2,
+      "event_compatible_count": 2,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@1a7f729d3b01..34ec49f0b759"
+    }
+  },
+  {
+    "case_id": "packaging-28a2e2bb-is-manylinux-compatible-01",
+    "repository": "packaging",
+    "historical_commit": "19fbc45b24ca0d577c9b256bb404b0dbaf4903da",
+    "target_commit": "28a2e2bb88a8d3fdc4035783597e22a53eff4445",
+    "file": "packaging/tags.py",
+    "symbol": "_is_manylinux_compatible",
+    "historical_signature": "def _is_manylinux_compatible(name, glibc_version): ...",
+    "target_signature": "def _is_manylinux_compatible(name, arch, glibc_version): ...",
+    "historical_snippet": "_is_manylinux_compatible(name, glibc_version)",
+    "evolution_type": "parameter_renamed",
+    "api_changed": true,
+    "ground_truth_compatible": false,
+    "ground_truth_reason": "Missing required argument 'glibc_version'.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:19fbc45b24ca0d577c9b256bb404b0dbaf4903da..28a2e2bb88a8d3fdc4035783597e22a53eff4445:packaging/tags.py#_is_manylinux_compatible",
+      "evolution_category": "parameter_renamed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_is_manylinux_compatible",
+      "symbol_kind": "function",
+      "defining_module": "packaging.tags",
+      "callee": "_is_manylinux_compatible",
+      "call_site_path": "packaging/tags.py",
+      "call_site_line": 681,
+      "call_site_count": 1,
+      "event_compatible_count": 0,
+      "event_incompatible_count": 1,
+      "decision": "drop",
+      "compatibility_reasons": [
+        "Missing required argument 'glibc_version'."
+      ],
+      "call_shape": {
+        "positional_count": 2,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@19fbc45b24ca..28a2e2bb88a8"
+    }
+  },
+  {
+    "case_id": "packaging-6b2ede66-cpython-abis-01",
+    "repository": "packaging",
+    "historical_commit": "c95460726f8642da20eff22f4f627744f499a7ca",
+    "target_commit": "6b2ede66fc33214c9b1e77b64f229f68925b6f4f",
+    "file": "packaging/tags.py",
+    "symbol": "_cpython_abis",
+    "historical_signature": "def _cpython_abis(py_version): ...",
+    "target_signature": "def _cpython_abis(py_version, warn=...): ...",
+    "historical_snippet": "_cpython_abis(py_version)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:c95460726f8642da20eff22f4f627744f499a7ca..6b2ede66fc33214c9b1e77b64f229f68925b6f4f:packaging/tags.py#_cpython_abis",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_cpython_abis",
+      "symbol_kind": "function",
+      "defining_module": "packaging.tags",
+      "callee": "_cpython_abis",
+      "call_site_path": "packaging/tags.py",
+      "call_site_line": 485,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@c95460726f86..6b2ede66fc33"
+    }
+  },
+  {
+    "case_id": "packaging-6b2ede66-generic-interpreter-01",
+    "repository": "packaging",
+    "historical_commit": "c95460726f8642da20eff22f4f627744f499a7ca",
+    "target_commit": "6b2ede66fc33214c9b1e77b64f229f68925b6f4f",
+    "file": "packaging/tags.py",
+    "symbol": "_generic_interpreter",
+    "historical_signature": "def _generic_interpreter(name, py_version): ...",
+    "target_signature": "def _generic_interpreter(name, py_version, warn=...): ...",
+    "historical_snippet": "_generic_interpreter(interpreter_name, py_version)",
+    "evolution_type": "parameter_added",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:c95460726f8642da20eff22f4f627744f499a7ca..6b2ede66fc33214c9b1e77b64f229f68925b6f4f:packaging/tags.py#_generic_interpreter",
+      "evolution_category": "parameter_added",
+      "evolution_events": [
+        "PARAMETER_ADDED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_generic_interpreter",
+      "symbol_kind": "function",
+      "defining_module": "packaging.tags",
+      "callee": "_generic_interpreter",
+      "call_site_path": "packaging/tags.py",
+      "call_site_line": 494,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 2,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@c95460726f86..6b2ede66fc33"
+    }
+  },
+  {
+    "case_id": "packaging-8fb32c75-canonicalize-version-01",
+    "repository": "packaging",
+    "historical_commit": "2f8a31c0fb5a3e566592678a1281f8ff66217af5",
+    "target_commit": "8fb32c75a6a01d633dde87a5c5913b5be5f75622",
+    "file": "packaging/utils.py",
+    "symbol": "canonicalize_version",
+    "historical_signature": "def canonicalize_version(version): ...",
+    "target_signature": "def canonicalize_version(_version): ...",
+    "historical_snippet": "canonicalize_version(version)",
+    "evolution_type": "parameter_renamed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:2f8a31c0fb5a3e566592678a1281f8ff66217af5..8fb32c75a6a01d633dde87a5c5913b5be5f75622:packaging/utils.py#canonicalize_version",
+      "evolution_category": "parameter_renamed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "canonicalize_version",
+      "symbol_kind": "function",
+      "defining_module": "packaging.utils",
+      "callee": "canonicalize_version",
+      "call_site_path": "tests/test_utils.py",
+      "call_site_line": 47,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@2f8a31c0fb5a..8fb32c75a6a0"
+    }
+  },
+  {
+    "case_id": "packaging-fda938fa-cpython-tags-01",
+    "repository": "packaging",
+    "historical_commit": "33bf9990ac9084237a479cdd65f5e398a25d047b",
+    "target_commit": "fda938fa3372363600ab4b7a81267215f8b7b9c3",
+    "file": "packaging/tags.py",
+    "symbol": "_cpython_tags",
+    "historical_signature": "def _cpython_tags(py_version, interpreter, abi, platforms): ...",
+    "target_signature": "def _cpython_tags(py_version, interpreter, abis, platforms): ...",
+    "historical_snippet": "_cpython_tags(py_version, interpreter, abi, platforms)",
+    "evolution_type": "parameter_renamed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:33bf9990ac9084237a479cdd65f5e398a25d047b..fda938fa3372363600ab4b7a81267215f8b7b9c3:packaging/tags.py#_cpython_tags",
+      "evolution_category": "parameter_renamed",
+      "evolution_events": [
+        "PARAMETER_RENAMED",
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "_cpython_tags",
+      "symbol_kind": "function",
+      "defining_module": "packaging.tags",
+      "callee": "_cpython_tags",
+      "call_site_path": "packaging/tags.py",
+      "call_site_line": 370,
+      "call_site_count": 1,
+      "event_compatible_count": 1,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 4,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@33bf9990ac90..fda938fa3372"
+    }
+  },
+  {
+    "case_id": "packaging-c0b59f0b-specifier-01",
+    "repository": "packaging",
+    "historical_commit": "9a97ee389038dfc0f232df7f3080b3eb51693552",
+    "target_commit": "c0b59f0b0316b0115ae33a852ed6e4068b69a91c",
+    "file": "packaging/version.py",
+    "symbol": "Specifier",
+    "historical_signature": "class Specifier:\n    def __init__(self, specs, prereleases=...): ...",
+    "target_signature": "class Specifier:\n    def __init__(self, specs=..., prereleases=...): ...",
+    "historical_snippet": "Specifier(other)",
+    "evolution_type": "signature_changed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:9a97ee389038dfc0f232df7f3080b3eb51693552..c0b59f0b0316b0115ae33a852ed6e4068b69a91c:packaging/version.py#Specifier",
+      "evolution_category": "signature_changed",
+      "evolution_events": [
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "Specifier",
+      "symbol_kind": "constructor",
+      "defining_module": "packaging.version",
+      "callee": "Specifier",
+      "call_site_path": "packaging/version.py",
+      "call_site_line": 472,
+      "call_site_count": 8,
+      "event_compatible_count": 8,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@9a97ee389038..c0b59f0b0316"
+    }
+  },
+  {
+    "case_id": "packaging-c0b59f0b-specifier-02",
+    "repository": "packaging",
+    "historical_commit": "9a97ee389038dfc0f232df7f3080b3eb51693552",
+    "target_commit": "c0b59f0b0316b0115ae33a852ed6e4068b69a91c",
+    "file": "packaging/version.py",
+    "symbol": "Specifier",
+    "historical_signature": "class Specifier:\n    def __init__(self, specs, prereleases=...): ...",
+    "target_signature": "class Specifier:\n    def __init__(self, specs=..., prereleases=...): ...",
+    "historical_snippet": "Specifier(other)",
+    "evolution_type": "signature_changed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:9a97ee389038dfc0f232df7f3080b3eb51693552..c0b59f0b0316b0115ae33a852ed6e4068b69a91c:packaging/version.py#Specifier",
+      "evolution_category": "signature_changed",
+      "evolution_events": [
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "Specifier",
+      "symbol_kind": "constructor",
+      "defining_module": "packaging.version",
+      "callee": "Specifier",
+      "call_site_path": "packaging/version.py",
+      "call_site_line": 480,
+      "call_site_count": 8,
+      "event_compatible_count": 8,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@9a97ee389038..c0b59f0b0316"
+    }
+  },
+  {
+    "case_id": "packaging-c0b59f0b-specifier-03",
+    "repository": "packaging",
+    "historical_commit": "9a97ee389038dfc0f232df7f3080b3eb51693552",
+    "target_commit": "c0b59f0b0316b0115ae33a852ed6e4068b69a91c",
+    "file": "packaging/version.py",
+    "symbol": "Specifier",
+    "historical_signature": "class Specifier:\n    def __init__(self, specs, prereleases=...): ...",
+    "target_signature": "class Specifier:\n    def __init__(self, specs=..., prereleases=...): ...",
+    "historical_snippet": "Specifier(other)",
+    "evolution_type": "signature_changed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:9a97ee389038dfc0f232df7f3080b3eb51693552..c0b59f0b0316b0115ae33a852ed6e4068b69a91c:packaging/version.py#Specifier",
+      "evolution_category": "signature_changed",
+      "evolution_events": [
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "Specifier",
+      "symbol_kind": "constructor",
+      "defining_module": "packaging.version",
+      "callee": "Specifier",
+      "call_site_path": "packaging/version.py",
+      "call_site_line": 488,
+      "call_site_count": 8,
+      "event_compatible_count": 8,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@9a97ee389038..c0b59f0b0316"
+    }
+  },
+  {
+    "case_id": "packaging-c0b59f0b-specifier-04",
+    "repository": "packaging",
+    "historical_commit": "9a97ee389038dfc0f232df7f3080b3eb51693552",
+    "target_commit": "c0b59f0b0316b0115ae33a852ed6e4068b69a91c",
+    "file": "packaging/version.py",
+    "symbol": "Specifier",
+    "historical_signature": "class Specifier:\n    def __init__(self, specs, prereleases=...): ...",
+    "target_signature": "class Specifier:\n    def __init__(self, specs=..., prereleases=...): ...",
+    "historical_snippet": "Specifier(specifier)",
+    "evolution_type": "signature_changed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:9a97ee389038dfc0f232df7f3080b3eb51693552..c0b59f0b0316b0115ae33a852ed6e4068b69a91c:packaging/version.py#Specifier",
+      "evolution_category": "signature_changed",
+      "evolution_events": [
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "Specifier",
+      "symbol_kind": "constructor",
+      "defining_module": "packaging.version",
+      "callee": "Specifier",
+      "call_site_path": "tests/test_version.py",
+      "call_site_line": 599,
+      "call_site_count": 8,
+      "event_compatible_count": 8,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@9a97ee389038..c0b59f0b0316"
+    }
+  },
+  {
+    "case_id": "packaging-c0b59f0b-specifier-05",
+    "repository": "packaging",
+    "historical_commit": "9a97ee389038dfc0f232df7f3080b3eb51693552",
+    "target_commit": "c0b59f0b0316b0115ae33a852ed6e4068b69a91c",
+    "file": "packaging/version.py",
+    "symbol": "Specifier",
+    "historical_signature": "class Specifier:\n    def __init__(self, specs, prereleases=...): ...",
+    "target_signature": "class Specifier:\n    def __init__(self, specs=..., prereleases=...): ...",
+    "historical_snippet": "Specifier(specifier)",
+    "evolution_type": "signature_changed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:9a97ee389038dfc0f232df7f3080b3eb51693552..c0b59f0b0316b0115ae33a852ed6e4068b69a91c:packaging/version.py#Specifier",
+      "evolution_category": "signature_changed",
+      "evolution_events": [
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "Specifier",
+      "symbol_kind": "constructor",
+      "defining_module": "packaging.version",
+      "callee": "Specifier",
+      "call_site_path": "tests/test_version.py",
+      "call_site_line": 805,
+      "call_site_count": 8,
+      "event_compatible_count": 8,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@9a97ee389038..c0b59f0b0316"
+    }
+  },
+  {
+    "case_id": "packaging-c0b59f0b-specifier-06",
+    "repository": "packaging",
+    "historical_commit": "9a97ee389038dfc0f232df7f3080b3eb51693552",
+    "target_commit": "c0b59f0b0316b0115ae33a852ed6e4068b69a91c",
+    "file": "packaging/version.py",
+    "symbol": "Specifier",
+    "historical_signature": "class Specifier:\n    def __init__(self, specs, prereleases=...): ...",
+    "target_signature": "class Specifier:\n    def __init__(self, specs=..., prereleases=...): ...",
+    "historical_snippet": "Specifier(specifiers[0])",
+    "evolution_type": "signature_changed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:9a97ee389038dfc0f232df7f3080b3eb51693552..c0b59f0b0316b0115ae33a852ed6e4068b69a91c:packaging/version.py#Specifier",
+      "evolution_category": "signature_changed",
+      "evolution_events": [
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "Specifier",
+      "symbol_kind": "constructor",
+      "defining_module": "packaging.version",
+      "callee": "Specifier",
+      "call_site_path": "tests/test_version.py",
+      "call_site_line": 824,
+      "call_site_count": 8,
+      "event_compatible_count": 8,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@9a97ee389038..c0b59f0b0316"
+    }
+  },
+  {
+    "case_id": "packaging-c0b59f0b-specifier-07",
+    "repository": "packaging",
+    "historical_commit": "9a97ee389038dfc0f232df7f3080b3eb51693552",
+    "target_commit": "c0b59f0b0316b0115ae33a852ed6e4068b69a91c",
+    "file": "packaging/version.py",
+    "symbol": "Specifier",
+    "historical_signature": "class Specifier:\n    def __init__(self, specs, prereleases=...): ...",
+    "target_signature": "class Specifier:\n    def __init__(self, specs=..., prereleases=...): ...",
+    "historical_snippet": "Specifier(specifiers[0])",
+    "evolution_type": "signature_changed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:9a97ee389038dfc0f232df7f3080b3eb51693552..c0b59f0b0316b0115ae33a852ed6e4068b69a91c:packaging/version.py#Specifier",
+      "evolution_category": "signature_changed",
+      "evolution_events": [
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "Specifier",
+      "symbol_kind": "constructor",
+      "defining_module": "packaging.version",
+      "callee": "Specifier",
+      "call_site_path": "tests/test_version.py",
+      "call_site_line": 830,
+      "call_site_count": 8,
+      "event_compatible_count": 8,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@9a97ee389038..c0b59f0b0316"
+    }
+  },
+  {
+    "case_id": "packaging-c0b59f0b-specifier-08",
+    "repository": "packaging",
+    "historical_commit": "9a97ee389038dfc0f232df7f3080b3eb51693552",
+    "target_commit": "c0b59f0b0316b0115ae33a852ed6e4068b69a91c",
+    "file": "packaging/version.py",
+    "symbol": "Specifier",
+    "historical_signature": "class Specifier:\n    def __init__(self, specs, prereleases=...): ...",
+    "target_signature": "class Specifier:\n    def __init__(self, specs=..., prereleases=...): ...",
+    "historical_snippet": "Specifier(spec)",
+    "evolution_type": "signature_changed",
+    "api_changed": true,
+    "ground_truth_compatible": true,
+    "ground_truth_reason": "Historical call is valid against target signature.",
+    "source": "mined",
+    "commit_distance": 1,
+    "metadata": {
+      "evolution_event_id": "packaging:9a97ee389038dfc0f232df7f3080b3eb51693552..c0b59f0b0316b0115ae33a852ed6e4068b69a91c:packaging/version.py#Specifier",
+      "evolution_category": "signature_changed",
+      "evolution_events": [
+        "SIGNATURE_CHANGED"
+      ],
+      "definition_symbol": "Specifier",
+      "symbol_kind": "constructor",
+      "defining_module": "packaging.version",
+      "callee": "Specifier",
+      "call_site_path": "tests/test_version.py",
+      "call_site_line": 1088,
+      "call_site_count": 8,
+      "event_compatible_count": 8,
+      "event_incompatible_count": 0,
+      "decision": "keep",
+      "compatibility_reasons": [
+        "Historical call is valid against target signature."
+      ],
+      "call_shape": {
+        "positional_count": 1,
+        "keywords": []
+      },
+      "compatibility_source": "janus.scoring.engine.assess_compatibility",
+      "repository_url": "https://github.com/pypa/packaging.git",
+      "mined_revision": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+      "provenance": "packaging@9a97ee389038..c0b59f0b0316"
+    }
+  }
+]
