@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# JANUS V2 git mining clones (recreated on demand)
+.janus_mine/

@@ -23,6 +23,30 @@ documented, and verified.
 python -m pytest
 ```
 
+## Validated V2 Real Prevalence
+
+V2 mines real Python API evolution and the real historical call sites of the
+changed APIs across nine mature repositories, then scores each mined call with
+the V1 static engine. The committed run covers 15,387 commits, 700 usable
+evolution events, and 2,269 mined historical usages: 1,779 (78.4%) of those
+usages remain statically compatible with the new signature and 490 (21.6%) do
+not, and 72 events have mixed outcomes across their usages.
+
+CHANGE-ONLY drops compatible historical code whenever its API changed; on the
+mined dataset that is 1,779 disagreements in one direction and 0 in the other.
+These are counted disagreements on mined records, not a measured accuracy
+advantage: mined labels are JANUS STATIC-ONLY verdicts, not independent ground
+truth. See `docs/contributions/SHIVHA.md` for the protocol, verification, and
+limitations.
+
+## Known Limitations
+
+Only module-level functions and classes with a direct `__init__` are mined, and
+only statically resolvable in-repo Python call sites. `**kwargs`/`*args` call
+expansions are scored conservatively, event prevalence is capped at 8 usages per
+event, and harness files such as `noxfile.py` and `conftest.py` are included as
+call sites.
+
 ## Validated V1
 
 V1 assesses a historical Python call against a target signature, returning a
