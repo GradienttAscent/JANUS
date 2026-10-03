@@ -1,0 +1,382 @@
+{
+  "scenario_count": 5,
+  "scenarios": [
+    {
+      "name": "controlled-removed-keyword",
+      "query": "foo timeout",
+      "target_case_id": "controlled-001-removed-keyword",
+      "raw_ranking": [
+        {
+          "chunk_id": "controlled-001-removed-keyword",
+          "rank": 1,
+          "relevance_score": 0.7927027152922796,
+          "snippet": "foo(x, timeout=10)",
+          "compatible": false,
+          "reason": "Keyword 'timeout' is not accepted by target signature.",
+          "is_historical": true,
+          "provenance": "janus-controlled"
+        },
+        {
+          "chunk_id": "controlled-007-removed-optional-unused",
+          "rank": 2,
+          "relevance_score": 0.6536092941044542,
+          "snippet": "foo(x)",
+          "compatible": true,
+          "reason": "Historical call is valid against target signature.",
+          "is_historical": true,
+          "provenance": "janus-controlled"
+        },
+        {
+          "chunk_id": "current-controlled-001-removed-keyword",
+          "rank": 3,
+          "relevance_score": 0.19263545165504897,
+          "snippet": "foo(x)",
+          "compatible": true,
+          "reason": "Historical call is valid against target signature.",
+          "is_historical": false,
+          "provenance": "janus-controlled"
+        }
+      ],
+      "janus_filtered_ranking": [
+        {
+          "chunk_id": "controlled-007-removed-optional-unused",
+          "rank": 2,
+          "relevance_score": 0.6536092941044542,
+          "snippet": "foo(x)",
+          "compatible": true,
+          "reason": "Historical call is valid against target signature.",
+          "is_historical": true,
+          "provenance": "janus-controlled"
+        },
+        {
+          "chunk_id": "current-controlled-001-removed-keyword",
+          "rank": 3,
+          "relevance_score": 0.19263545165504897,
+          "snippet": "foo(x)",
+          "compatible": true,
+          "reason": "Historical call is valid against target signature.",
+          "is_historical": false,
+          "provenance": "janus-controlled"
+        }
+      ],
+      "change_only_filtered_ids": [
+        "current-controlled-001-removed-keyword"
+      ],
+      "static_only_equals_janus": true
+    },
+    {
+      "name": "controlled-renamed-keyword",
+      "query": "foo mode",
+      "target_case_id": "controlled-017-renamed-optional-keyword",
+      "raw_ranking": [
+        {
+          "chunk_id": "controlled-017-renamed-optional-keyword",
+          "rank": 1,
+          "relevance_score": 1.4802073481658855,
+          "snippet": "foo(x, mode='safe')",
+          "compatible": false,
+          "reason": "Keyword 'mode' is not accepted by target signature.",
+          "is_historical": true,
+          "provenance": "janus-controlled"
+        },
+        {
+          "chunk_id": "controlled-018-renamed-positional-valid",
+          "rank": 2,
+          "relevance_score": 0.19749180757912582,
+          "snippet": "foo(x, 3)",
+          "compatible": true,
+          "reason": "Historical call is valid against target signature.",
+          "is_historical": true,
+          "provenance": "janus-controlled"
+        },
+        {
+          "chunk_id": "current-controlled-017-renamed-optional-keyword",
+          "rank": 3,
+          "relevance_score": 0.17737000076917717,
+          "snippet": "foo(x, strategy='safe')",
+          "compatible": true,
+          "reason": "Historical call is valid against target signature.",
+          "is_historical": false,
+          "provenance": "janus-controlled"
+        }
+      ],
+      "janus_filtered_ranking": [
+        {
+          "chunk_id": "controlled-018-renamed-positional-valid",
+          "rank": 2,
+          "relevance_score": 0.19749180757912582,
+          "snippet": "foo(x, 3)",
+          "compatible": true,
+          "reason": "Historical call is valid against target signature.",
+          "is_historical": true,
+          "provenance": "janus-controlled"
+        },
+        {
+          "chunk_id": "current-controlled-017-renamed-optional-keyword",
+          "rank": 3,
+          "relevance_score": 0.17737000076917717,
+          "snippet": "foo(x, strategy='safe')",
+          "compatible": true,
+          "reason": "Historical call is valid against target signature.",
+          "is_historical": false,
+          "provenance": "janus-controlled"
+        }
+      ],
+      "change_only_filtered_ids": [
+        "current-controlled-017-renamed-optional-keyword"
+      ],
+      "static_only_equals_janus": true
+    },
+    {
+      "name": "urllib3-timeout-rename",
+      "query": "Timeout request",
+      "target_case_id": "urllib3-e141-001-request-negative",
+      "raw_ranking": [
+        {
+          "chunk_id": "urllib3-e141-001-request-negative",
+          "rank": 1,
+          "relevance_score": 0.829860655071605,
+          "snippet": "Timeout(request=-1)",
+          "compatible": false,
+          "reason": "Keyword 'request' is not accepted by target signature.",
+          "is_historical": true,
+          "provenance": "urllib3/urllib3"
+        },
+        {
+          "chunk_id": "urllib3-e141-006-connect-only",
+          "rank": 2,
+          "relevance_score": 0.6536092941044542,
+          "snippet": "Timeout(connect=3)",
+          "compatible": true,
+          "reason": "Historical call is valid against target signature.",
+          "is_historical": true,
+          "provenance": "urllib3/urllib3"
+        },
+        {
+          "chunk_id": "current-urllib3-e141-001-request-negative",
+          "rank": 3,
+          "relevance_score": 0.18360566485871854,
+          "snippet": "Timeout(read=0.001)",
+          "compatible": true,
+          "reason": "Historical call is valid against target signature.",
+          "is_historical": false,
+          "provenance": "urllib3/urllib3"
+        }
+      ],
+      "janus_filtered_ranking": [
+        {
+          "chunk_id": "urllib3-e141-006-connect-only",
+          "rank": 2,
+          "relevance_score": 0.6536092941044542,
+          "snippet": "Timeout(connect=3)",
+          "compatible": true,
+          "reason": "Historical call is valid against target signature.",
+          "is_historical": true,
+          "provenance": "urllib3/urllib3"
+        },
+        {
+          "chunk_id": "current-urllib3-e141-001-request-negative",
+          "rank": 3,
+          "relevance_score": 0.18360566485871854,
+          "snippet": "Timeout(read=0.001)",
+          "compatible": true,
+          "reason": "Historical call is valid against target signature.",
+          "is_historical": false,
+          "provenance": "urllib3/urllib3"
+        }
+      ],
+      "change_only_filtered_ids": [
+        "current-urllib3-e141-001-request-negative"
+      ],
+      "static_only_equals_janus": true
+    },
+    {
+      "name": "urllib3-timeout-rename-with-connect",
+      "query": "Timeout request connect",
+      "target_case_id": "urllib3-e141-002-request-with-connect",
+      "raw_ranking": [
+        {
+          "chunk_id": "urllib3-e141-002-request-with-connect",
+          "rank": 1,
+          "relevance_score": 0.9834030474208546,
+          "snippet": "Timeout(connect=False, request=True)",
+          "compatible": false,
+          "reason": "Keyword 'request' is not accepted by target signature.",
+          "is_historical": true,
+          "provenance": "urllib3/urllib3"
+        },
+        {
+          "chunk_id": "urllib3-e141-006-connect-only",
+          "rank": 2,
+          "relevance_score": 0.8637570134651187,
+          "snippet": "Timeout(connect=3)",
+          "compatible": true,
+          "reason": "Historical call is valid against target signature.",
+          "is_historical": true,
+          "provenance": "urllib3/urllib3"
+        },
+        {
+          "chunk_id": "current-urllib3-e141-002-request-with-connect",
+          "rank": 3,
+          "relevance_score": 0.36947031944228803,
+          "snippet": "Timeout(read=0.001, connect=0.001)",
+          "compatible": true,
+          "reason": "Historical call is valid against target signature.",
+          "is_historical": false,
+          "provenance": "urllib3/urllib3"
+        }
+      ],
+      "janus_filtered_ranking": [
+        {
+          "chunk_id": "urllib3-e141-006-connect-only",
+          "rank": 2,
+          "relevance_score": 0.8637570134651187,
+          "snippet": "Timeout(connect=3)",
+          "compatible": true,
+          "reason": "Historical call is valid against target signature.",
+          "is_historical": true,
+          "provenance": "urllib3/urllib3"
+        },
+        {
+          "chunk_id": "current-urllib3-e141-002-request-with-connect",
+          "rank": 3,
+          "relevance_score": 0.36947031944228803,
+          "snippet": "Timeout(read=0.001, connect=0.001)",
+          "compatible": true,
+          "reason": "Historical call is valid against target signature.",
+          "is_historical": false,
+          "provenance": "urllib3/urllib3"
+        }
+      ],
+      "change_only_filtered_ids": [
+        "current-urllib3-e141-002-request-with-connect"
+      ],
+      "static_only_equals_janus": true
+    },
+    {
+      "name": "urllib3-timeout-rename-string",
+      "query": "Timeout request foo",
+      "target_case_id": "urllib3-e141-003-request-string",
+      "raw_ranking": [
+        {
+          "chunk_id": "urllib3-e141-003-request-string",
+          "rank": 1,
+          "relevance_score": 1.2902638548027856,
+          "snippet": "Timeout(request=\"foo\")",
+          "compatible": false,
+          "reason": "Keyword 'request' is not accepted by target signature.",
+          "is_historical": true,
+          "provenance": "urllib3/urllib3"
+        },
+        {
+          "chunk_id": "urllib3-e141-006-connect-only",
+          "rank": 2,
+          "relevance_score": 0.6648922533417222,
+          "snippet": "Timeout(connect=3)",
+          "compatible": true,
+          "reason": "Historical call is valid against target signature.",
+          "is_historical": true,
+          "provenance": "urllib3/urllib3"
+        },
+        {
+          "chunk_id": "current-urllib3-e141-003-request-string",
+          "rank": 3,
+          "relevance_score": 0.6481135187267488,
+          "snippet": "Timeout(read='foo')",
+          "compatible": true,
+          "reason": "Historical call is valid against target signature.",
+          "is_historical": false,
+          "provenance": "urllib3/urllib3"
+        }
+      ],
+      "janus_filtered_ranking": [
+        {
+          "chunk_id": "urllib3-e141-006-connect-only",
+          "rank": 2,
+          "relevance_score": 0.6648922533417222,
+          "snippet": "Timeout(connect=3)",
+          "compatible": true,
+          "reason": "Historical call is valid against target signature.",
+          "is_historical": true,
+          "provenance": "urllib3/urllib3"
+        },
+        {
+          "chunk_id": "current-urllib3-e141-003-request-string",
+          "rank": 3,
+          "relevance_score": 0.6481135187267488,
+          "snippet": "Timeout(read='foo')",
+          "compatible": true,
+          "reason": "Historical call is valid against target signature.",
+          "is_historical": false,
+          "provenance": "urllib3/urllib3"
+        }
+      ],
+      "change_only_filtered_ids": [
+        "current-urllib3-e141-003-request-string"
+      ],
+      "static_only_equals_janus": true
+    }
+  ],
+  "metrics": {
+    "retrieved_at_k": 15,
+    "incompatible_retrieval_count_before_janus": 5,
+    "incompatible_retrieval_count_after_janus": 0,
+    "incompatible_at_k_before_janus": 0.3333333333333333,
+    "incompatible_at_k_after_janus": 0.0,
+    "compatible_historical_retention_rate": 1.0,
+    "harmful_retrieval_removal_rate": 1.0,
+    "incompatible_retrievals": [
+      {
+        "chunk_id": "controlled-001-removed-keyword",
+        "rank": 1,
+        "relevance_score": 0.7927027152922796,
+        "snippet": "foo(x, timeout=10)",
+        "compatible": false,
+        "reason": "Keyword 'timeout' is not accepted by target signature.",
+        "is_historical": true,
+        "provenance": "janus-controlled"
+      },
+      {
+        "chunk_id": "controlled-017-renamed-optional-keyword",
+        "rank": 1,
+        "relevance_score": 1.4802073481658855,
+        "snippet": "foo(x, mode='safe')",
+        "compatible": false,
+        "reason": "Keyword 'mode' is not accepted by target signature.",
+        "is_historical": true,
+        "provenance": "janus-controlled"
+      },
+      {
+        "chunk_id": "urllib3-e141-001-request-negative",
+        "rank": 1,
+        "relevance_score": 0.829860655071605,
+        "snippet": "Timeout(request=-1)",
+        "compatible": false,
+        "reason": "Keyword 'request' is not accepted by target signature.",
+        "is_historical": true,
+        "provenance": "urllib3/urllib3"
+      },
+      {
+        "chunk_id": "urllib3-e141-002-request-with-connect",
+        "rank": 1,
+        "relevance_score": 0.9834030474208546,
+        "snippet": "Timeout(connect=False, request=True)",
+        "compatible": false,
+        "reason": "Keyword 'request' is not accepted by target signature.",
+        "is_historical": true,
+        "provenance": "urllib3/urllib3"
+      },
+      {
+        "chunk_id": "urllib3-e141-003-request-string",
+        "rank": 1,
+        "relevance_score": 1.2902638548027856,
+        "snippet": "Timeout(request=\"foo\")",
+        "compatible": false,
+        "reason": "Keyword 'request' is not accepted by target signature.",
+        "is_historical": true,
+        "provenance": "urllib3/urllib3"
+      }
+    ]
+  },
+  "static_only_equals_janus_on_atomic_compatibility": true
+}
