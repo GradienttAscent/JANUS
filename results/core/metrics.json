@@ -1,0 +1,286 @@
+{
+  "benchmark": "benchmark/controlled/core_cases.json",
+  "case_count": 25,
+  "methods": {
+    "CHANGE-ONLY": {
+      "confusion_matrix": {
+        "true_positive": 4,
+        "false_positive": 0,
+        "true_negative": 12,
+        "false_negative": 9
+      },
+      "accuracy": 0.64,
+      "precision": 1.0,
+      "recall": 0.3076923076923077,
+      "f1": 0.47058823529411764,
+      "false_drop_rate": 0.6923076923076923,
+      "false_keep_rate": 0.0
+    },
+    "STATIC-ONLY": {
+      "confusion_matrix": {
+        "true_positive": 13,
+        "false_positive": 0,
+        "true_negative": 12,
+        "false_negative": 0
+      },
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_drop_rate": 0.0,
+      "false_keep_rate": 0.0
+    },
+    "JANUS CORE": {
+      "confusion_matrix": {
+        "true_positive": 13,
+        "false_positive": 0,
+        "true_negative": 12,
+        "false_negative": 0
+      },
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_drop_rate": 0.0,
+      "false_keep_rate": 0.0
+    }
+  },
+  "metrics_by_evolution_type": {
+    "parameter_removed": {
+      "case_count": 5,
+      "methods": {
+        "CHANGE-ONLY": {
+          "confusion_matrix": {
+            "true_positive": 0,
+            "false_positive": 0,
+            "true_negative": 3,
+            "false_negative": 2
+          },
+          "accuracy": 0.6,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_drop_rate": 1.0,
+          "false_keep_rate": 0.0
+        },
+        "STATIC-ONLY": {
+          "confusion_matrix": {
+            "true_positive": 2,
+            "false_positive": 0,
+            "true_negative": 3,
+            "false_negative": 0
+          },
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_drop_rate": 0.0,
+          "false_keep_rate": 0.0
+        },
+        "JANUS CORE": {
+          "confusion_matrix": {
+            "true_positive": 2,
+            "false_positive": 0,
+            "true_negative": 3,
+            "false_negative": 0
+          },
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_drop_rate": 0.0,
+          "false_keep_rate": 0.0
+        }
+      }
+    },
+    "parameter_added": {
+      "case_count": 6,
+      "methods": {
+        "CHANGE-ONLY": {
+          "confusion_matrix": {
+            "true_positive": 0,
+            "false_positive": 0,
+            "true_negative": 3,
+            "false_negative": 3
+          },
+          "accuracy": 0.5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_drop_rate": 1.0,
+          "false_keep_rate": 0.0
+        },
+        "STATIC-ONLY": {
+          "confusion_matrix": {
+            "true_positive": 3,
+            "false_positive": 0,
+            "true_negative": 3,
+            "false_negative": 0
+          },
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_drop_rate": 0.0,
+          "false_keep_rate": 0.0
+        },
+        "JANUS CORE": {
+          "confusion_matrix": {
+            "true_positive": 3,
+            "false_positive": 0,
+            "true_negative": 3,
+            "false_negative": 0
+          },
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_drop_rate": 0.0,
+          "false_keep_rate": 0.0
+        }
+      }
+    },
+    "none": {
+      "case_count": 4,
+      "methods": {
+        "CHANGE-ONLY": {
+          "confusion_matrix": {
+            "true_positive": 4,
+            "false_positive": 0,
+            "true_negative": 0,
+            "false_negative": 0
+          },
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_drop_rate": 0.0,
+          "false_keep_rate": 0.0
+        },
+        "STATIC-ONLY": {
+          "confusion_matrix": {
+            "true_positive": 4,
+            "false_positive": 0,
+            "true_negative": 0,
+            "false_negative": 0
+          },
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_drop_rate": 0.0,
+          "false_keep_rate": 0.0
+        },
+        "JANUS CORE": {
+          "confusion_matrix": {
+            "true_positive": 4,
+            "false_positive": 0,
+            "true_negative": 0,
+            "false_negative": 0
+          },
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_drop_rate": 0.0,
+          "false_keep_rate": 0.0
+        }
+      }
+    },
+    "parameter_renamed": {
+      "case_count": 5,
+      "methods": {
+        "CHANGE-ONLY": {
+          "confusion_matrix": {
+            "true_positive": 0,
+            "false_positive": 0,
+            "true_negative": 3,
+            "false_negative": 2
+          },
+          "accuracy": 0.6,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_drop_rate": 1.0,
+          "false_keep_rate": 0.0
+        },
+        "STATIC-ONLY": {
+          "confusion_matrix": {
+            "true_positive": 2,
+            "false_positive": 0,
+            "true_negative": 3,
+            "false_negative": 0
+          },
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_drop_rate": 0.0,
+          "false_keep_rate": 0.0
+        },
+        "JANUS CORE": {
+          "confusion_matrix": {
+            "true_positive": 2,
+            "false_positive": 0,
+            "true_negative": 3,
+            "false_negative": 0
+          },
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_drop_rate": 0.0,
+          "false_keep_rate": 0.0
+        }
+      }
+    },
+    "multiple_parameter_changes": {
+      "case_count": 5,
+      "methods": {
+        "CHANGE-ONLY": {
+          "confusion_matrix": {
+            "true_positive": 0,
+            "false_positive": 0,
+            "true_negative": 3,
+            "false_negative": 2
+          },
+          "accuracy": 0.6,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_drop_rate": 1.0,
+          "false_keep_rate": 0.0
+        },
+        "STATIC-ONLY": {
+          "confusion_matrix": {
+            "true_positive": 2,
+            "false_positive": 0,
+            "true_negative": 3,
+            "false_negative": 0
+          },
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_drop_rate": 0.0,
+          "false_keep_rate": 0.0
+        },
+        "JANUS CORE": {
+          "confusion_matrix": {
+            "true_positive": 2,
+            "false_positive": 0,
+            "true_negative": 3,
+            "false_negative": 0
+          },
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_drop_rate": 0.0,
+          "false_keep_rate": 0.0
+        }
+      }
+    }
+  },
+  "static_only_janus_core_disagreements": []
+}
