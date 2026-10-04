@@ -36,6 +36,9 @@ ROOT = Path(__file__).resolve().parents[1]
 SCHEMA = load_schema()
 MINED_DIR = ROOT / "benchmark" / "mined"
 REPORT_PATH = ROOT / "results" / "mining" / "mining_report.json"
+AUDIT_QUEUE_PATH = ROOT / "results" / "mining" / "human_audit_queue.json"
+AUDIT_RESULTS_PATH = ROOT / "results" / "mining" / "human_audit_results.json"
+V3_HANDOFF_PATH = ROOT / "results" / "mining" / "v3_handoff.json"
 
 requires_git = pytest.mark.skipif(
     shutil.which("git") is None, reason="git is required to mine history"
@@ -641,7 +644,10 @@ def test_committed_mined_records_validate_against_the_frozen_schema():
 
 
 def test_committed_mined_records_preserve_full_provenance():
-    for record in _committed_records():
+    records = _committed_records()
+    assert len({record["case_id"] for record in records}) == len(records)
+
+    for record in records:
         metadata = record["metadata"]
         assert record["repository"]
         assert record["historical_commit"] != record["target_commit"]
@@ -751,6 +757,45 @@ def test_committed_report_documents_the_change_only_limitation_honestly():
     disagreements = report["change_only_vs_janus_core"]
     assert disagreements["change_only_false_drops"] > 0
     assert "no accuracy advantage is claimed" in disagreements["note"]
+
+
+def test_frozen_human_audit_is_complete_and_distinct_from_pseudo_corpus():
+    queue = json.loads(AUDIT_QUEUE_PATH.read_text(encoding="utf-8"))
+    results = json.loads(AUDIT_RESULTS_PATH.read_text(encoding="utf-8"))
+    handoff = json.loads(V3_HANDOFF_PATH.read_text(encoding="utf-8"))
+    items = queue["items"]
+    event_ids = [item["upstream_provenance"]["evolution_event_id"] for item in items]
+    case_ids = [item["upstream_provenance"]["case_id"] for item in items]
+
+    assert len(items) == 100
+    assert len(set(event_ids)) == len(items)
+    assert len(set(case_ids)) == len(items)
+    assert {item["human_label"] for item in items} <= {"compatible", "incompatible"}
+    assert all(item["human_label"] for item in items)
+    assert results["frozen_evaluation_set"]["case_ids"] == case_ids
+    assert handoff["frozen_evaluation_set"]["case_ids"] == case_ids
+    assert handoff["retrieval_corpus_pool"]["total_mined_historical_usages"] == 2269
+    assert handoff["retrieval_corpus_pool"]["decidable_candidate_usages"] == 2097
+    assert handoff["retrieval_corpus_pool"]["non_human_audited_label_type"] == "JANUS V1 STATIC-ONLY pseudo-labels"
+
+
+def test_frozen_human_audit_metrics_are_reproducible_and_consistent():
+    from experiments.mining.finalize_human_audit import finalize
+
+    _, recomputed, _ = finalize()
+    committed = json.loads(AUDIT_RESULTS_PATH.read_text(encoding="utf-8"))
+    metrics = committed["metrics"]
+    confusion = metrics["confusion_matrix_compatible_positive"]
+
+    assert recomputed["metrics"] == metrics
+    assert confusion == {"TP": 47, "FP": 3, "TN": 48, "FN": 2}
+    assert sum(confusion.values()) == metrics["total"] == 100
+    assert metrics["correct"] == confusion["TP"] + confusion["TN"] == 95
+    assert metrics["accuracy_agreement"] == metrics["correct"] / metrics["total"]
+    assert Counter(item["human_label"] for item in committed["frozen_evaluation_set"]["items"]) == {
+        "compatible": 49,
+        "incompatible": 51,
+    }
 
 
 def test_repository_pins_cover_every_default_repository():

@@ -1,6 +1,6 @@
 [
   {
-    "case_id": "click-a6256bfb-tempfilepager-01",
+    "case_id": "click-61b69e967e52-a6256bfb5971-src-click-termui-impl-py-tempfilepager-01",
     "repository": "click",
     "historical_commit": "61b69e967e525bd502f5bf42def4d551e761fe0e",
     "target_commit": "a6256bfb5971d5e58585fe7b6c656134e1ade5a4",
@@ -47,7 +47,7 @@
     }
   },
   {
-    "case_id": "click-9835b0f7-pipepager-01",
+    "case_id": "click-f36d58bbd7f1-9835b0f7612d-src-click-termui-impl-py-pipepager-01",
     "repository": "click",
     "historical_commit": "f36d58bbd7f188178de2d4fe1d0292c510375ca7",
     "target_commit": "9835b0f7612d1b1ea180a975fd6d24cf16791ba8",
@@ -94,7 +94,7 @@
     }
   },
   {
-    "case_id": "click-9835b0f7-pipepager-02",
+    "case_id": "click-f36d58bbd7f1-9835b0f7612d-src-click-termui-impl-py-pipepager-02",
     "repository": "click",
     "historical_commit": "f36d58bbd7f188178de2d4fe1d0292c510375ca7",
     "target_commit": "9835b0f7612d1b1ea180a975fd6d24cf16791ba8",
@@ -141,7 +141,7 @@
     }
   },
   {
-    "case_id": "click-9835b0f7-tempfilepager-01",
+    "case_id": "click-f36d58bbd7f1-9835b0f7612d-src-click-termui-impl-py-tempfilepager-01",
     "repository": "click",
     "historical_commit": "f36d58bbd7f188178de2d4fe1d0292c510375ca7",
     "target_commit": "9835b0f7612d1b1ea180a975fd6d24cf16791ba8",
@@ -187,7 +187,7 @@
     }
   },
   {
-    "case_id": "click-9835b0f7-tempfilepager-02",
+    "case_id": "click-f36d58bbd7f1-9835b0f7612d-src-click-termui-impl-py-tempfilepager-02",
     "repository": "click",
     "historical_commit": "f36d58bbd7f188178de2d4fe1d0292c510375ca7",
     "target_commit": "9835b0f7612d1b1ea180a975fd6d24cf16791ba8",
@@ -233,7 +233,7 @@
     }
   },
   {
-    "case_id": "click-684b3f5b-argument-01",
+    "case_id": "click-1a994adbb114-684b3f5b5150-src-click-core-py-argument-01",
     "repository": "click",
     "historical_commit": "1a994adbb114d402275a614942e2f838a654e648",
     "target_commit": "684b3f5b5150761ec1c930bef300eb6169f483d8",
@@ -279,7 +279,7 @@
     }
   },
   {
-    "case_id": "click-684b3f5b-argument-02",
+    "case_id": "click-1a994adbb114-684b3f5b5150-src-click-core-py-argument-02",
     "repository": "click",
     "historical_commit": "1a994adbb114d402275a614942e2f838a654e648",
     "target_commit": "684b3f5b5150761ec1c930bef300eb6169f483d8",
@@ -327,7 +327,7 @@
     }
   },
   {
-    "case_id": "click-684b3f5b-argument-03",
+    "case_id": "click-1a994adbb114-684b3f5b5150-src-click-core-py-argument-03",
     "repository": "click",
     "historical_commit": "1a994adbb114d402275a614942e2f838a654e648",
     "target_commit": "684b3f5b5150761ec1c930bef300eb6169f483d8",
@@ -375,7 +375,7 @@
     }
   },
   {
-    "case_id": "click-684b3f5b-argument-04",
+    "case_id": "click-1a994adbb114-684b3f5b5150-src-click-core-py-argument-04",
     "repository": "click",
     "historical_commit": "1a994adbb114d402275a614942e2f838a654e648",
     "target_commit": "684b3f5b5150761ec1c930bef300eb6169f483d8",
@@ -424,7 +424,7 @@
     }
   },
   {
-    "case_id": "click-684b3f5b-argument-05",
+    "case_id": "click-1a994adbb114-684b3f5b5150-src-click-core-py-argument-05",
     "repository": "click",
     "historical_commit": "1a994adbb114d402275a614942e2f838a654e648",
     "target_commit": "684b3f5b5150761ec1c930bef300eb6169f483d8",
@@ -473,7 +473,7 @@
     }
   },
   {
-    "case_id": "click-684b3f5b-argument-06",
+    "case_id": "click-1a994adbb114-684b3f5b5150-src-click-core-py-argument-06",
     "repository": "click",
     "historical_commit": "1a994adbb114d402275a614942e2f838a654e648",
     "target_commit": "684b3f5b5150761ec1c930bef300eb6169f483d8",
@@ -521,7 +521,7 @@
     }
   },
   {
-    "case_id": "click-684b3f5b-argument-07",
+    "case_id": "click-1a994adbb114-684b3f5b5150-src-click-core-py-argument-07",
     "repository": "click",
     "historical_commit": "1a994adbb114d402275a614942e2f838a654e648",
     "target_commit": "684b3f5b5150761ec1c930bef300eb6169f483d8",
@@ -569,7 +569,7 @@
     }
   },
   {
-    "case_id": "click-684b3f5b-argument-08",
+    "case_id": "click-1a994adbb114-684b3f5b5150-src-click-core-py-argument-08",
     "repository": "click",
     "historical_commit": "1a994adbb114d402275a614942e2f838a654e648",
     "target_commit": "684b3f5b5150761ec1c930bef300eb6169f483d8",
@@ -615,7 +615,7 @@
     }
   },
   {
-    "case_id": "click-1aa2d53d-run-get-pager-file-with-real-pager-01",
+    "case_id": "click-e94e8dc40da6-1aa2d53d63ff-tests-test-termui-py-run-get-pager-file-with-real-pager-01",
     "repository": "click",
     "historical_commit": "e94e8dc40da6fc3975fe4931ecd8ecbac87f7cc9",
     "target_commit": "1aa2d53d63ff68bf14b35931177aac9270e39713",
@@ -661,7 +661,7 @@
     }
   },
   {
-    "case_id": "click-1aa2d53d-run-get-pager-file-with-real-pager-02",
+    "case_id": "click-e94e8dc40da6-1aa2d53d63ff-tests-test-termui-py-run-get-pager-file-with-real-pager-02",
     "repository": "click",
     "historical_commit": "e94e8dc40da6fc3975fe4931ecd8ecbac87f7cc9",
     "target_commit": "1aa2d53d63ff68bf14b35931177aac9270e39713",
@@ -709,7 +709,7 @@
     }
   },
   {
-    "case_id": "click-ad39d749-namedtextiowrapper-01",
+    "case_id": "click-0039359443e7-ad39d749be85-src-click-testing-py-namedtextiowrapper-01",
     "repository": "click",
     "historical_commit": "0039359443e73ab1034c63a1f6d58aba22c0ebc8",
     "target_commit": "ad39d749be85af02bf191636062eef51323ad5ab",
@@ -759,7 +759,7 @@
     }
   },
   {
-    "case_id": "click-ad39d749-namedtextiowrapper-02",
+    "case_id": "click-0039359443e7-ad39d749be85-src-click-testing-py-namedtextiowrapper-02",
     "repository": "click",
     "historical_commit": "0039359443e73ab1034c63a1f6d58aba22c0ebc8",
     "target_commit": "ad39d749be85af02bf191636062eef51323ad5ab",
@@ -810,7 +810,7 @@
     }
   },
   {
-    "case_id": "click-ad39d749-namedtextiowrapper-03",
+    "case_id": "click-0039359443e7-ad39d749be85-src-click-testing-py-namedtextiowrapper-03",
     "repository": "click",
     "historical_commit": "0039359443e73ab1034c63a1f6d58aba22c0ebc8",
     "target_commit": "ad39d749be85af02bf191636062eef51323ad5ab",
@@ -862,7 +862,7 @@
     }
   },
   {
-    "case_id": "click-ad39d749-namedtextiowrapper-04",
+    "case_id": "click-0039359443e7-ad39d749be85-src-click-testing-py-namedtextiowrapper-04",
     "repository": "click",
     "historical_commit": "0039359443e73ab1034c63a1f6d58aba22c0ebc8",
     "target_commit": "ad39d749be85af02bf191636062eef51323ad5ab",
@@ -912,7 +912,7 @@
     }
   },
   {
-    "case_id": "click-ad39d749-namedtextiowrapper-05",
+    "case_id": "click-0039359443e7-ad39d749be85-src-click-testing-py-namedtextiowrapper-05",
     "repository": "click",
     "historical_commit": "0039359443e73ab1034c63a1f6d58aba22c0ebc8",
     "target_commit": "ad39d749be85af02bf191636062eef51323ad5ab",
@@ -962,7 +962,7 @@
     }
   },
   {
-    "case_id": "click-ad39d749-namedtextiowrapper-06",
+    "case_id": "click-0039359443e7-ad39d749be85-src-click-testing-py-namedtextiowrapper-06",
     "repository": "click",
     "historical_commit": "0039359443e73ab1034c63a1f6d58aba22c0ebc8",
     "target_commit": "ad39d749be85af02bf191636062eef51323ad5ab",
@@ -1012,7 +1012,7 @@
     }
   },
   {
-    "case_id": "click-ad39d749-namedtextiowrapper-07",
+    "case_id": "click-0039359443e7-ad39d749be85-src-click-testing-py-namedtextiowrapper-07",
     "repository": "click",
     "historical_commit": "0039359443e73ab1034c63a1f6d58aba22c0ebc8",
     "target_commit": "ad39d749be85af02bf191636062eef51323ad5ab",
@@ -1062,7 +1062,7 @@
     }
   },
   {
-    "case_id": "click-ad39d749-namedtextiowrapper-08",
+    "case_id": "click-0039359443e7-ad39d749be85-src-click-testing-py-namedtextiowrapper-08",
     "repository": "click",
     "historical_commit": "0039359443e73ab1034c63a1f6d58aba22c0ebc8",
     "target_commit": "ad39d749be85af02bf191636062eef51323ad5ab",
@@ -1112,7 +1112,7 @@
     }
   },
   {
-    "case_id": "click-ad39d749-clirunner-01",
+    "case_id": "click-0039359443e7-ad39d749be85-src-click-testing-py-clirunner-01",
     "repository": "click",
     "historical_commit": "0039359443e73ab1034c63a1f6d58aba22c0ebc8",
     "target_commit": "ad39d749be85af02bf191636062eef51323ad5ab",
@@ -1158,7 +1158,7 @@
     }
   },
   {
-    "case_id": "click-ad39d749-clirunner-02",
+    "case_id": "click-0039359443e7-ad39d749be85-src-click-testing-py-clirunner-02",
     "repository": "click",
     "historical_commit": "0039359443e73ab1034c63a1f6d58aba22c0ebc8",
     "target_commit": "ad39d749be85af02bf191636062eef51323ad5ab",
@@ -1204,7 +1204,7 @@
     }
   },
   {
-    "case_id": "click-ad39d749-clirunner-03",
+    "case_id": "click-0039359443e7-ad39d749be85-src-click-testing-py-clirunner-03",
     "repository": "click",
     "historical_commit": "0039359443e73ab1034c63a1f6d58aba22c0ebc8",
     "target_commit": "ad39d749be85af02bf191636062eef51323ad5ab",
@@ -1250,7 +1250,7 @@
     }
   },
   {
-    "case_id": "click-ad39d749-clirunner-04",
+    "case_id": "click-0039359443e7-ad39d749be85-src-click-testing-py-clirunner-04",
     "repository": "click",
     "historical_commit": "0039359443e73ab1034c63a1f6d58aba22c0ebc8",
     "target_commit": "ad39d749be85af02bf191636062eef51323ad5ab",
@@ -1296,7 +1296,7 @@
     }
   },
   {
-    "case_id": "click-ad39d749-clirunner-05",
+    "case_id": "click-0039359443e7-ad39d749be85-src-click-testing-py-clirunner-05",
     "repository": "click",
     "historical_commit": "0039359443e73ab1034c63a1f6d58aba22c0ebc8",
     "target_commit": "ad39d749be85af02bf191636062eef51323ad5ab",
@@ -1342,7 +1342,7 @@
     }
   },
   {
-    "case_id": "click-ad39d749-clirunner-06",
+    "case_id": "click-0039359443e7-ad39d749be85-src-click-testing-py-clirunner-06",
     "repository": "click",
     "historical_commit": "0039359443e73ab1034c63a1f6d58aba22c0ebc8",
     "target_commit": "ad39d749be85af02bf191636062eef51323ad5ab",
@@ -1388,7 +1388,7 @@
     }
   },
   {
-    "case_id": "click-ad39d749-clirunner-07",
+    "case_id": "click-0039359443e7-ad39d749be85-src-click-testing-py-clirunner-07",
     "repository": "click",
     "historical_commit": "0039359443e73ab1034c63a1f6d58aba22c0ebc8",
     "target_commit": "ad39d749be85af02bf191636062eef51323ad5ab",
@@ -1434,7 +1434,7 @@
     }
   },
   {
-    "case_id": "click-ad39d749-clirunner-08",
+    "case_id": "click-0039359443e7-ad39d749be85-src-click-testing-py-clirunner-08",
     "repository": "click",
     "historical_commit": "0039359443e73ab1034c63a1f6d58aba22c0ebc8",
     "target_commit": "ad39d749be85af02bf191636062eef51323ad5ab",
@@ -1480,7 +1480,7 @@
     }
   },
   {
-    "case_id": "click-c69643b6-pipepager-01",
+    "case_id": "click-c5cced7b3096-c69643b60cf9-src-click-termui-impl-py-pipepager-01",
     "repository": "click",
     "historical_commit": "c5cced7b3096804567688df645194e3ed3dfa88b",
     "target_commit": "c69643b60cf971cd5d8e5d3902632807ceab9b8f",
@@ -1527,7 +1527,7 @@
     }
   },
   {
-    "case_id": "click-c69643b6-pipepager-02",
+    "case_id": "click-c5cced7b3096-c69643b60cf9-src-click-termui-impl-py-pipepager-02",
     "repository": "click",
     "historical_commit": "c5cced7b3096804567688df645194e3ed3dfa88b",
     "target_commit": "c69643b60cf971cd5d8e5d3902632807ceab9b8f",
@@ -1574,7 +1574,7 @@
     }
   },
   {
-    "case_id": "click-c69643b6-pipepager-03",
+    "case_id": "click-c5cced7b3096-c69643b60cf9-src-click-termui-impl-py-pipepager-03",
     "repository": "click",
     "historical_commit": "c5cced7b3096804567688df645194e3ed3dfa88b",
     "target_commit": "c69643b60cf971cd5d8e5d3902632807ceab9b8f",
@@ -1621,7 +1621,7 @@
     }
   },
   {
-    "case_id": "click-c69643b6-tempfilepager-01",
+    "case_id": "click-c5cced7b3096-c69643b60cf9-src-click-termui-impl-py-tempfilepager-01",
     "repository": "click",
     "historical_commit": "c5cced7b3096804567688df645194e3ed3dfa88b",
     "target_commit": "c69643b60cf971cd5d8e5d3902632807ceab9b8f",
@@ -1668,7 +1668,7 @@
     }
   },
   {
-    "case_id": "click-c69643b6-tempfilepager-02",
+    "case_id": "click-c5cced7b3096-c69643b60cf9-src-click-termui-impl-py-tempfilepager-02",
     "repository": "click",
     "historical_commit": "c5cced7b3096804567688df645194e3ed3dfa88b",
     "target_commit": "c69643b60cf971cd5d8e5d3902632807ceab9b8f",
@@ -1715,7 +1715,7 @@
     }
   },
   {
-    "case_id": "click-c69643b6-nullpager-01",
+    "case_id": "click-c5cced7b3096-c69643b60cf9-src-click-termui-impl-py-nullpager-01",
     "repository": "click",
     "historical_commit": "c5cced7b3096804567688df645194e3ed3dfa88b",
     "target_commit": "c69643b60cf971cd5d8e5d3902632807ceab9b8f",
@@ -1762,7 +1762,7 @@
     }
   },
   {
-    "case_id": "click-c69643b6-nullpager-02",
+    "case_id": "click-c5cced7b3096-c69643b60cf9-src-click-termui-impl-py-nullpager-02",
     "repository": "click",
     "historical_commit": "c5cced7b3096804567688df645194e3ed3dfa88b",
     "target_commit": "c69643b60cf971cd5d8e5d3902632807ceab9b8f",
@@ -1809,7 +1809,7 @@
     }
   },
   {
-    "case_id": "click-c69643b6-nullpager-03",
+    "case_id": "click-c5cced7b3096-c69643b60cf9-src-click-termui-impl-py-nullpager-03",
     "repository": "click",
     "historical_commit": "c5cced7b3096804567688df645194e3ed3dfa88b",
     "target_commit": "c69643b60cf971cd5d8e5d3902632807ceab9b8f",
@@ -1856,7 +1856,7 @@
     }
   },
   {
-    "case_id": "click-d2e4a42f-convert-type-01",
+    "case_id": "click-25edc1e31360-d2e4a42ff410-src-click-types-py-convert-type-01",
     "repository": "click",
     "historical_commit": "25edc1e31360efba4f64c8c3c540bbbcfb7876da",
     "target_commit": "d2e4a42ff410d92e88293f3552422a4a284c749b",
@@ -1901,7 +1901,7 @@
     }
   },
   {
-    "case_id": "click-d2e4a42f-convert-type-02",
+    "case_id": "click-25edc1e31360-d2e4a42ff410-src-click-types-py-convert-type-02",
     "repository": "click",
     "historical_commit": "25edc1e31360efba4f64c8c3c540bbbcfb7876da",
     "target_commit": "d2e4a42ff410d92e88293f3552422a4a284c749b",
@@ -1946,7 +1946,7 @@
     }
   },
   {
-    "case_id": "click-d2e4a42f-convert-type-03",
+    "case_id": "click-25edc1e31360-d2e4a42ff410-src-click-types-py-convert-type-03",
     "repository": "click",
     "historical_commit": "25edc1e31360efba4f64c8c3c540bbbcfb7876da",
     "target_commit": "d2e4a42ff410d92e88293f3552422a4a284c749b",
@@ -1991,7 +1991,7 @@
     }
   },
   {
-    "case_id": "click-8762c775-namedtextiowrapper-01",
+    "case_id": "click-878de46100e9-8762c7752cf1-src-click-testing-py-namedtextiowrapper-01",
     "repository": "click",
     "historical_commit": "878de46100e9c29aea9dab5b385b8116863cb5e3",
     "target_commit": "8762c7752cf1632d082c76922b15fef06ac3a2f1",
@@ -2041,7 +2041,7 @@
     }
   },
   {
-    "case_id": "click-8762c775-namedtextiowrapper-02",
+    "case_id": "click-878de46100e9-8762c7752cf1-src-click-testing-py-namedtextiowrapper-02",
     "repository": "click",
     "historical_commit": "878de46100e9c29aea9dab5b385b8116863cb5e3",
     "target_commit": "8762c7752cf1632d082c76922b15fef06ac3a2f1",
@@ -2091,7 +2091,7 @@
     }
   },
   {
-    "case_id": "click-8762c775-namedtextiowrapper-03",
+    "case_id": "click-878de46100e9-8762c7752cf1-src-click-testing-py-namedtextiowrapper-03",
     "repository": "click",
     "historical_commit": "878de46100e9c29aea9dab5b385b8116863cb5e3",
     "target_commit": "8762c7752cf1632d082c76922b15fef06ac3a2f1",
@@ -2142,7 +2142,7 @@
     }
   },
   {
-    "case_id": "click-8762c775-namedtextiowrapper-04",
+    "case_id": "click-878de46100e9-8762c7752cf1-src-click-testing-py-namedtextiowrapper-04",
     "repository": "click",
     "historical_commit": "878de46100e9c29aea9dab5b385b8116863cb5e3",
     "target_commit": "8762c7752cf1632d082c76922b15fef06ac3a2f1",
@@ -2192,7 +2192,7 @@
     }
   },
   {
-    "case_id": "click-8762c775-namedtextiowrapper-05",
+    "case_id": "click-878de46100e9-8762c7752cf1-src-click-testing-py-namedtextiowrapper-05",
     "repository": "click",
     "historical_commit": "878de46100e9c29aea9dab5b385b8116863cb5e3",
     "target_commit": "8762c7752cf1632d082c76922b15fef06ac3a2f1",
@@ -2242,7 +2242,7 @@
     }
   },
   {
-    "case_id": "click-8762c775-namedtextiowrapper-06",
+    "case_id": "click-878de46100e9-8762c7752cf1-src-click-testing-py-namedtextiowrapper-06",
     "repository": "click",
     "historical_commit": "878de46100e9c29aea9dab5b385b8116863cb5e3",
     "target_commit": "8762c7752cf1632d082c76922b15fef06ac3a2f1",
@@ -2292,7 +2292,7 @@
     }
   },
   {
-    "case_id": "click-8762c775-namedtextiowrapper-07",
+    "case_id": "click-878de46100e9-8762c7752cf1-src-click-testing-py-namedtextiowrapper-07",
     "repository": "click",
     "historical_commit": "878de46100e9c29aea9dab5b385b8116863cb5e3",
     "target_commit": "8762c7752cf1632d082c76922b15fef06ac3a2f1",
@@ -2342,7 +2342,7 @@
     }
   },
   {
-    "case_id": "click-8762c775-namedtextiowrapper-08",
+    "case_id": "click-878de46100e9-8762c7752cf1-src-click-testing-py-namedtextiowrapper-08",
     "repository": "click",
     "historical_commit": "878de46100e9c29aea9dab5b385b8116863cb5e3",
     "target_commit": "8762c7752cf1632d082c76922b15fef06ac3a2f1",
@@ -2392,7 +2392,7 @@
     }
   },
   {
-    "case_id": "click-43a7d70f-pipepager-01",
+    "case_id": "click-46c32a1afcb9-43a7d70f1e2a-src-click-termui-impl-py-pipepager-01",
     "repository": "click",
     "historical_commit": "46c32a1afcb9ae94d222eacaa6143e8afb6dbd65",
     "target_commit": "43a7d70f1e2a4a929af99b848612e0fd478e6e50",
@@ -2438,7 +2438,7 @@
     }
   },
   {
-    "case_id": "click-43a7d70f-pipepager-02",
+    "case_id": "click-46c32a1afcb9-43a7d70f1e2a-src-click-termui-impl-py-pipepager-02",
     "repository": "click",
     "historical_commit": "46c32a1afcb9ae94d222eacaa6143e8afb6dbd65",
     "target_commit": "43a7d70f1e2a4a929af99b848612e0fd478e6e50",
@@ -2484,7 +2484,7 @@
     }
   },
   {
-    "case_id": "click-43a7d70f-pipepager-03",
+    "case_id": "click-46c32a1afcb9-43a7d70f1e2a-src-click-termui-impl-py-pipepager-03",
     "repository": "click",
     "historical_commit": "46c32a1afcb9ae94d222eacaa6143e8afb6dbd65",
     "target_commit": "43a7d70f1e2a4a929af99b848612e0fd478e6e50",
@@ -2530,7 +2530,7 @@
     }
   },
   {
-    "case_id": "click-43a7d70f-tempfilepager-01",
+    "case_id": "click-46c32a1afcb9-43a7d70f1e2a-src-click-termui-impl-py-tempfilepager-01",
     "repository": "click",
     "historical_commit": "46c32a1afcb9ae94d222eacaa6143e8afb6dbd65",
     "target_commit": "43a7d70f1e2a4a929af99b848612e0fd478e6e50",
@@ -2576,7 +2576,7 @@
     }
   },
   {
-    "case_id": "click-43a7d70f-tempfilepager-02",
+    "case_id": "click-46c32a1afcb9-43a7d70f1e2a-src-click-termui-impl-py-tempfilepager-02",
     "repository": "click",
     "historical_commit": "46c32a1afcb9ae94d222eacaa6143e8afb6dbd65",
     "target_commit": "43a7d70f1e2a4a929af99b848612e0fd478e6e50",
@@ -2622,7 +2622,7 @@
     }
   },
   {
-    "case_id": "click-88328fc8-clirunner-01",
+    "case_id": "click-5961d31fb566-88328fc8743d-src-click-testing-py-clirunner-01",
     "repository": "click",
     "historical_commit": "5961d31fb566f089ad468a5b26a32f1ebfa7f63e",
     "target_commit": "88328fc8743d43566081d9f17acad5f5552f5a87",
@@ -2668,7 +2668,7 @@
     }
   },
   {
-    "case_id": "click-88328fc8-clirunner-02",
+    "case_id": "click-5961d31fb566-88328fc8743d-src-click-testing-py-clirunner-02",
     "repository": "click",
     "historical_commit": "5961d31fb566f089ad468a5b26a32f1ebfa7f63e",
     "target_commit": "88328fc8743d43566081d9f17acad5f5552f5a87",
@@ -2714,7 +2714,7 @@
     }
   },
   {
-    "case_id": "click-88328fc8-clirunner-03",
+    "case_id": "click-5961d31fb566-88328fc8743d-src-click-testing-py-clirunner-03",
     "repository": "click",
     "historical_commit": "5961d31fb566f089ad468a5b26a32f1ebfa7f63e",
     "target_commit": "88328fc8743d43566081d9f17acad5f5552f5a87",
@@ -2762,7 +2762,7 @@
     }
   },
   {
-    "case_id": "click-88328fc8-clirunner-04",
+    "case_id": "click-5961d31fb566-88328fc8743d-src-click-testing-py-clirunner-04",
     "repository": "click",
     "historical_commit": "5961d31fb566f089ad468a5b26a32f1ebfa7f63e",
     "target_commit": "88328fc8743d43566081d9f17acad5f5552f5a87",
@@ -2810,7 +2810,7 @@
     }
   },
   {
-    "case_id": "click-88328fc8-clirunner-05",
+    "case_id": "click-5961d31fb566-88328fc8743d-src-click-testing-py-clirunner-05",
     "repository": "click",
     "historical_commit": "5961d31fb566f089ad468a5b26a32f1ebfa7f63e",
     "target_commit": "88328fc8743d43566081d9f17acad5f5552f5a87",
@@ -2856,7 +2856,7 @@
     }
   },
   {
-    "case_id": "click-88328fc8-clirunner-06",
+    "case_id": "click-5961d31fb566-88328fc8743d-src-click-testing-py-clirunner-06",
     "repository": "click",
     "historical_commit": "5961d31fb566f089ad468a5b26a32f1ebfa7f63e",
     "target_commit": "88328fc8743d43566081d9f17acad5f5552f5a87",
@@ -2904,7 +2904,7 @@
     }
   },
   {
-    "case_id": "click-88328fc8-clirunner-07",
+    "case_id": "click-5961d31fb566-88328fc8743d-src-click-testing-py-clirunner-07",
     "repository": "click",
     "historical_commit": "5961d31fb566f089ad468a5b26a32f1ebfa7f63e",
     "target_commit": "88328fc8743d43566081d9f17acad5f5552f5a87",
@@ -2950,7 +2950,7 @@
     }
   },
   {
-    "case_id": "click-88328fc8-clirunner-08",
+    "case_id": "click-5961d31fb566-88328fc8743d-src-click-testing-py-clirunner-08",
     "repository": "click",
     "historical_commit": "5961d31fb566f089ad468a5b26a32f1ebfa7f63e",
     "target_commit": "88328fc8743d43566081d9f17acad5f5552f5a87",
@@ -2996,7 +2996,7 @@
     }
   },
   {
-    "case_id": "click-5961d31f-option-01",
+    "case_id": "click-fde47b4b4f97-5961d31fb566-src-click-core-py-option-01",
     "repository": "click",
     "historical_commit": "fde47b4b4f978f179b9dff34583cb2b99021f482",
     "target_commit": "5961d31fb566f089ad468a5b26a32f1ebfa7f63e",
@@ -3048,7 +3048,7 @@
     }
   },
   {
-    "case_id": "click-5961d31f-option-02",
+    "case_id": "click-fde47b4b4f97-5961d31fb566-src-click-core-py-option-02",
     "repository": "click",
     "historical_commit": "fde47b4b4f978f179b9dff34583cb2b99021f482",
     "target_commit": "5961d31fb566f089ad468a5b26a32f1ebfa7f63e",
@@ -3094,7 +3094,7 @@
     }
   },
   {
-    "case_id": "click-5961d31f-option-03",
+    "case_id": "click-fde47b4b4f97-5961d31fb566-src-click-core-py-option-03",
     "repository": "click",
     "historical_commit": "fde47b4b4f978f179b9dff34583cb2b99021f482",
     "target_commit": "5961d31fb566f089ad468a5b26a32f1ebfa7f63e",
@@ -3140,7 +3140,7 @@
     }
   },
   {
-    "case_id": "click-5961d31f-option-04",
+    "case_id": "click-fde47b4b4f97-5961d31fb566-src-click-core-py-option-04",
     "repository": "click",
     "historical_commit": "fde47b4b4f978f179b9dff34583cb2b99021f482",
     "target_commit": "5961d31fb566f089ad468a5b26a32f1ebfa7f63e",
@@ -3186,7 +3186,7 @@
     }
   },
   {
-    "case_id": "click-5961d31f-option-05",
+    "case_id": "click-fde47b4b4f97-5961d31fb566-src-click-core-py-option-05",
     "repository": "click",
     "historical_commit": "fde47b4b4f978f179b9dff34583cb2b99021f482",
     "target_commit": "5961d31fb566f089ad468a5b26a32f1ebfa7f63e",
@@ -3234,7 +3234,7 @@
     }
   },
   {
-    "case_id": "click-5961d31f-option-06",
+    "case_id": "click-fde47b4b4f97-5961d31fb566-src-click-core-py-option-06",
     "repository": "click",
     "historical_commit": "fde47b4b4f978f179b9dff34583cb2b99021f482",
     "target_commit": "5961d31fb566f089ad468a5b26a32f1ebfa7f63e",
@@ -3282,7 +3282,7 @@
     }
   },
   {
-    "case_id": "click-5961d31f-option-07",
+    "case_id": "click-fde47b4b4f97-5961d31fb566-src-click-core-py-option-07",
     "repository": "click",
     "historical_commit": "fde47b4b4f978f179b9dff34583cb2b99021f482",
     "target_commit": "5961d31fb566f089ad468a5b26a32f1ebfa7f63e",
@@ -3330,7 +3330,7 @@
     }
   },
   {
-    "case_id": "click-5961d31f-option-08",
+    "case_id": "click-fde47b4b4f97-5961d31fb566-src-click-core-py-option-08",
     "repository": "click",
     "historical_commit": "fde47b4b4f978f179b9dff34583cb2b99021f482",
     "target_commit": "5961d31fb566f089ad468a5b26a32f1ebfa7f63e",
@@ -3378,7 +3378,7 @@
     }
   },
   {
-    "case_id": "click-fcd85032-progressbar-01",
+    "case_id": "click-c326df95e9e3-fcd85032cff7-src-click-termui-impl-py-progressbar-01",
     "repository": "click",
     "historical_commit": "c326df95e9e3da0425360e030413f6a3ee25fdee",
     "target_commit": "fcd85032cff78aa536a6d2b455fb83bfcc02b228",
@@ -3441,7 +3441,7 @@
     }
   },
   {
-    "case_id": "click-0e0c0032-result-01",
+    "case_id": "click-948d7a707a0a-0e0c00324a5a-src-click-testing-py-result-01",
     "repository": "click",
     "historical_commit": "948d7a707a0abda8ce0a1b39ba87390f11ffcd5e",
     "target_commit": "0e0c00324a5af35f8995c7ff88df67b0f5594a58",
@@ -3496,7 +3496,7 @@
     }
   },
   {
-    "case_id": "click-0e0c0032-clirunner-01",
+    "case_id": "click-948d7a707a0a-0e0c00324a5a-src-click-testing-py-clirunner-01",
     "repository": "click",
     "historical_commit": "948d7a707a0abda8ce0a1b39ba87390f11ffcd5e",
     "target_commit": "0e0c00324a5af35f8995c7ff88df67b0f5594a58",
@@ -3542,7 +3542,7 @@
     }
   },
   {
-    "case_id": "click-0e0c0032-clirunner-02",
+    "case_id": "click-948d7a707a0a-0e0c00324a5a-src-click-testing-py-clirunner-02",
     "repository": "click",
     "historical_commit": "948d7a707a0abda8ce0a1b39ba87390f11ffcd5e",
     "target_commit": "0e0c00324a5af35f8995c7ff88df67b0f5594a58",
@@ -3588,7 +3588,7 @@
     }
   },
   {
-    "case_id": "click-0e0c0032-clirunner-03",
+    "case_id": "click-948d7a707a0a-0e0c00324a5a-src-click-testing-py-clirunner-03",
     "repository": "click",
     "historical_commit": "948d7a707a0abda8ce0a1b39ba87390f11ffcd5e",
     "target_commit": "0e0c00324a5af35f8995c7ff88df67b0f5594a58",
@@ -3636,7 +3636,7 @@
     }
   },
   {
-    "case_id": "click-0e0c0032-clirunner-04",
+    "case_id": "click-948d7a707a0a-0e0c00324a5a-src-click-testing-py-clirunner-04",
     "repository": "click",
     "historical_commit": "948d7a707a0abda8ce0a1b39ba87390f11ffcd5e",
     "target_commit": "0e0c00324a5af35f8995c7ff88df67b0f5594a58",
@@ -3684,7 +3684,7 @@
     }
   },
   {
-    "case_id": "click-0e0c0032-clirunner-05",
+    "case_id": "click-948d7a707a0a-0e0c00324a5a-src-click-testing-py-clirunner-05",
     "repository": "click",
     "historical_commit": "948d7a707a0abda8ce0a1b39ba87390f11ffcd5e",
     "target_commit": "0e0c00324a5af35f8995c7ff88df67b0f5594a58",
@@ -3730,7 +3730,7 @@
     }
   },
   {
-    "case_id": "click-0e0c0032-clirunner-06",
+    "case_id": "click-948d7a707a0a-0e0c00324a5a-src-click-testing-py-clirunner-06",
     "repository": "click",
     "historical_commit": "948d7a707a0abda8ce0a1b39ba87390f11ffcd5e",
     "target_commit": "0e0c00324a5af35f8995c7ff88df67b0f5594a58",
@@ -3778,7 +3778,7 @@
     }
   },
   {
-    "case_id": "click-0e0c0032-clirunner-07",
+    "case_id": "click-948d7a707a0a-0e0c00324a5a-src-click-testing-py-clirunner-07",
     "repository": "click",
     "historical_commit": "948d7a707a0abda8ce0a1b39ba87390f11ffcd5e",
     "target_commit": "0e0c00324a5af35f8995c7ff88df67b0f5594a58",
@@ -3824,7 +3824,7 @@
     }
   },
   {
-    "case_id": "click-0e0c0032-clirunner-08",
+    "case_id": "click-948d7a707a0a-0e0c00324a5a-src-click-testing-py-clirunner-08",
     "repository": "click",
     "historical_commit": "948d7a707a0abda8ce0a1b39ba87390f11ffcd5e",
     "target_commit": "0e0c00324a5af35f8995c7ff88df67b0f5594a58",
@@ -3870,7 +3870,7 @@
     }
   },
   {
-    "case_id": "click-9e0d0b26-group-01",
+    "case_id": "click-9dd12077eed3-9e0d0b26d9c2-src-click-core-py-group-01",
     "repository": "click",
     "historical_commit": "9dd12077eed3eb331ee23cb94ac6f70895f0329a",
     "target_commit": "9e0d0b26d9c2e149d909dc70c91d1fee5a185cfd",
@@ -3919,7 +3919,7 @@
     }
   },
   {
-    "case_id": "click-9e0d0b26-group-02",
+    "case_id": "click-9dd12077eed3-9e0d0b26d9c2-src-click-core-py-group-02",
     "repository": "click",
     "historical_commit": "9dd12077eed3eb331ee23cb94ac6f70895f0329a",
     "target_commit": "9e0d0b26d9c2e149d909dc70c91d1fee5a185cfd",
@@ -3968,7 +3968,7 @@
     }
   },
   {
-    "case_id": "click-9e0d0b26-group-03",
+    "case_id": "click-9dd12077eed3-9e0d0b26d9c2-src-click-core-py-group-03",
     "repository": "click",
     "historical_commit": "9dd12077eed3eb331ee23cb94ac6f70895f0329a",
     "target_commit": "9e0d0b26d9c2e149d909dc70c91d1fee5a185cfd",
@@ -4016,7 +4016,7 @@
     }
   },
   {
-    "case_id": "click-9e0d0b26-group-04",
+    "case_id": "click-9dd12077eed3-9e0d0b26d9c2-src-click-core-py-group-04",
     "repository": "click",
     "historical_commit": "9dd12077eed3eb331ee23cb94ac6f70895f0329a",
     "target_commit": "9e0d0b26d9c2e149d909dc70c91d1fee5a185cfd",
@@ -4064,7 +4064,7 @@
     }
   },
   {
-    "case_id": "click-9e0d0b26-group-05",
+    "case_id": "click-9dd12077eed3-9e0d0b26d9c2-src-click-core-py-group-05",
     "repository": "click",
     "historical_commit": "9dd12077eed3eb331ee23cb94ac6f70895f0329a",
     "target_commit": "9e0d0b26d9c2e149d909dc70c91d1fee5a185cfd",
@@ -4112,7 +4112,7 @@
     }
   },
   {
-    "case_id": "click-9e0d0b26-group-06",
+    "case_id": "click-9dd12077eed3-9e0d0b26d9c2-src-click-core-py-group-06",
     "repository": "click",
     "historical_commit": "9dd12077eed3eb331ee23cb94ac6f70895f0329a",
     "target_commit": "9e0d0b26d9c2e149d909dc70c91d1fee5a185cfd",
@@ -4160,7 +4160,7 @@
     }
   },
   {
-    "case_id": "click-9e0d0b26-group-07",
+    "case_id": "click-9dd12077eed3-9e0d0b26d9c2-src-click-core-py-group-07",
     "repository": "click",
     "historical_commit": "9dd12077eed3eb331ee23cb94ac6f70895f0329a",
     "target_commit": "9e0d0b26d9c2e149d909dc70c91d1fee5a185cfd",
@@ -4208,7 +4208,7 @@
     }
   },
   {
-    "case_id": "click-b4df3b9c-option-01",
+    "case_id": "click-2a7543e46ac4-b4df3b9c5bae-src-click-decorators-py-option-01",
     "repository": "click",
     "historical_commit": "2a7543e46ac43463354e1f7d30b17ae8332a3907",
     "target_commit": "b4df3b9c5bae55f1f49128d68eff138864583faa",
@@ -4254,7 +4254,7 @@
     }
   },
   {
-    "case_id": "click-b4df3b9c-option-02",
+    "case_id": "click-2a7543e46ac4-b4df3b9c5bae-src-click-decorators-py-option-02",
     "repository": "click",
     "historical_commit": "2a7543e46ac43463354e1f7d30b17ae8332a3907",
     "target_commit": "b4df3b9c5bae55f1f49128d68eff138864583faa",
@@ -4300,7 +4300,7 @@
     }
   },
   {
-    "case_id": "click-b4df3b9c-option-03",
+    "case_id": "click-2a7543e46ac4-b4df3b9c5bae-src-click-decorators-py-option-03",
     "repository": "click",
     "historical_commit": "2a7543e46ac43463354e1f7d30b17ae8332a3907",
     "target_commit": "b4df3b9c5bae55f1f49128d68eff138864583faa",
@@ -4346,7 +4346,7 @@
     }
   },
   {
-    "case_id": "click-b4df3b9c-option-04",
+    "case_id": "click-2a7543e46ac4-b4df3b9c5bae-src-click-decorators-py-option-04",
     "repository": "click",
     "historical_commit": "2a7543e46ac43463354e1f7d30b17ae8332a3907",
     "target_commit": "b4df3b9c5bae55f1f49128d68eff138864583faa",
@@ -4392,7 +4392,7 @@
     }
   },
   {
-    "case_id": "click-a63679e7-group-01",
+    "case_id": "click-085f414a046b-a63679e77f9b-src-click-decorators-py-group-01",
     "repository": "click",
     "historical_commit": "085f414a046bd5f15dfa08bedd0aa50f25410520",
     "target_commit": "a63679e77f9be2eb99e2f0884d617f9635a485e2",
@@ -4438,7 +4438,7 @@
     }
   },
   {
-    "case_id": "click-b36bf8f9-path-01",
+    "case_id": "click-a66119abe973-b36bf8f9b36a-src-click-types-py-path-01",
     "repository": "click",
     "historical_commit": "a66119abe973f55b4f5e28dbb0da6f3c32c21af7",
     "target_commit": "b36bf8f9b36ab7db8cf03cd8eff714dfc33f0c29",
@@ -4484,7 +4484,7 @@
     }
   },
   {
-    "case_id": "click-b36bf8f9-path-02",
+    "case_id": "click-a66119abe973-b36bf8f9b36a-src-click-types-py-path-02",
     "repository": "click",
     "historical_commit": "a66119abe973f55b4f5e28dbb0da6f3c32c21af7",
     "target_commit": "b36bf8f9b36ab7db8cf03cd8eff714dfc33f0c29",
@@ -4532,7 +4532,7 @@
     }
   },
   {
-    "case_id": "click-b36bf8f9-path-03",
+    "case_id": "click-a66119abe973-b36bf8f9b36a-src-click-types-py-path-03",
     "repository": "click",
     "historical_commit": "a66119abe973f55b4f5e28dbb0da6f3c32c21af7",
     "target_commit": "b36bf8f9b36ab7db8cf03cd8eff714dfc33f0c29",
@@ -4578,7 +4578,7 @@
     }
   },
   {
-    "case_id": "click-f2e579ab-start-of-option-01",
+    "case_id": "click-d251cb0abc9b-f2e579ab187c-src-click-shell-completion-py-start-of-option-01",
     "repository": "click",
     "historical_commit": "d251cb0abc9b0dbda2402d4d831c18718cfb51bf",
     "target_commit": "f2e579ab187ca8fdfbe6ce86de08f0e9f62fe4ae",
@@ -4625,7 +4625,7 @@
     }
   },
   {
-    "case_id": "click-f2e579ab-start-of-option-02",
+    "case_id": "click-d251cb0abc9b-f2e579ab187c-src-click-shell-completion-py-start-of-option-02",
     "repository": "click",
     "historical_commit": "d251cb0abc9b0dbda2402d4d831c18718cfb51bf",
     "target_commit": "f2e579ab187ca8fdfbe6ce86de08f0e9f62fe4ae",
@@ -4672,7 +4672,7 @@
     }
   },
   {
-    "case_id": "click-f2e579ab-start-of-option-03",
+    "case_id": "click-d251cb0abc9b-f2e579ab187c-src-click-shell-completion-py-start-of-option-03",
     "repository": "click",
     "historical_commit": "d251cb0abc9b0dbda2402d4d831c18718cfb51bf",
     "target_commit": "f2e579ab187ca8fdfbe6ce86de08f0e9f62fe4ae",
@@ -4719,7 +4719,7 @@
     }
   },
   {
-    "case_id": "click-f2e579ab-is-incomplete-option-01",
+    "case_id": "click-d251cb0abc9b-f2e579ab187c-src-click-shell-completion-py-is-incomplete-option-01",
     "repository": "click",
     "historical_commit": "d251cb0abc9b0dbda2402d4d831c18718cfb51bf",
     "target_commit": "f2e579ab187ca8fdfbe6ce86de08f0e9f62fe4ae",
@@ -4766,7 +4766,7 @@
     }
   },
   {
-    "case_id": "click-06b15883-path-01",
+    "case_id": "click-24992ce4606c-06b158831f30-src-click-types-py-path-01",
     "repository": "click",
     "historical_commit": "24992ce4606c62cff4df5ceabcb5a4215d991a1d",
     "target_commit": "06b158831f30b3ee986705d143e5264fee9c765e",
@@ -4813,7 +4813,7 @@
     }
   },
   {
-    "case_id": "click-06b15883-path-02",
+    "case_id": "click-24992ce4606c-06b158831f30-src-click-types-py-path-02",
     "repository": "click",
     "historical_commit": "24992ce4606c62cff4df5ceabcb5a4215d991a1d",
     "target_commit": "06b158831f30b3ee986705d143e5264fee9c765e",
@@ -4862,7 +4862,7 @@
     }
   },
   {
-    "case_id": "click-06b15883-path-03",
+    "case_id": "click-24992ce4606c-06b158831f30-src-click-types-py-path-03",
     "repository": "click",
     "historical_commit": "24992ce4606c62cff4df5ceabcb5a4215d991a1d",
     "target_commit": "06b158831f30b3ee986705d143e5264fee9c765e",
@@ -4909,7 +4909,7 @@
     }
   },
   {
-    "case_id": "click-0103c957-option-01",
+    "case_id": "click-77ce48f8d7d3-0103c9570650-src-click-parser-py-option-01",
     "repository": "click",
     "historical_commit": "77ce48f8d7d3b64a09741cf53dd2995d668317cf",
     "target_commit": "0103c9570650daa59560baf42ad0a27e57b3157f",
@@ -4961,7 +4961,7 @@
     }
   },
   {
-    "case_id": "click-0103c957-argument-01",
+    "case_id": "click-77ce48f8d7d3-0103c9570650-src-click-parser-py-argument-01",
     "repository": "click",
     "historical_commit": "77ce48f8d7d3b64a09741cf53dd2995d668317cf",
     "target_commit": "0103c9570650daa59560baf42ad0a27e57b3157f",
@@ -5011,7 +5011,7 @@
     }
   },
   {
-    "case_id": "click-0103c957-namedtextiowrapper-01",
+    "case_id": "click-77ce48f8d7d3-0103c9570650-src-click-testing-py-namedtextiowrapper-01",
     "repository": "click",
     "historical_commit": "77ce48f8d7d3b64a09741cf53dd2995d668317cf",
     "target_commit": "0103c9570650daa59560baf42ad0a27e57b3157f",
@@ -5060,7 +5060,7 @@
     }
   },
   {
-    "case_id": "click-0103c957-namedtextiowrapper-02",
+    "case_id": "click-77ce48f8d7d3-0103c9570650-src-click-testing-py-namedtextiowrapper-02",
     "repository": "click",
     "historical_commit": "77ce48f8d7d3b64a09741cf53dd2995d668317cf",
     "target_commit": "0103c9570650daa59560baf42ad0a27e57b3157f",
@@ -5109,7 +5109,7 @@
     }
   },
   {
-    "case_id": "click-0103c957-namedtextiowrapper-03",
+    "case_id": "click-77ce48f8d7d3-0103c9570650-src-click-testing-py-namedtextiowrapper-03",
     "repository": "click",
     "historical_commit": "77ce48f8d7d3b64a09741cf53dd2995d668317cf",
     "target_commit": "0103c9570650daa59560baf42ad0a27e57b3157f",
@@ -5159,7 +5159,7 @@
     }
   },
   {
-    "case_id": "click-0103c957-create-progress-01",
+    "case_id": "click-77ce48f8d7d3-0103c9570650-tests-test-termui-py-create-progress-01",
     "repository": "click",
     "historical_commit": "77ce48f8d7d3b64a09741cf53dd2995d668317cf",
     "target_commit": "0103c9570650daa59560baf42ad0a27e57b3157f",
@@ -5207,7 +5207,7 @@
     }
   },
   {
-    "case_id": "click-0103c957-create-progress-02",
+    "case_id": "click-77ce48f8d7d3-0103c9570650-tests-test-termui-py-create-progress-02",
     "repository": "click",
     "historical_commit": "77ce48f8d7d3b64a09741cf53dd2995d668317cf",
     "target_commit": "0103c9570650daa59560baf42ad0a27e57b3157f",
@@ -5255,7 +5255,7 @@
     }
   },
   {
-    "case_id": "click-0103c957-create-progress-03",
+    "case_id": "click-77ce48f8d7d3-0103c9570650-tests-test-termui-py-create-progress-03",
     "repository": "click",
     "historical_commit": "77ce48f8d7d3b64a09741cf53dd2995d668317cf",
     "target_commit": "0103c9570650daa59560baf42ad0a27e57b3157f",
@@ -5304,7 +5304,7 @@
     }
   },
   {
-    "case_id": "click-0103c957-create-progress-04",
+    "case_id": "click-77ce48f8d7d3-0103c9570650-tests-test-termui-py-create-progress-04",
     "repository": "click",
     "historical_commit": "77ce48f8d7d3b64a09741cf53dd2995d668317cf",
     "target_commit": "0103c9570650daa59560baf42ad0a27e57b3157f",
@@ -5353,7 +5353,7 @@
     }
   },
   {
-    "case_id": "click-0103c957-create-progress-05",
+    "case_id": "click-77ce48f8d7d3-0103c9570650-tests-test-termui-py-create-progress-05",
     "repository": "click",
     "historical_commit": "77ce48f8d7d3b64a09741cf53dd2995d668317cf",
     "target_commit": "0103c9570650daa59560baf42ad0a27e57b3157f",
@@ -5402,7 +5402,7 @@
     }
   },
   {
-    "case_id": "click-0103c957-create-progress-06",
+    "case_id": "click-77ce48f8d7d3-0103c9570650-tests-test-termui-py-create-progress-06",
     "repository": "click",
     "historical_commit": "77ce48f8d7d3b64a09741cf53dd2995d668317cf",
     "target_commit": "0103c9570650daa59560baf42ad0a27e57b3157f",
@@ -5454,7 +5454,7 @@
     }
   },
   {
-    "case_id": "click-0103c957-create-progress-07",
+    "case_id": "click-77ce48f8d7d3-0103c9570650-tests-test-termui-py-create-progress-07",
     "repository": "click",
     "historical_commit": "77ce48f8d7d3b64a09741cf53dd2995d668317cf",
     "target_commit": "0103c9570650daa59560baf42ad0a27e57b3157f",
@@ -5505,7 +5505,7 @@
     }
   },
   {
-    "case_id": "click-0103c957-create-progress-08",
+    "case_id": "click-77ce48f8d7d3-0103c9570650-tests-test-termui-py-create-progress-08",
     "repository": "click",
     "historical_commit": "77ce48f8d7d3b64a09741cf53dd2995d668317cf",
     "target_commit": "0103c9570650daa59560baf42ad0a27e57b3157f",
@@ -5554,7 +5554,7 @@
     }
   },
   {
-    "case_id": "click-1e02000e-style-01",
+    "case_id": "click-d334d8220a96-1e02000e172d-src-click-termui-py-style-01",
     "repository": "click",
     "historical_commit": "d334d8220a96e6488deded07a7a41ad80dfa3dc5",
     "target_commit": "1e02000e172d4aa46bf4f577ac763b48f5ff01fb",
@@ -5603,7 +5603,7 @@
     }
   },
   {
-    "case_id": "click-1e02000e-style-02",
+    "case_id": "click-d334d8220a96-1e02000e172d-src-click-termui-py-style-02",
     "repository": "click",
     "historical_commit": "d334d8220a96e6488deded07a7a41ad80dfa3dc5",
     "target_commit": "1e02000e172d4aa46bf4f577ac763b48f5ff01fb",
@@ -5650,7 +5650,7 @@
     }
   },
   {
-    "case_id": "click-3a10d823-style-01",
+    "case_id": "click-323caf5fd823-3a10d8236cd0-src-click-termui-py-style-01",
     "repository": "click",
     "historical_commit": "323caf5fd823b6e5370179b2e4b261b9c5fae958",
     "target_commit": "3a10d8236cd098a7c88b76f6b18d1c73b4beae87",
@@ -5699,7 +5699,7 @@
     }
   },
   {
-    "case_id": "click-3a10d823-style-02",
+    "case_id": "click-323caf5fd823-3a10d8236cd0-src-click-termui-py-style-02",
     "repository": "click",
     "historical_commit": "323caf5fd823b6e5370179b2e4b261b9c5fae958",
     "target_commit": "3a10d8236cd098a7c88b76f6b18d1c73b4beae87",
@@ -5746,7 +5746,7 @@
     }
   },
   {
-    "case_id": "click-acc91bc4-progressbar-01",
+    "case_id": "click-a4763ef93734-acc91bc4f47e-src-click-termui-impl-py-progressbar-01",
     "repository": "click",
     "historical_commit": "a4763ef93734ccfea497ea10bf0870d588132432",
     "target_commit": "acc91bc4f47e38f43277fcdfd8ca855734c4fbbc",
@@ -5808,7 +5808,7 @@
     }
   },
   {
-    "case_id": "click-d314f45b-option-01",
+    "case_id": "click-7332f00ed4c2-d314f45b8e9e-src-click-core-py-option-01",
     "repository": "click",
     "historical_commit": "7332f00ed4c27d8da041788ca6a7aa405f062c76",
     "target_commit": "d314f45b8e9e59e0e82604868de41624ec8d13ed",
@@ -5861,7 +5861,7 @@
     }
   },
   {
-    "case_id": "click-d314f45b-option-02",
+    "case_id": "click-7332f00ed4c2-d314f45b8e9e-src-click-core-py-option-02",
     "repository": "click",
     "historical_commit": "7332f00ed4c27d8da041788ca6a7aa405f062c76",
     "target_commit": "d314f45b8e9e59e0e82604868de41624ec8d13ed",
@@ -5908,7 +5908,7 @@
     }
   },
   {
-    "case_id": "click-d314f45b-option-03",
+    "case_id": "click-7332f00ed4c2-d314f45b8e9e-src-click-core-py-option-03",
     "repository": "click",
     "historical_commit": "7332f00ed4c27d8da041788ca6a7aa405f062c76",
     "target_commit": "d314f45b8e9e59e0e82604868de41624ec8d13ed",
@@ -5955,7 +5955,7 @@
     }
   },
   {
-    "case_id": "click-d314f45b-option-04",
+    "case_id": "click-7332f00ed4c2-d314f45b8e9e-src-click-core-py-option-04",
     "repository": "click",
     "historical_commit": "7332f00ed4c27d8da041788ca6a7aa405f062c76",
     "target_commit": "d314f45b8e9e59e0e82604868de41624ec8d13ed",
@@ -6002,7 +6002,7 @@
     }
   },
   {
-    "case_id": "click-d314f45b-option-05",
+    "case_id": "click-7332f00ed4c2-d314f45b8e9e-src-click-core-py-option-05",
     "repository": "click",
     "historical_commit": "7332f00ed4c27d8da041788ca6a7aa405f062c76",
     "target_commit": "d314f45b8e9e59e0e82604868de41624ec8d13ed",
@@ -6051,7 +6051,7 @@
     }
   },
   {
-    "case_id": "click-d314f45b-option-06",
+    "case_id": "click-7332f00ed4c2-d314f45b8e9e-src-click-core-py-option-06",
     "repository": "click",
     "historical_commit": "7332f00ed4c27d8da041788ca6a7aa405f062c76",
     "target_commit": "d314f45b8e9e59e0e82604868de41624ec8d13ed",
@@ -6100,7 +6100,7 @@
     }
   },
   {
-    "case_id": "click-d314f45b-option-07",
+    "case_id": "click-7332f00ed4c2-d314f45b8e9e-src-click-core-py-option-07",
     "repository": "click",
     "historical_commit": "7332f00ed4c27d8da041788ca6a7aa405f062c76",
     "target_commit": "d314f45b8e9e59e0e82604868de41624ec8d13ed",
@@ -6147,7 +6147,7 @@
     }
   },
   {
-    "case_id": "click-d314f45b-option-08",
+    "case_id": "click-7332f00ed4c2-d314f45b8e9e-src-click-core-py-option-08",
     "repository": "click",
     "historical_commit": "7332f00ed4c27d8da041788ca6a7aa405f062c76",
     "target_commit": "d314f45b8e9e59e0e82604868de41624ec8d13ed",
@@ -6197,7 +6197,7 @@
     }
   },
   {
-    "case_id": "click-e79c2b47-is-incomplete-argument-01",
+    "case_id": "click-94cc293e1bc6-e79c2b47aa5b-src-click-shell-completion-py-is-incomplete-argument-01",
     "repository": "click",
     "historical_commit": "94cc293e1bc6899cead8f8051375969a41658cf3",
     "target_commit": "e79c2b47aa5b456e6c70f980ecf0f883447eb340",
@@ -6243,7 +6243,7 @@
     }
   },
   {
-    "case_id": "click-8981a95d-shell-complete-01",
+    "case_id": "click-6c8301e0ceee-8981a95d4032-src-click-shell-completion-py-shell-complete-01",
     "repository": "click",
     "historical_commit": "6c8301e0ceeee124dc4ae3a51591c5810dc39840",
     "target_commit": "8981a95d4032fb752ffd0b87059d9048e8c996f1",
@@ -6290,7 +6290,7 @@
     }
   },
   {
-    "case_id": "click-8981a95d-shellcomplete-01",
+    "case_id": "click-6c8301e0ceee-8981a95d4032-src-click-shell-completion-py-shellcomplete-01",
     "repository": "click",
     "historical_commit": "6c8301e0ceeee124dc4ae3a51591c5810dc39840",
     "target_commit": "8981a95d4032fb752ffd0b87059d9048e8c996f1",
@@ -6337,7 +6337,7 @@
     }
   },
   {
-    "case_id": "click-8981a95d-resolve-context-01",
+    "case_id": "click-6c8301e0ceee-8981a95d4032-src-click-shell-completion-py-resolve-context-01",
     "repository": "click",
     "historical_commit": "6c8301e0ceeee124dc4ae3a51591c5810dc39840",
     "target_commit": "8981a95d4032fb752ffd0b87059d9048e8c996f1",
@@ -6384,7 +6384,7 @@
     }
   },
   {
-    "case_id": "click-a7436e89-result-01",
+    "case_id": "click-563b1a7116a6-a7436e89bbeb-src-click-testing-py-result-01",
     "repository": "click",
     "historical_commit": "563b1a7116a6806e699d31d327dd9bca93c40cb3",
     "target_commit": "a7436e89bbebd361d8d97d1261db0bd399c84b31",
@@ -6438,7 +6438,7 @@
     }
   },
   {
-    "case_id": "click-9df9b079-context-01",
+    "case_id": "click-30ce8ffbaa87-9df9b079dd44-click-core-py-context-01",
     "repository": "click",
     "historical_commit": "30ce8ffbaa87fdd5de5c3cd40574a55584b6028c",
     "target_commit": "9df9b079dd44321173c54dc3c4079f6998895bb8",
@@ -6487,7 +6487,7 @@
     }
   },
   {
-    "case_id": "click-9df9b079-context-02",
+    "case_id": "click-30ce8ffbaa87-9df9b079dd44-click-core-py-context-02",
     "repository": "click",
     "historical_commit": "30ce8ffbaa87fdd5de5c3cd40574a55584b6028c",
     "target_commit": "9df9b079dd44321173c54dc3c4079f6998895bb8",
@@ -6536,7 +6536,7 @@
     }
   },
   {
-    "case_id": "click-a94c0be3-exit-01",
+    "case_id": "click-1602436cd1bc-a94c0be3b539-click-exceptions-py-exit-01",
     "repository": "click",
     "historical_commit": "1602436cd1bc65841ac0ac3b2ebe9ff94e7d1941",
     "target_commit": "a94c0be3b53997b55ce5a0808da4ca3b0a0f44dc",
@@ -6581,7 +6581,7 @@
     }
   },
   {
-    "case_id": "click-1602436c-exit-01",
+    "case_id": "click-225736b9eaa5-1602436cd1bc-click-exceptions-py-exit-01",
     "repository": "click",
     "historical_commit": "225736b9eaa5cea30356d3a48e5c2bbe788e6298",
     "target_commit": "1602436cd1bc65841ac0ac3b2ebe9ff94e7d1941",
@@ -6627,7 +6627,7 @@
     }
   },
   {
-    "case_id": "click-b61ec644-context-01",
+    "case_id": "click-cd90e833779f-b61ec644fad6-click-core-py-context-01",
     "repository": "click",
     "historical_commit": "cd90e833779f2d566734cd8191f84ae45157b525",
     "target_commit": "b61ec644fad6ed03b3e73f77c7c1242ebf0a3933",
@@ -6676,7 +6676,7 @@
     }
   },
   {
-    "case_id": "click-b61ec644-context-02",
+    "case_id": "click-cd90e833779f-b61ec644fad6-click-core-py-context-02",
     "repository": "click",
     "historical_commit": "cd90e833779f2d566734cd8191f84ae45157b525",
     "target_commit": "b61ec644fad6ed03b3e73f77c7c1242ebf0a3933",
@@ -6725,7 +6725,7 @@
     }
   },
   {
-    "case_id": "click-6c7276b5-do-complete-01",
+    "case_id": "click-befb77bfe4b8-6c7276b5db80-click-bashcomplete-py-do-complete-01",
     "repository": "click",
     "historical_commit": "befb77bfe4b814687d9bd8e15c59ae64f579967c",
     "target_commit": "6c7276b5db80dff9310f6b76dd9fac985eb4a246",
@@ -6771,7 +6771,7 @@
     }
   },
   {
-    "case_id": "click-f17dead8-get-completion-script-01",
+    "case_id": "click-bf307371b3b5-f17dead8e5f0-click-bashcomplete-py-get-completion-script-01",
     "repository": "click",
     "historical_commit": "bf307371b3b5eda1b3170b58e6f89df3913336c4",
     "target_commit": "f17dead8e5f0fc759587c4fd37c884c738cab171",
@@ -6817,7 +6817,7 @@
     }
   },
   {
-    "case_id": "click-f17dead8-get-completion-script-02",
+    "case_id": "click-bf307371b3b5-f17dead8e5f0-click-bashcomplete-py-get-completion-script-02",
     "repository": "click",
     "historical_commit": "bf307371b3b5eda1b3170b58e6f89df3913336c4",
     "target_commit": "f17dead8e5f0fc759587c4fd37c884c738cab171",
@@ -6863,7 +6863,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-make-text-stream-01",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-compat-py-make-text-stream-01",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -6909,7 +6909,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-make-text-stream-02",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-compat-py-make-text-stream-02",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -6955,7 +6955,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-make-text-stream-03",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-compat-py-make-text-stream-03",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -7001,7 +7001,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-make-text-stream-04",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-compat-py-make-text-stream-04",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -7047,7 +7047,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-make-text-stream-05",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-compat-py-make-text-stream-05",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -7093,7 +7093,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-nonclosingtextiowrapper-01",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-compat-py-nonclosingtextiowrapper-01",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -7141,7 +7141,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-nonclosingtextiowrapper-02",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-compat-py-nonclosingtextiowrapper-02",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -7189,7 +7189,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-nonclosingtextiowrapper-03",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-compat-py-nonclosingtextiowrapper-03",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -7237,7 +7237,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-nonclosingtextiowrapper-04",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-compat-py-nonclosingtextiowrapper-04",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -7285,7 +7285,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-fixupstream-01",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-compat-py-fixupstream-01",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -7331,7 +7331,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-pager-01",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-termui-impl-py-pager-01",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -7377,7 +7377,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-pipepager-01",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-termui-impl-py-pipepager-01",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -7423,7 +7423,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-pipepager-02",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-termui-impl-py-pipepager-02",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -7469,7 +7469,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-pipepager-03",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-termui-impl-py-pipepager-03",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -7515,7 +7515,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-tempfilepager-01",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-termui-impl-py-tempfilepager-01",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -7561,7 +7561,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-tempfilepager-02",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-termui-impl-py-tempfilepager-02",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -7607,7 +7607,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-nullpager-01",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-termui-impl-py-nullpager-01",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -7653,7 +7653,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-nullpager-02",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-termui-impl-py-nullpager-02",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -7699,7 +7699,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-nullpager-03",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-termui-impl-py-nullpager-03",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -7745,7 +7745,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-option-01",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-core-py-option-01",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -7797,7 +7797,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-build-prompt-01",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-termui-py-build-prompt-01",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -7843,7 +7843,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-build-prompt-02",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-termui-py-build-prompt-02",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -7889,7 +7889,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-prompt-01",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-termui-py-prompt-01",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -7940,7 +7940,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-result-01",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-testing-py-result-01",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -7995,7 +7995,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-clirunner-01",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-testing-py-clirunner-01",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -8041,7 +8041,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-clirunner-02",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-testing-py-clirunner-02",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -8087,7 +8087,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-clirunner-03",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-testing-py-clirunner-03",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -8135,7 +8135,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-clirunner-04",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-testing-py-clirunner-04",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -8181,7 +8181,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-clirunner-05",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-testing-py-clirunner-05",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -8229,7 +8229,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-clirunner-06",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-testing-py-clirunner-06",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -8275,7 +8275,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-clirunner-07",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-testing-py-clirunner-07",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -8321,7 +8321,7 @@
     }
   },
   {
-    "case_id": "click-82f9c626-clirunner-08",
+    "case_id": "click-61266619cb20-82f9c626ffed-click-testing-py-clirunner-08",
     "repository": "click",
     "historical_commit": "61266619cb201accdba6392a4809d3e70cac2b5c",
     "target_commit": "82f9c626ffedb284eafe67235b5592be6919106d",
@@ -8367,7 +8367,7 @@
     }
   },
   {
-    "case_id": "click-fdceb39d-result-01",
+    "case_id": "click-b1b4449cda67-fdceb39d3446-click-testing-py-result-01",
     "repository": "click",
     "historical_commit": "b1b4449cda6767f022372890998d6b0eb895d041",
     "target_commit": "fdceb39d344603fc73a4d9761766b5701f69236d",
@@ -8422,7 +8422,7 @@
     }
   },
   {
-    "case_id": "click-fdceb39d-clirunner-01",
+    "case_id": "click-b1b4449cda67-fdceb39d3446-click-testing-py-clirunner-01",
     "repository": "click",
     "historical_commit": "b1b4449cda6767f022372890998d6b0eb895d041",
     "target_commit": "fdceb39d344603fc73a4d9761766b5701f69236d",
@@ -8468,7 +8468,7 @@
     }
   },
   {
-    "case_id": "click-fdceb39d-clirunner-02",
+    "case_id": "click-b1b4449cda67-fdceb39d3446-click-testing-py-clirunner-02",
     "repository": "click",
     "historical_commit": "b1b4449cda6767f022372890998d6b0eb895d041",
     "target_commit": "fdceb39d344603fc73a4d9761766b5701f69236d",
@@ -8514,7 +8514,7 @@
     }
   },
   {
-    "case_id": "click-fdceb39d-clirunner-03",
+    "case_id": "click-b1b4449cda67-fdceb39d3446-click-testing-py-clirunner-03",
     "repository": "click",
     "historical_commit": "b1b4449cda6767f022372890998d6b0eb895d041",
     "target_commit": "fdceb39d344603fc73a4d9761766b5701f69236d",
@@ -8562,7 +8562,7 @@
     }
   },
   {
-    "case_id": "click-fdceb39d-clirunner-04",
+    "case_id": "click-b1b4449cda67-fdceb39d3446-click-testing-py-clirunner-04",
     "repository": "click",
     "historical_commit": "b1b4449cda6767f022372890998d6b0eb895d041",
     "target_commit": "fdceb39d344603fc73a4d9761766b5701f69236d",
@@ -8608,7 +8608,7 @@
     }
   },
   {
-    "case_id": "click-fdceb39d-clirunner-05",
+    "case_id": "click-b1b4449cda67-fdceb39d3446-click-testing-py-clirunner-05",
     "repository": "click",
     "historical_commit": "b1b4449cda6767f022372890998d6b0eb895d041",
     "target_commit": "fdceb39d344603fc73a4d9761766b5701f69236d",
@@ -8656,7 +8656,7 @@
     }
   },
   {
-    "case_id": "click-fdceb39d-clirunner-06",
+    "case_id": "click-b1b4449cda67-fdceb39d3446-click-testing-py-clirunner-06",
     "repository": "click",
     "historical_commit": "b1b4449cda6767f022372890998d6b0eb895d041",
     "target_commit": "fdceb39d344603fc73a4d9761766b5701f69236d",
@@ -8702,7 +8702,7 @@
     }
   },
   {
-    "case_id": "click-fdceb39d-clirunner-07",
+    "case_id": "click-b1b4449cda67-fdceb39d3446-click-testing-py-clirunner-07",
     "repository": "click",
     "historical_commit": "b1b4449cda6767f022372890998d6b0eb895d041",
     "target_commit": "fdceb39d344603fc73a4d9761766b5701f69236d",
@@ -8748,7 +8748,7 @@
     }
   },
   {
-    "case_id": "click-fdceb39d-clirunner-08",
+    "case_id": "click-b1b4449cda67-fdceb39d3446-click-testing-py-clirunner-08",
     "repository": "click",
     "historical_commit": "b1b4449cda6767f022372890998d6b0eb895d041",
     "target_commit": "fdceb39d344603fc73a4d9761766b5701f69236d",
@@ -8794,7 +8794,7 @@
     }
   },
   {
-    "case_id": "click-6ca05bec-pager-01",
+    "case_id": "click-7eb990fab578-6ca05bec6b1c-click-termui-impl-py-pager-01",
     "repository": "click",
     "historical_commit": "7eb990fab5783b32c7028b0aa8a752e6862d0997",
     "target_commit": "6ca05bec6b1c5ff7afa7f55ba8991385dc4c75a5",
@@ -8840,7 +8840,7 @@
     }
   },
   {
-    "case_id": "click-6ca05bec-pipepager-01",
+    "case_id": "click-7eb990fab578-6ca05bec6b1c-click-termui-impl-py-pipepager-01",
     "repository": "click",
     "historical_commit": "7eb990fab5783b32c7028b0aa8a752e6862d0997",
     "target_commit": "6ca05bec6b1c5ff7afa7f55ba8991385dc4c75a5",
@@ -8886,7 +8886,7 @@
     }
   },
   {
-    "case_id": "click-6ca05bec-pipepager-02",
+    "case_id": "click-7eb990fab578-6ca05bec6b1c-click-termui-impl-py-pipepager-02",
     "repository": "click",
     "historical_commit": "7eb990fab5783b32c7028b0aa8a752e6862d0997",
     "target_commit": "6ca05bec6b1c5ff7afa7f55ba8991385dc4c75a5",
@@ -8932,7 +8932,7 @@
     }
   },
   {
-    "case_id": "click-6ca05bec-pipepager-03",
+    "case_id": "click-7eb990fab578-6ca05bec6b1c-click-termui-impl-py-pipepager-03",
     "repository": "click",
     "historical_commit": "7eb990fab5783b32c7028b0aa8a752e6862d0997",
     "target_commit": "6ca05bec6b1c5ff7afa7f55ba8991385dc4c75a5",
@@ -8978,7 +8978,7 @@
     }
   },
   {
-    "case_id": "click-6ca05bec-tempfilepager-01",
+    "case_id": "click-7eb990fab578-6ca05bec6b1c-click-termui-impl-py-tempfilepager-01",
     "repository": "click",
     "historical_commit": "7eb990fab5783b32c7028b0aa8a752e6862d0997",
     "target_commit": "6ca05bec6b1c5ff7afa7f55ba8991385dc4c75a5",
@@ -9024,7 +9024,7 @@
     }
   },
   {
-    "case_id": "click-6ca05bec-tempfilepager-02",
+    "case_id": "click-7eb990fab578-6ca05bec6b1c-click-termui-impl-py-tempfilepager-02",
     "repository": "click",
     "historical_commit": "7eb990fab5783b32c7028b0aa8a752e6862d0997",
     "target_commit": "6ca05bec6b1c5ff7afa7f55ba8991385dc4c75a5",
@@ -9070,7 +9070,7 @@
     }
   },
   {
-    "case_id": "click-6ca05bec-nullpager-01",
+    "case_id": "click-7eb990fab578-6ca05bec6b1c-click-termui-impl-py-nullpager-01",
     "repository": "click",
     "historical_commit": "7eb990fab5783b32c7028b0aa8a752e6862d0997",
     "target_commit": "6ca05bec6b1c5ff7afa7f55ba8991385dc4c75a5",
@@ -9116,7 +9116,7 @@
     }
   },
   {
-    "case_id": "click-6ca05bec-nullpager-02",
+    "case_id": "click-7eb990fab578-6ca05bec6b1c-click-termui-impl-py-nullpager-02",
     "repository": "click",
     "historical_commit": "7eb990fab5783b32c7028b0aa8a752e6862d0997",
     "target_commit": "6ca05bec6b1c5ff7afa7f55ba8991385dc4c75a5",
@@ -9162,7 +9162,7 @@
     }
   },
   {
-    "case_id": "click-6ca05bec-nullpager-03",
+    "case_id": "click-7eb990fab578-6ca05bec6b1c-click-termui-impl-py-nullpager-03",
     "repository": "click",
     "historical_commit": "7eb990fab5783b32c7028b0aa8a752e6862d0997",
     "target_commit": "6ca05bec6b1c5ff7afa7f55ba8991385dc4c75a5",
@@ -9208,7 +9208,7 @@
     }
   },
   {
-    "case_id": "click-570db30d-make-text-stream-01",
+    "case_id": "click-3480d2c0d725-570db30db88e-click-compat-py-make-text-stream-01",
     "repository": "click",
     "historical_commit": "3480d2c0d7259a73bca9358d30ebbe9d3fffd395",
     "target_commit": "570db30db88ec079adae7afdcb5593b521ac08b2",
@@ -9254,7 +9254,7 @@
     }
   },
   {
-    "case_id": "click-570db30d-make-text-stream-02",
+    "case_id": "click-3480d2c0d725-570db30db88e-click-compat-py-make-text-stream-02",
     "repository": "click",
     "historical_commit": "3480d2c0d7259a73bca9358d30ebbe9d3fffd395",
     "target_commit": "570db30db88ec079adae7afdcb5593b521ac08b2",
@@ -9300,7 +9300,7 @@
     }
   },
   {
-    "case_id": "click-570db30d-make-text-stream-03",
+    "case_id": "click-3480d2c0d725-570db30db88e-click-compat-py-make-text-stream-03",
     "repository": "click",
     "historical_commit": "3480d2c0d7259a73bca9358d30ebbe9d3fffd395",
     "target_commit": "570db30db88ec079adae7afdcb5593b521ac08b2",
@@ -9346,7 +9346,7 @@
     }
   },
   {
-    "case_id": "click-570db30d-make-text-stream-04",
+    "case_id": "click-3480d2c0d725-570db30db88e-click-compat-py-make-text-stream-04",
     "repository": "click",
     "historical_commit": "3480d2c0d7259a73bca9358d30ebbe9d3fffd395",
     "target_commit": "570db30db88ec079adae7afdcb5593b521ac08b2",
@@ -9392,7 +9392,7 @@
     }
   },
   {
-    "case_id": "click-570db30d-make-text-stream-05",
+    "case_id": "click-3480d2c0d725-570db30db88e-click-compat-py-make-text-stream-05",
     "repository": "click",
     "historical_commit": "3480d2c0d7259a73bca9358d30ebbe9d3fffd395",
     "target_commit": "570db30db88ec079adae7afdcb5593b521ac08b2",
@@ -9438,7 +9438,7 @@
     }
   },
   {
-    "case_id": "click-570db30d-nonclosingtextiowrapper-01",
+    "case_id": "click-3480d2c0d725-570db30db88e-click-compat-py-nonclosingtextiowrapper-01",
     "repository": "click",
     "historical_commit": "3480d2c0d7259a73bca9358d30ebbe9d3fffd395",
     "target_commit": "570db30db88ec079adae7afdcb5593b521ac08b2",
@@ -9486,7 +9486,7 @@
     }
   },
   {
-    "case_id": "click-570db30d-nonclosingtextiowrapper-02",
+    "case_id": "click-3480d2c0d725-570db30db88e-click-compat-py-nonclosingtextiowrapper-02",
     "repository": "click",
     "historical_commit": "3480d2c0d7259a73bca9358d30ebbe9d3fffd395",
     "target_commit": "570db30db88ec079adae7afdcb5593b521ac08b2",
@@ -9534,7 +9534,7 @@
     }
   },
   {
-    "case_id": "click-570db30d-nonclosingtextiowrapper-03",
+    "case_id": "click-3480d2c0d725-570db30db88e-click-compat-py-nonclosingtextiowrapper-03",
     "repository": "click",
     "historical_commit": "3480d2c0d7259a73bca9358d30ebbe9d3fffd395",
     "target_commit": "570db30db88ec079adae7afdcb5593b521ac08b2",
@@ -9582,7 +9582,7 @@
     }
   },
   {
-    "case_id": "click-570db30d-nonclosingtextiowrapper-04",
+    "case_id": "click-3480d2c0d725-570db30db88e-click-compat-py-nonclosingtextiowrapper-04",
     "repository": "click",
     "historical_commit": "3480d2c0d7259a73bca9358d30ebbe9d3fffd395",
     "target_commit": "570db30db88ec079adae7afdcb5593b521ac08b2",
@@ -9630,7 +9630,7 @@
     }
   },
   {
-    "case_id": "click-570db30d-fixupstream-01",
+    "case_id": "click-3480d2c0d725-570db30db88e-click-compat-py-fixupstream-01",
     "repository": "click",
     "historical_commit": "3480d2c0d7259a73bca9358d30ebbe9d3fffd395",
     "target_commit": "570db30db88ec079adae7afdcb5593b521ac08b2",
@@ -9676,7 +9676,7 @@
     }
   },
   {
-    "case_id": "click-dcc07195-get-choices-01",
+    "case_id": "click-1d0b39428d61-dcc07195f9d3-click-bashcomplete-py-get-choices-01",
     "repository": "click",
     "historical_commit": "1d0b39428d6112702ceea1628822b6e9bad1796c",
     "target_commit": "dcc07195f9d3c120d419cb8d2d1d732e61f6f289",
@@ -9722,7 +9722,7 @@
     }
   },
   {
-    "case_id": "click-dcc07195-get-choices-02",
+    "case_id": "click-1d0b39428d61-dcc07195f9d3-click-bashcomplete-py-get-choices-02",
     "repository": "click",
     "historical_commit": "1d0b39428d6112702ceea1628822b6e9bad1796c",
     "target_commit": "dcc07195f9d3c120d419cb8d2d1d732e61f6f289",
@@ -9768,7 +9768,7 @@
     }
   },
   {
-    "case_id": "click-dcc07195-get-choices-03",
+    "case_id": "click-1d0b39428d61-dcc07195f9d3-click-bashcomplete-py-get-choices-03",
     "repository": "click",
     "historical_commit": "1d0b39428d6112702ceea1628822b6e9bad1796c",
     "target_commit": "dcc07195f9d3c120d419cb8d2d1d732e61f6f289",
@@ -9814,7 +9814,7 @@
     }
   },
   {
-    "case_id": "click-dcc07195-get-choices-04",
+    "case_id": "click-1d0b39428d61-dcc07195f9d3-click-bashcomplete-py-get-choices-04",
     "repository": "click",
     "historical_commit": "1d0b39428d6112702ceea1628822b6e9bad1796c",
     "target_commit": "dcc07195f9d3c120d419cb8d2d1d732e61f6f289",
@@ -9860,7 +9860,7 @@
     }
   },
   {
-    "case_id": "click-dcc07195-get-choices-05",
+    "case_id": "click-1d0b39428d61-dcc07195f9d3-click-bashcomplete-py-get-choices-05",
     "repository": "click",
     "historical_commit": "1d0b39428d6112702ceea1628822b6e9bad1796c",
     "target_commit": "dcc07195f9d3c120d419cb8d2d1d732e61f6f289",
@@ -9906,7 +9906,7 @@
     }
   },
   {
-    "case_id": "click-3363233c-get-choices-01",
+    "case_id": "click-66a681f3cdb8-3363233c1032-click-bashcomplete-py-get-choices-01",
     "repository": "click",
     "historical_commit": "66a681f3cdb879e7f713191f1e79a31cc47b02bb",
     "target_commit": "3363233c1032e6b3f300afab0728b1ea9d799ce4",
@@ -9953,7 +9953,7 @@
     }
   },
   {
-    "case_id": "click-3363233c-get-choices-02",
+    "case_id": "click-66a681f3cdb8-3363233c1032-click-bashcomplete-py-get-choices-02",
     "repository": "click",
     "historical_commit": "66a681f3cdb879e7f713191f1e79a31cc47b02bb",
     "target_commit": "3363233c1032e6b3f300afab0728b1ea9d799ce4",
@@ -10000,7 +10000,7 @@
     }
   },
   {
-    "case_id": "click-3363233c-get-choices-03",
+    "case_id": "click-66a681f3cdb8-3363233c1032-click-bashcomplete-py-get-choices-03",
     "repository": "click",
     "historical_commit": "66a681f3cdb879e7f713191f1e79a31cc47b02bb",
     "target_commit": "3363233c1032e6b3f300afab0728b1ea9d799ce4",
@@ -10047,7 +10047,7 @@
     }
   },
   {
-    "case_id": "click-3363233c-get-choices-04",
+    "case_id": "click-66a681f3cdb8-3363233c1032-click-bashcomplete-py-get-choices-04",
     "repository": "click",
     "historical_commit": "66a681f3cdb879e7f713191f1e79a31cc47b02bb",
     "target_commit": "3363233c1032e6b3f300afab0728b1ea9d799ce4",
@@ -10094,7 +10094,7 @@
     }
   },
   {
-    "case_id": "click-3363233c-get-choices-05",
+    "case_id": "click-66a681f3cdb8-3363233c1032-click-bashcomplete-py-get-choices-05",
     "repository": "click",
     "historical_commit": "66a681f3cdb879e7f713191f1e79a31cc47b02bb",
     "target_commit": "3363233c1032e6b3f300afab0728b1ea9d799ce4",
@@ -10141,7 +10141,7 @@
     }
   },
   {
-    "case_id": "click-944cb6ff-option-01",
+    "case_id": "click-e6f22c652fb5-944cb6ff9834-click-core-py-option-01",
     "repository": "click",
     "historical_commit": "e6f22c652fb537b11f7b51d77b1013d876176512",
     "target_commit": "944cb6ff983459ad9ebbdd5ae8d4e0149c52acc2",
@@ -10193,7 +10193,7 @@
     }
   },
   {
-    "case_id": "click-02ea9ee7-option-01",
+    "case_id": "click-d3f36e884e18-02ea9ee7e864-click-core-py-option-01",
     "repository": "click",
     "historical_commit": "d3f36e884e18f374c3e4e6cf062ba19f100d0fd6",
     "target_commit": "02ea9ee7e864581258b4902d6e6c1264b0226b9f",
@@ -10245,7 +10245,7 @@
     }
   },
   {
-    "case_id": "click-02ea9ee7-build-prompt-01",
+    "case_id": "click-d3f36e884e18-02ea9ee7e864-click-termui-py-build-prompt-01",
     "repository": "click",
     "historical_commit": "d3f36e884e18f374c3e4e6cf062ba19f100d0fd6",
     "target_commit": "02ea9ee7e864581258b4902d6e6c1264b0226b9f",
@@ -10291,7 +10291,7 @@
     }
   },
   {
-    "case_id": "click-02ea9ee7-build-prompt-02",
+    "case_id": "click-d3f36e884e18-02ea9ee7e864-click-termui-py-build-prompt-02",
     "repository": "click",
     "historical_commit": "d3f36e884e18f374c3e4e6cf062ba19f100d0fd6",
     "target_commit": "02ea9ee7e864581258b4902d6e6c1264b0226b9f",
@@ -10337,7 +10337,7 @@
     }
   },
   {
-    "case_id": "click-02ea9ee7-prompt-01",
+    "case_id": "click-d3f36e884e18-02ea9ee7e864-click-termui-py-prompt-01",
     "repository": "click",
     "historical_commit": "d3f36e884e18f374c3e4e6cf062ba19f100d0fd6",
     "target_commit": "02ea9ee7e864581258b4902d6e6c1264b0226b9f",
@@ -10388,7 +10388,7 @@
     }
   },
   {
-    "case_id": "click-8f4c34f6-option-01",
+    "case_id": "click-0a7e6ef50ab6-8f4c34f69554-click-core-py-option-01",
     "repository": "click",
     "historical_commit": "0a7e6ef50ab6c2ea626bba085fe0871a9807bb22",
     "target_commit": "8f4c34f69554d3397627ef16adb1b1f9b83c381e",
@@ -10440,7 +10440,7 @@
     }
   },
   {
-    "case_id": "click-f41b71cc-badoptionusage-01",
+    "case_id": "click-607f015ad5b4-f41b71ccd765-click-exceptions-py-badoptionusage-01",
     "repository": "click",
     "historical_commit": "607f015ad5b4cdbab87d25a6d99028b078dc88dd",
     "target_commit": "f41b71ccd7653b8378bf76f05e45f6b6e49d3ca3",
@@ -10487,7 +10487,7 @@
     }
   },
   {
-    "case_id": "click-f41b71cc-badoptionusage-02",
+    "case_id": "click-607f015ad5b4-f41b71ccd765-click-exceptions-py-badoptionusage-02",
     "repository": "click",
     "historical_commit": "607f015ad5b4cdbab87d25a6d99028b078dc88dd",
     "target_commit": "f41b71ccd7653b8378bf76f05e45f6b6e49d3ca3",
@@ -10534,7 +10534,7 @@
     }
   },
   {
-    "case_id": "click-f41b71cc-badoptionusage-03",
+    "case_id": "click-607f015ad5b4-f41b71ccd765-click-exceptions-py-badoptionusage-03",
     "repository": "click",
     "historical_commit": "607f015ad5b4cdbab87d25a6d99028b078dc88dd",
     "target_commit": "f41b71ccd7653b8378bf76f05e45f6b6e49d3ca3",
@@ -10581,7 +10581,7 @@
     }
   },
   {
-    "case_id": "click-5f98f570-badoptionusage-01",
+    "case_id": "click-0a2919f34fcb-5f98f570c08a-click-exceptions-py-badoptionusage-01",
     "repository": "click",
     "historical_commit": "0a2919f34fcbc635d8530b4c5b60bf119b2bcedb",
     "target_commit": "5f98f570c08a11e607cccfd9c1b787c69a6a67b7",
@@ -10628,7 +10628,7 @@
     }
   },
   {
-    "case_id": "click-5f98f570-badoptionusage-02",
+    "case_id": "click-0a2919f34fcb-5f98f570c08a-click-exceptions-py-badoptionusage-02",
     "repository": "click",
     "historical_commit": "0a2919f34fcbc635d8530b4c5b60bf119b2bcedb",
     "target_commit": "5f98f570c08a11e607cccfd9c1b787c69a6a67b7",
@@ -10675,7 +10675,7 @@
     }
   },
   {
-    "case_id": "click-5f98f570-badoptionusage-03",
+    "case_id": "click-0a2919f34fcb-5f98f570c08a-click-exceptions-py-badoptionusage-03",
     "repository": "click",
     "historical_commit": "0a2919f34fcbc635d8530b4c5b60bf119b2bcedb",
     "target_commit": "5f98f570c08a11e607cccfd9c1b787c69a6a67b7",
@@ -10722,7 +10722,7 @@
     }
   },
   {
-    "case_id": "click-f1c2ce9a-context-01",
+    "case_id": "click-4851f7ca5129-f1c2ce9a7407-click-core-py-context-01",
     "repository": "click",
     "historical_commit": "4851f7ca51291a746973be7e3a6647029b4ced72",
     "target_commit": "f1c2ce9a7407d1c62fcba2251204d336f718f353",
@@ -10772,7 +10772,7 @@
     }
   },
   {
-    "case_id": "click-f1c2ce9a-context-02",
+    "case_id": "click-4851f7ca5129-f1c2ce9a7407-click-core-py-context-02",
     "repository": "click",
     "historical_commit": "4851f7ca51291a746973be7e3a6647029b4ced72",
     "target_commit": "f1c2ce9a7407d1c62fcba2251204d336f718f353",
@@ -10822,7 +10822,7 @@
     }
   },
   {
-    "case_id": "click-f1c2ce9a-helpformatter-01",
+    "case_id": "click-4851f7ca5129-f1c2ce9a7407-click-formatting-py-helpformatter-01",
     "repository": "click",
     "historical_commit": "4851f7ca51291a746973be7e3a6647029b4ced72",
     "target_commit": "f1c2ce9a7407d1c62fcba2251204d336f718f353",
@@ -10870,7 +10870,7 @@
     }
   },
   {
-    "case_id": "click-b707ec7a-context-01",
+    "case_id": "click-67b13494c65c-b707ec7a5cb1-click-core-py-context-01",
     "repository": "click",
     "historical_commit": "67b13494c65c16b45180abfe7aaa18b33fccdcbe",
     "target_commit": "b707ec7a5cb1f910da5435650924086015140f3d",
@@ -10920,7 +10920,7 @@
     }
   },
   {
-    "case_id": "click-b707ec7a-context-02",
+    "case_id": "click-67b13494c65c-b707ec7a5cb1-click-core-py-context-02",
     "repository": "click",
     "historical_commit": "67b13494c65c16b45180abfe7aaa18b33fccdcbe",
     "target_commit": "b707ec7a5cb1f910da5435650924086015140f3d",
@@ -10970,7 +10970,7 @@
     }
   },
   {
-    "case_id": "click-8aebc8b4-prompt-01",
+    "case_id": "click-4507fd537e93-8aebc8b41648-click-termui-py-prompt-01",
     "repository": "click",
     "historical_commit": "4507fd537e93ce661ef96a122149e36104e84c61",
     "target_commit": "8aebc8b4164823b9c42db1701b5cd3453b3f530c",
@@ -11021,7 +11021,7 @@
     }
   },
   {
-    "case_id": "click-8aebc8b4-confirm-01",
+    "case_id": "click-4507fd537e93-8aebc8b41648-click-termui-py-confirm-01",
     "repository": "click",
     "historical_commit": "4507fd537e93ce661ef96a122149e36104e84c61",
     "target_commit": "8aebc8b4164823b9c42db1701b5cd3453b3f530c",
@@ -11067,7 +11067,7 @@
     }
   },
   {
-    "case_id": "click-5cf7f2dd-progressbar-01",
+    "case_id": "click-e41362647ac7-5cf7f2ddfba3-click-termui-impl-py-progressbar-01",
     "repository": "click",
     "historical_commit": "e41362647ac7015b1f521916bd5b0744352fc987",
     "target_commit": "5cf7f2ddfba328070751cbda32782520d4e0d6f5",
@@ -11128,7 +11128,7 @@
     }
   },
   {
-    "case_id": "click-5cf7f2dd-context-01",
+    "case_id": "click-e41362647ac7-5cf7f2ddfba3-click-core-py-context-01",
     "repository": "click",
     "historical_commit": "e41362647ac7015b1f521916bd5b0744352fc987",
     "target_commit": "5cf7f2ddfba328070751cbda32782520d4e0d6f5",
@@ -11177,7 +11177,7 @@
     }
   },
   {
-    "case_id": "click-5cf7f2dd-context-02",
+    "case_id": "click-e41362647ac7-5cf7f2ddfba3-click-core-py-context-02",
     "repository": "click",
     "historical_commit": "e41362647ac7015b1f521916bd5b0744352fc987",
     "target_commit": "5cf7f2ddfba328070751cbda32782520d4e0d6f5",
@@ -11226,7 +11226,7 @@
     }
   },
   {
-    "case_id": "click-5cf7f2dd-echo-01",
+    "case_id": "click-e41362647ac7-5cf7f2ddfba3-click-utils-py-echo-01",
     "repository": "click",
     "historical_commit": "e41362647ac7015b1f521916bd5b0744352fc987",
     "target_commit": "5cf7f2ddfba328070751cbda32782520d4e0d6f5",
@@ -11272,7 +11272,7 @@
     }
   },
   {
-    "case_id": "click-5cf7f2dd-echo-02",
+    "case_id": "click-e41362647ac7-5cf7f2ddfba3-click-utils-py-echo-02",
     "repository": "click",
     "historical_commit": "e41362647ac7015b1f521916bd5b0744352fc987",
     "target_commit": "5cf7f2ddfba328070751cbda32782520d4e0d6f5",
@@ -11318,7 +11318,7 @@
     }
   },
   {
-    "case_id": "click-5cf7f2dd-echo-03",
+    "case_id": "click-e41362647ac7-5cf7f2ddfba3-click-utils-py-echo-03",
     "repository": "click",
     "historical_commit": "e41362647ac7015b1f521916bd5b0744352fc987",
     "target_commit": "5cf7f2ddfba328070751cbda32782520d4e0d6f5",
@@ -11367,7 +11367,7 @@
     }
   },
   {
-    "case_id": "click-5cf7f2dd-echo-04",
+    "case_id": "click-e41362647ac7-5cf7f2ddfba3-click-utils-py-echo-04",
     "repository": "click",
     "historical_commit": "e41362647ac7015b1f521916bd5b0744352fc987",
     "target_commit": "5cf7f2ddfba328070751cbda32782520d4e0d6f5",
@@ -11415,7 +11415,7 @@
     }
   },
   {
-    "case_id": "click-5cf7f2dd-echo-05",
+    "case_id": "click-e41362647ac7-5cf7f2ddfba3-click-utils-py-echo-05",
     "repository": "click",
     "historical_commit": "e41362647ac7015b1f521916bd5b0744352fc987",
     "target_commit": "5cf7f2ddfba328070751cbda32782520d4e0d6f5",
@@ -11461,7 +11461,7 @@
     }
   },
   {
-    "case_id": "click-5cf7f2dd-echo-06",
+    "case_id": "click-e41362647ac7-5cf7f2ddfba3-click-utils-py-echo-06",
     "repository": "click",
     "historical_commit": "e41362647ac7015b1f521916bd5b0744352fc987",
     "target_commit": "5cf7f2ddfba328070751cbda32782520d4e0d6f5",
@@ -11509,7 +11509,7 @@
     }
   },
   {
-    "case_id": "click-5cf7f2dd-echo-07",
+    "case_id": "click-e41362647ac7-5cf7f2ddfba3-click-utils-py-echo-07",
     "repository": "click",
     "historical_commit": "e41362647ac7015b1f521916bd5b0744352fc987",
     "target_commit": "5cf7f2ddfba328070751cbda32782520d4e0d6f5",
@@ -11555,7 +11555,7 @@
     }
   },
   {
-    "case_id": "click-5cf7f2dd-echo-08",
+    "case_id": "click-e41362647ac7-5cf7f2ddfba3-click-utils-py-echo-08",
     "repository": "click",
     "historical_commit": "e41362647ac7015b1f521916bd5b0744352fc987",
     "target_commit": "5cf7f2ddfba328070751cbda32782520d4e0d6f5",
@@ -11603,7 +11603,7 @@
     }
   },
   {
-    "case_id": "click-7d76c676-echo-01",
+    "case_id": "click-aa89d5d1965c-7d76c676bc56-click-utils-py-echo-01",
     "repository": "click",
     "historical_commit": "aa89d5d1965cee90ab0d7864ddb218c1a81a5da1",
     "target_commit": "7d76c676bc564175624646b1da6aa70df465f3ef",
@@ -11649,7 +11649,7 @@
     }
   },
   {
-    "case_id": "click-7d76c676-echo-02",
+    "case_id": "click-aa89d5d1965c-7d76c676bc56-click-utils-py-echo-02",
     "repository": "click",
     "historical_commit": "aa89d5d1965cee90ab0d7864ddb218c1a81a5da1",
     "target_commit": "7d76c676bc564175624646b1da6aa70df465f3ef",
@@ -11695,7 +11695,7 @@
     }
   },
   {
-    "case_id": "click-7d76c676-echo-03",
+    "case_id": "click-aa89d5d1965c-7d76c676bc56-click-utils-py-echo-03",
     "repository": "click",
     "historical_commit": "aa89d5d1965cee90ab0d7864ddb218c1a81a5da1",
     "target_commit": "7d76c676bc564175624646b1da6aa70df465f3ef",
@@ -11744,7 +11744,7 @@
     }
   },
   {
-    "case_id": "click-7d76c676-echo-04",
+    "case_id": "click-aa89d5d1965c-7d76c676bc56-click-utils-py-echo-04",
     "repository": "click",
     "historical_commit": "aa89d5d1965cee90ab0d7864ddb218c1a81a5da1",
     "target_commit": "7d76c676bc564175624646b1da6aa70df465f3ef",
@@ -11792,7 +11792,7 @@
     }
   },
   {
-    "case_id": "click-7d76c676-echo-05",
+    "case_id": "click-aa89d5d1965c-7d76c676bc56-click-utils-py-echo-05",
     "repository": "click",
     "historical_commit": "aa89d5d1965cee90ab0d7864ddb218c1a81a5da1",
     "target_commit": "7d76c676bc564175624646b1da6aa70df465f3ef",
@@ -11838,7 +11838,7 @@
     }
   },
   {
-    "case_id": "click-7d76c676-echo-06",
+    "case_id": "click-aa89d5d1965c-7d76c676bc56-click-utils-py-echo-06",
     "repository": "click",
     "historical_commit": "aa89d5d1965cee90ab0d7864ddb218c1a81a5da1",
     "target_commit": "7d76c676bc564175624646b1da6aa70df465f3ef",
@@ -11886,7 +11886,7 @@
     }
   },
   {
-    "case_id": "click-7d76c676-echo-07",
+    "case_id": "click-aa89d5d1965c-7d76c676bc56-click-utils-py-echo-07",
     "repository": "click",
     "historical_commit": "aa89d5d1965cee90ab0d7864ddb218c1a81a5da1",
     "target_commit": "7d76c676bc564175624646b1da6aa70df465f3ef",
@@ -11932,7 +11932,7 @@
     }
   },
   {
-    "case_id": "click-7d76c676-echo-08",
+    "case_id": "click-aa89d5d1965c-7d76c676bc56-click-utils-py-echo-08",
     "repository": "click",
     "historical_commit": "aa89d5d1965cee90ab0d7864ddb218c1a81a5da1",
     "target_commit": "7d76c676bc564175624646b1da6aa70df465f3ef",
@@ -11980,7 +11980,7 @@
     }
   },
   {
-    "case_id": "click-8d0dfa5c-context-01",
+    "case_id": "click-252fdf36e8e6-8d0dfa5c3751-click-core-py-context-01",
     "repository": "click",
     "historical_commit": "252fdf36e8e60cdc25d3fbb7617aa50c8d628a7b",
     "target_commit": "8d0dfa5c3751ff37bccaa7a176a2ae902c84d00d",
@@ -12030,7 +12030,7 @@
     }
   },
   {
-    "case_id": "click-f1a84608-result-01",
+    "case_id": "click-52f9d9b68893-f1a846081b24-click-testing-py-result-01",
     "repository": "click",
     "historical_commit": "52f9d9b688933de363f76be8601996480fdc4935",
     "target_commit": "f1a846081b241c742c9700354ebe16f56c1c28fc",
@@ -12081,7 +12081,7 @@
     }
   },
   {
-    "case_id": "click-52f9d9b6-pager-01",
+    "case_id": "click-537e51eb7812-52f9d9b68893-click-termui-impl-py-pager-01",
     "repository": "click",
     "historical_commit": "537e51eb78128c78e5acc5dcbf35f2f299436180",
     "target_commit": "52f9d9b688933de363f76be8601996480fdc4935",
@@ -12127,7 +12127,7 @@
     }
   },
   {
-    "case_id": "click-52f9d9b6-pipepager-01",
+    "case_id": "click-537e51eb7812-52f9d9b68893-click-termui-impl-py-pipepager-01",
     "repository": "click",
     "historical_commit": "537e51eb78128c78e5acc5dcbf35f2f299436180",
     "target_commit": "52f9d9b688933de363f76be8601996480fdc4935",
@@ -12173,7 +12173,7 @@
     }
   },
   {
-    "case_id": "click-52f9d9b6-pipepager-02",
+    "case_id": "click-537e51eb7812-52f9d9b68893-click-termui-impl-py-pipepager-02",
     "repository": "click",
     "historical_commit": "537e51eb78128c78e5acc5dcbf35f2f299436180",
     "target_commit": "52f9d9b688933de363f76be8601996480fdc4935",
@@ -12219,7 +12219,7 @@
     }
   },
   {
-    "case_id": "click-52f9d9b6-pipepager-03",
+    "case_id": "click-537e51eb7812-52f9d9b68893-click-termui-impl-py-pipepager-03",
     "repository": "click",
     "historical_commit": "537e51eb78128c78e5acc5dcbf35f2f299436180",
     "target_commit": "52f9d9b688933de363f76be8601996480fdc4935",
@@ -12265,7 +12265,7 @@
     }
   },
   {
-    "case_id": "click-52f9d9b6-pipepager-04",
+    "case_id": "click-537e51eb7812-52f9d9b68893-click-termui-impl-py-pipepager-04",
     "repository": "click",
     "historical_commit": "537e51eb78128c78e5acc5dcbf35f2f299436180",
     "target_commit": "52f9d9b688933de363f76be8601996480fdc4935",
@@ -12311,7 +12311,7 @@
     }
   },
   {
-    "case_id": "click-52f9d9b6-tempfilepager-01",
+    "case_id": "click-537e51eb7812-52f9d9b68893-click-termui-impl-py-tempfilepager-01",
     "repository": "click",
     "historical_commit": "537e51eb78128c78e5acc5dcbf35f2f299436180",
     "target_commit": "52f9d9b688933de363f76be8601996480fdc4935",
@@ -12357,7 +12357,7 @@
     }
   },
   {
-    "case_id": "click-52f9d9b6-tempfilepager-02",
+    "case_id": "click-537e51eb7812-52f9d9b68893-click-termui-impl-py-tempfilepager-02",
     "repository": "click",
     "historical_commit": "537e51eb78128c78e5acc5dcbf35f2f299436180",
     "target_commit": "52f9d9b688933de363f76be8601996480fdc4935",
@@ -12403,7 +12403,7 @@
     }
   },
   {
-    "case_id": "click-52f9d9b6-nullpager-01",
+    "case_id": "click-537e51eb7812-52f9d9b68893-click-termui-impl-py-nullpager-01",
     "repository": "click",
     "historical_commit": "537e51eb78128c78e5acc5dcbf35f2f299436180",
     "target_commit": "52f9d9b688933de363f76be8601996480fdc4935",
@@ -12449,7 +12449,7 @@
     }
   },
   {
-    "case_id": "click-52f9d9b6-nullpager-02",
+    "case_id": "click-537e51eb7812-52f9d9b68893-click-termui-impl-py-nullpager-02",
     "repository": "click",
     "historical_commit": "537e51eb78128c78e5acc5dcbf35f2f299436180",
     "target_commit": "52f9d9b688933de363f76be8601996480fdc4935",
@@ -12495,7 +12495,7 @@
     }
   },
   {
-    "case_id": "click-52f9d9b6-nullpager-03",
+    "case_id": "click-537e51eb7812-52f9d9b68893-click-termui-impl-py-nullpager-03",
     "repository": "click",
     "historical_commit": "537e51eb78128c78e5acc5dcbf35f2f299436180",
     "target_commit": "52f9d9b688933de363f76be8601996480fdc4935",
@@ -12541,7 +12541,7 @@
     }
   },
   {
-    "case_id": "click-c2e187b7-context-01",
+    "case_id": "click-59b5a5ecf032-c2e187b7361a-click-core-py-context-01",
     "repository": "click",
     "historical_commit": "59b5a5ecf03241b2cbf14873f191e4197686279f",
     "target_commit": "c2e187b7361a8d7bc2ddab27c159132b94722ef9",
@@ -12590,7 +12590,7 @@
     }
   },
   {
-    "case_id": "click-4fa40cf5-context-01",
+    "case_id": "click-7b8486606f99-4fa40cf5051f-click-core-py-context-01",
     "repository": "click",
     "historical_commit": "7b8486606f99367e3ff64a43e0e1a228edb74318",
     "target_commit": "4fa40cf5051f249829600f1b731822729cd50e56",
@@ -12639,7 +12639,7 @@
     }
   },
   {
-    "case_id": "click-dd39a03c-progressbar-01",
+    "case_id": "click-b24e00471f82-dd39a03c407d-click-termui-impl-py-progressbar-01",
     "repository": "click",
     "historical_commit": "b24e00471f82e2accb332e98997e2095d21475e9",
     "target_commit": "dd39a03c407dcbb4d5035e80a2a5b73347960718",
@@ -12699,7 +12699,7 @@
     }
   },
   {
-    "case_id": "click-50469da3-nonclosingtextiowrapper-01",
+    "case_id": "click-f4cfcb578834-50469da33c5c-click-compat-py-nonclosingtextiowrapper-01",
     "repository": "click",
     "historical_commit": "f4cfcb5788343f1f17e165eebe20b58dbf45d598",
     "target_commit": "50469da33c5ca387a36b5318256542ac0cb17de0",
@@ -12746,7 +12746,7 @@
     }
   },
   {
-    "case_id": "click-469ba25d-open-stream-01",
+    "case_id": "click-3df2c33b2eaa-469ba25d5624-click-compat-py-open-stream-01",
     "repository": "click",
     "historical_commit": "3df2c33b2eaa5c4663d76a3ffb2a17019e792daf",
     "target_commit": "469ba25d562418a5d88409db79b9a3e1c386f338",
@@ -12792,7 +12792,7 @@
     }
   },
   {
-    "case_id": "click-469ba25d-open-stream-02",
+    "case_id": "click-3df2c33b2eaa-469ba25d5624-click-compat-py-open-stream-02",
     "repository": "click",
     "historical_commit": "3df2c33b2eaa5c4663d76a3ffb2a17019e792daf",
     "target_commit": "469ba25d562418a5d88409db79b9a3e1c386f338",
@@ -12838,7 +12838,7 @@
     }
   },
   {
-    "case_id": "click-469ba25d-open-stream-03",
+    "case_id": "click-3df2c33b2eaa-469ba25d5624-click-compat-py-open-stream-03",
     "repository": "click",
     "historical_commit": "3df2c33b2eaa5c4663d76a3ffb2a17019e792daf",
     "target_commit": "469ba25d562418a5d88409db79b9a3e1c386f338",
@@ -12884,7 +12884,7 @@
     }
   },
   {
-    "case_id": "click-469ba25d-lazyfile-01",
+    "case_id": "click-3df2c33b2eaa-469ba25d5624-click-utils-py-lazyfile-01",
     "repository": "click",
     "historical_commit": "3df2c33b2eaa5c4663d76a3ffb2a17019e792daf",
     "target_commit": "469ba25d562418a5d88409db79b9a3e1c386f338",
@@ -12930,7 +12930,7 @@
     }
   },
   {
-    "case_id": "click-970364db-echo-01",
+    "case_id": "click-3e51448fb7cf-970364db2570-click-utils-py-echo-01",
     "repository": "click",
     "historical_commit": "3e51448fb7cf7b777ce977d7e6c47d9cf29e9ae3",
     "target_commit": "970364db257039bd5fbf3ffabfba1c183e7c97ac",
@@ -12976,7 +12976,7 @@
     }
   },
   {
-    "case_id": "click-970364db-echo-02",
+    "case_id": "click-3e51448fb7cf-970364db2570-click-utils-py-echo-02",
     "repository": "click",
     "historical_commit": "3e51448fb7cf7b777ce977d7e6c47d9cf29e9ae3",
     "target_commit": "970364db257039bd5fbf3ffabfba1c183e7c97ac",
@@ -13024,7 +13024,7 @@
     }
   },
   {
-    "case_id": "click-970364db-echo-03",
+    "case_id": "click-3e51448fb7cf-970364db2570-click-utils-py-echo-03",
     "repository": "click",
     "historical_commit": "3e51448fb7cf7b777ce977d7e6c47d9cf29e9ae3",
     "target_commit": "970364db257039bd5fbf3ffabfba1c183e7c97ac",
@@ -13072,7 +13072,7 @@
     }
   },
   {
-    "case_id": "click-970364db-echo-04",
+    "case_id": "click-3e51448fb7cf-970364db2570-click-utils-py-echo-04",
     "repository": "click",
     "historical_commit": "3e51448fb7cf7b777ce977d7e6c47d9cf29e9ae3",
     "target_commit": "970364db257039bd5fbf3ffabfba1c183e7c97ac",
@@ -13118,7 +13118,7 @@
     }
   },
   {
-    "case_id": "click-970364db-echo-05",
+    "case_id": "click-3e51448fb7cf-970364db2570-click-utils-py-echo-05",
     "repository": "click",
     "historical_commit": "3e51448fb7cf7b777ce977d7e6c47d9cf29e9ae3",
     "target_commit": "970364db257039bd5fbf3ffabfba1c183e7c97ac",
@@ -13164,7 +13164,7 @@
     }
   },
   {
-    "case_id": "click-970364db-echo-06",
+    "case_id": "click-3e51448fb7cf-970364db2570-click-utils-py-echo-06",
     "repository": "click",
     "historical_commit": "3e51448fb7cf7b777ce977d7e6c47d9cf29e9ae3",
     "target_commit": "970364db257039bd5fbf3ffabfba1c183e7c97ac",
@@ -13210,7 +13210,7 @@
     }
   },
   {
-    "case_id": "click-970364db-echo-07",
+    "case_id": "click-3e51448fb7cf-970364db2570-click-utils-py-echo-07",
     "repository": "click",
     "historical_commit": "3e51448fb7cf7b777ce977d7e6c47d9cf29e9ae3",
     "target_commit": "970364db257039bd5fbf3ffabfba1c183e7c97ac",
@@ -13258,7 +13258,7 @@
     }
   },
   {
-    "case_id": "click-970364db-echo-08",
+    "case_id": "click-3e51448fb7cf-970364db2570-click-utils-py-echo-08",
     "repository": "click",
     "historical_commit": "3e51448fb7cf7b777ce977d7e6c47d9cf29e9ae3",
     "target_commit": "970364db257039bd5fbf3ffabfba1c183e7c97ac",
@@ -13306,7 +13306,7 @@
     }
   },
   {
-    "case_id": "click-15f0e223-clirunner-01",
+    "case_id": "click-75a3443c8c61-15f0e2238371-click-testing-py-clirunner-01",
     "repository": "click",
     "historical_commit": "75a3443c8c61aa5051d2f769aa8e9797eb9c4f7c",
     "target_commit": "15f0e22383717b0373cd91fea0f2b4ef556e8358",
@@ -13352,7 +13352,7 @@
     }
   },
   {
-    "case_id": "click-48f3e916-result-01",
+    "case_id": "click-c265355bcd50-48f3e9160f41-click-testing-py-result-01",
     "repository": "click",
     "historical_commit": "c265355bcd50a0848cb973e8e83b3e21ee60a775",
     "target_commit": "48f3e9160f4199cb428eae1b7b7c04176dd7cd99",
@@ -13405,7 +13405,7 @@
     }
   },
   {
-    "case_id": "click-5381d65d-option-01",
+    "case_id": "click-0b08568ad287-5381d65d5c1b-click-parser-py-option-01",
     "repository": "click",
     "historical_commit": "0b08568ad2874a6d625f5ec3af51286052368833",
     "target_commit": "5381d65d5c1b6c016a2227e185c34cbd4d6ecfa6",
@@ -13455,7 +13455,7 @@
     }
   },
   {
-    "case_id": "click-24d400f8-context-01",
+    "case_id": "click-277d410e7342-24d400f8807e-click-core-py-context-01",
     "repository": "click",
     "historical_commit": "277d410e7342b0754369589f4856288f6111f75b",
     "target_commit": "24d400f8807e6634a0475198bc8f5f93673c1415",
@@ -13504,7 +13504,7 @@
     }
   },
   {
-    "case_id": "click-277d410e-prompt-01",
+    "case_id": "click-f69bc7b3b1a6-277d410e7342-click-termui-py-prompt-01",
     "repository": "click",
     "historical_commit": "f69bc7b3b1a60093914efed16071d55fa0688f99",
     "target_commit": "277d410e7342b0754369589f4856288f6111f75b",
@@ -13555,7 +13555,7 @@
     }
   },
   {
-    "case_id": "click-277d410e-confirm-01",
+    "case_id": "click-f69bc7b3b1a6-277d410e7342-click-termui-py-confirm-01",
     "repository": "click",
     "historical_commit": "f69bc7b3b1a60093914efed16071d55fa0688f99",
     "target_commit": "277d410e7342b0754369589f4856288f6111f75b",
@@ -13601,7 +13601,7 @@
     }
   },
   {
-    "case_id": "click-1726e474-optionparser-01",
+    "case_id": "click-72d26f631d36-1726e474a588-click-parser-py-optionparser-01",
     "repository": "click",
     "historical_commit": "72d26f631d36fad9039cbe8d75ba66f8576595be",
     "target_commit": "1726e474a5882f5d827114db89c7c3414ebbd7f7",
@@ -13646,7 +13646,7 @@
     }
   },
   {
-    "case_id": "click-e77783dc-context-01",
+    "case_id": "click-065ce06128f6-e77783dcd9b9-click-core-py-context-01",
     "repository": "click",
     "historical_commit": "065ce06128f678e91ba0022ce565b9ee52c5adf5",
     "target_commit": "e77783dcd9b9b74f0f53c3b5857407cef07fba87",
@@ -13695,7 +13695,7 @@
     }
   },
   {
-    "case_id": "click-81930b58-option-01",
+    "case_id": "click-fa467ce3d550-81930b58c35c-click-core-py-option-01",
     "repository": "click",
     "historical_commit": "fa467ce3d550dcca7ac60b8e2f0674bd7c85b0ca",
     "target_commit": "81930b58c35ce8550a8dca61116a2649b8e23fc3",
@@ -13742,7 +13742,7 @@
     }
   },
   {
-    "case_id": "click-8c184c65-option-01",
+    "case_id": "click-a4a598690155-8c184c65a185-click-parser-py-option-01",
     "repository": "click",
     "historical_commit": "a4a59869015599afa2d5cba48490d8a25225e149",
     "target_commit": "8c184c65a1857e0ecd3acfd2103797c15b604c74",
@@ -13788,7 +13788,7 @@
     }
   },
   {
-    "case_id": "click-a4a59869-option-01",
+    "case_id": "click-e0d452066361-a4a598690155-click-parser-py-option-01",
     "repository": "click",
     "historical_commit": "e0d4520663614bd46f1afe22f21e9d706adef7d1",
     "target_commit": "a4a59869015599afa2d5cba48490d8a25225e149",
@@ -13834,7 +13834,7 @@
     }
   },
   {
-    "case_id": "click-5fb4c01f-option-01",
+    "case_id": "click-fe262a934085-5fb4c01fb3a5-click-core-py-option-01",
     "repository": "click",
     "historical_commit": "fe262a934085840a3e150976d07abc1a25a14697",
     "target_commit": "5fb4c01fb3a54b86dd7937c3e0ad8fbd71363072",
@@ -13880,7 +13880,7 @@
     }
   },
   {
-    "case_id": "click-e2d388e0-command-01",
+    "case_id": "click-9eacc9095903-e2d388e05db0-click-py-command-01",
     "repository": "click",
     "historical_commit": "9eacc909590342760ab9899ed24886e871bf5c2e",
     "target_commit": "e2d388e05db0059b1ba209153e96ec7b70ff8560",
@@ -13926,7 +13926,7 @@
     }
   },
   {
-    "case_id": "click-e2d388e0-command-02",
+    "case_id": "click-9eacc9095903-e2d388e05db0-click-py-command-02",
     "repository": "click",
     "historical_commit": "9eacc909590342760ab9899ed24886e871bf5c2e",
     "target_commit": "e2d388e05db0059b1ba209153e96ec7b70ff8560",
@@ -13972,7 +13972,7 @@
     }
   },
   {
-    "case_id": "click-18fff340-option-01",
+    "case_id": "click-9d027aac4fb4-18fff340f135-click-py-option-01",
     "repository": "click",
     "historical_commit": "9d027aac4fb4229230591aeeb36778da34daa3b6",
     "target_commit": "18fff340f135ea8fb95bf049162d8d5b12a7d742",

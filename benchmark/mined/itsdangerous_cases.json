@@ -1,6 +1,6 @@
 [
   {
-    "case_id": "itsdangerous-0b6975b5-jsonwebsignatureserializer-01",
+    "case_id": "itsdangerous-f513b48dba9a-0b6975b570ce-itsdangerous-py-jsonwebsignatureserializer-01",
     "repository": "itsdangerous",
     "historical_commit": "f513b48dba9a5adb02380873f44f57d3d495e40f",
     "target_commit": "0b6975b570cea81ff4dd7d5f78fe2052001663c6",
@@ -46,7 +46,7 @@
     }
   },
   {
-    "case_id": "itsdangerous-f513b48d-jsonwebsignatureserializer-01",
+    "case_id": "itsdangerous-ec69312709b4-f513b48dba9a-itsdangerous-py-jsonwebsignatureserializer-01",
     "repository": "itsdangerous",
     "historical_commit": "ec69312709b42add477a6c00131c3d2155b2fe23",
     "target_commit": "f513b48dba9a5adb02380873f44f57d3d495e40f",
@@ -92,7 +92,7 @@
     }
   },
   {
-    "case_id": "itsdangerous-a1f192ff-serializer-01",
+    "case_id": "itsdangerous-07cfb648bd40-a1f192ff7946-itsdangerous-py-serializer-01",
     "repository": "itsdangerous",
     "historical_commit": "07cfb648bd407ec493d60c442222deb880dcc1a6",
     "target_commit": "a1f192ff7946f07fc514f80f3647875d5c2d543b",
@@ -138,7 +138,7 @@
     }
   },
   {
-    "case_id": "itsdangerous-a1f192ff-jsonwebsignatureserializer-01",
+    "case_id": "itsdangerous-07cfb648bd40-a1f192ff7946-itsdangerous-py-jsonwebsignatureserializer-01",
     "repository": "itsdangerous",
     "historical_commit": "07cfb648bd407ec493d60c442222deb880dcc1a6",
     "target_commit": "a1f192ff7946f07fc514f80f3647875d5c2d543b",
@@ -184,7 +184,7 @@
     }
   },
   {
-    "case_id": "itsdangerous-07cfb648-serializer-01",
+    "case_id": "itsdangerous-3b531f1a2595-07cfb648bd40-itsdangerous-py-serializer-01",
     "repository": "itsdangerous",
     "historical_commit": "3b531f1a25950953df6a200aa9d93cd23b936c11",
     "target_commit": "07cfb648bd407ec493d60c442222deb880dcc1a6",
@@ -230,7 +230,7 @@
     }
   },
   {
-    "case_id": "itsdangerous-07cfb648-jsonwebsignatureserializer-01",
+    "case_id": "itsdangerous-3b531f1a2595-07cfb648bd40-itsdangerous-py-jsonwebsignatureserializer-01",
     "repository": "itsdangerous",
     "historical_commit": "3b531f1a25950953df6a200aa9d93cd23b936c11",
     "target_commit": "07cfb648bd407ec493d60c442222deb880dcc1a6",
@@ -277,7 +277,7 @@
     }
   },
   {
-    "case_id": "itsdangerous-2397209e-bytes-to-int-01",
+    "case_id": "itsdangerous-10972c200b1d-2397209e4062-itsdangerous-py-bytes-to-int-01",
     "repository": "itsdangerous",
     "historical_commit": "10972c200b1d31e16c344d840acee913109f732b",
     "target_commit": "2397209e4062f94944b0168e919f84de395ad171",
@@ -323,7 +323,7 @@
     }
   },
   {
-    "case_id": "itsdangerous-0030c0bd-signer-01",
+    "case_id": "itsdangerous-fb96906c9cd5-0030c0bd9c05-itsdangerous-py-signer-01",
     "repository": "itsdangerous",
     "historical_commit": "fb96906c9cd58a1631709ddc8027e8b46abd7016",
     "target_commit": "0030c0bd9c05c8b02458ca2116dd9870c2e4d36b",
@@ -369,7 +369,7 @@
     }
   },
   {
-    "case_id": "itsdangerous-0030c0bd-serializer-01",
+    "case_id": "itsdangerous-fb96906c9cd5-0030c0bd9c05-itsdangerous-py-serializer-01",
     "repository": "itsdangerous",
     "historical_commit": "fb96906c9cd58a1631709ddc8027e8b46abd7016",
     "target_commit": "0030c0bd9c05c8b02458ca2116dd9870c2e4d36b",
@@ -415,7 +415,7 @@
     }
   },
   {
-    "case_id": "itsdangerous-f5a21581-serializer-01",
+    "case_id": "itsdangerous-6648bc08f22c-f5a21581cbf6-itsdangerous-py-serializer-01",
     "repository": "itsdangerous",
     "historical_commit": "6648bc08f22cc3092f3a4174f8d8fd735f4ee0f2",
     "target_commit": "f5a21581cbf64d795a884e962a3f628bea924d68",

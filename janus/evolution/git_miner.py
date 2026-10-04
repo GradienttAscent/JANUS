@@ -951,8 +951,10 @@ def build_records(
         )
         for index, usage in enumerate(event.usages, start=1):
             slug = re.sub(r"[^a-z0-9]+", "-", event.event.symbol.lower()).strip("-")
+            path_slug = re.sub(r"[^a-z0-9]+", "-", event.event.path.lower()).strip("-")
             case_id = (
-                f"{scan.repository}-{event.event.commit[:8]}-{slug}-{index:02d}"
+                f"{scan.repository}-{event.event.historical_commit[:12]}-"
+                f"{event.event.commit[:12]}-{path_slug}-{slug}-{index:02d}"
             )
             record = {
                 "case_id": case_id,

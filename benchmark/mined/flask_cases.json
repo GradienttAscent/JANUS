@@ -1,6 +1,6 @@
 [
   {
-    "case_id": "flask-6a649690-render-01",
+    "case_id": "flask-adf363679da2-6a64969009bf-src-flask-templating-py-render-01",
     "repository": "flask",
     "historical_commit": "adf363679da2d9a5ddc564bb2da563c7ca083916",
     "target_commit": "6a64969009bf1898bd302e6a9633f71942523f7f",
@@ -46,7 +46,7 @@
     }
   },
   {
-    "case_id": "flask-6a649690-render-02",
+    "case_id": "flask-adf363679da2-6a64969009bf-src-flask-templating-py-render-02",
     "repository": "flask",
     "historical_commit": "adf363679da2d9a5ddc564bb2da563c7ca083916",
     "target_commit": "6a64969009bf1898bd302e6a9633f71942523f7f",
@@ -92,7 +92,7 @@
     }
   },
   {
-    "case_id": "flask-6a649690-stream-01",
+    "case_id": "flask-adf363679da2-6a64969009bf-src-flask-templating-py-stream-01",
     "repository": "flask",
     "historical_commit": "adf363679da2d9a5ddc564bb2da563c7ca083916",
     "target_commit": "6a64969009bf1898bd302e6a9633f71942523f7f",
@@ -138,7 +138,7 @@
     }
   },
   {
-    "case_id": "flask-6a649690-stream-02",
+    "case_id": "flask-adf363679da2-6a64969009bf-src-flask-templating-py-stream-02",
     "repository": "flask",
     "historical_commit": "adf363679da2d9a5ddc564bb2da563c7ca083916",
     "target_commit": "6a64969009bf1898bd302e6a9633f71942523f7f",
@@ -184,7 +184,7 @@
     }
   },
   {
-    "case_id": "flask-c2705ffd-appcontext-01",
+    "case_id": "flask-330123258e8c-c2705ffd9ce1-src-flask-ctx-py-appcontext-01",
     "repository": "flask",
     "historical_commit": "330123258e8c3dc391cbe55ab1ed94891ca83af3",
     "target_commit": "c2705ffd9ce1dc8476cb29eaf5ff5d4c719852d9",
@@ -230,7 +230,7 @@
     }
   },
   {
-    "case_id": "flask-2c316030-scriptinfo-01",
+    "case_id": "flask-ce08bc704e24-2c3160304278-src-flask-cli-py-scriptinfo-01",
     "repository": "flask",
     "historical_commit": "ce08bc704e24c01582052f5c544fae181d08386f",
     "target_commit": "2c3160304278d323da8485057770926d1b582579",
@@ -279,7 +279,7 @@
     }
   },
   {
-    "case_id": "flask-2c316030-scriptinfo-02",
+    "case_id": "flask-ce08bc704e24-2c3160304278-src-flask-cli-py-scriptinfo-02",
     "repository": "flask",
     "historical_commit": "ce08bc704e24c01582052f5c544fae181d08386f",
     "target_commit": "2c3160304278d323da8485057770926d1b582579",
@@ -327,7 +327,7 @@
     }
   },
   {
-    "case_id": "flask-2c316030-scriptinfo-03",
+    "case_id": "flask-ce08bc704e24-2c3160304278-src-flask-cli-py-scriptinfo-03",
     "repository": "flask",
     "historical_commit": "ce08bc704e24c01582052f5c544fae181d08386f",
     "target_commit": "2c3160304278d323da8485057770926d1b582579",
@@ -375,7 +375,7 @@
     }
   },
   {
-    "case_id": "flask-2c316030-scriptinfo-04",
+    "case_id": "flask-ce08bc704e24-2c3160304278-src-flask-cli-py-scriptinfo-04",
     "repository": "flask",
     "historical_commit": "ce08bc704e24c01582052f5c544fae181d08386f",
     "target_commit": "2c3160304278d323da8485057770926d1b582579",
@@ -423,7 +423,7 @@
     }
   },
   {
-    "case_id": "flask-2c316030-scriptinfo-05",
+    "case_id": "flask-ce08bc704e24-2c3160304278-src-flask-cli-py-scriptinfo-05",
     "repository": "flask",
     "historical_commit": "ce08bc704e24c01582052f5c544fae181d08386f",
     "target_commit": "2c3160304278d323da8485057770926d1b582579",
@@ -471,7 +471,7 @@
     }
   },
   {
-    "case_id": "flask-2c316030-scriptinfo-06",
+    "case_id": "flask-ce08bc704e24-2c3160304278-src-flask-cli-py-scriptinfo-06",
     "repository": "flask",
     "historical_commit": "ce08bc704e24c01582052f5c544fae181d08386f",
     "target_commit": "2c3160304278d323da8485057770926d1b582579",
@@ -519,7 +519,7 @@
     }
   },
   {
-    "case_id": "flask-2c316030-scriptinfo-07",
+    "case_id": "flask-ce08bc704e24-2c3160304278-src-flask-cli-py-scriptinfo-07",
     "repository": "flask",
     "historical_commit": "ce08bc704e24c01582052f5c544fae181d08386f",
     "target_commit": "2c3160304278d323da8485057770926d1b582579",
@@ -565,7 +565,7 @@
     }
   },
   {
-    "case_id": "flask-2c316030-scriptinfo-08",
+    "case_id": "flask-ce08bc704e24-2c3160304278-src-flask-cli-py-scriptinfo-08",
     "repository": "flask",
     "historical_commit": "ce08bc704e24c01582052f5c544fae181d08386f",
     "target_commit": "2c3160304278d323da8485057770926d1b582579",
@@ -611,7 +611,7 @@
     }
   },
   {
-    "case_id": "flask-2c316030-load-dotenv-01",
+    "case_id": "flask-ce08bc704e24-2c3160304278-src-flask-cli-py-load-dotenv-01",
     "repository": "flask",
     "historical_commit": "ce08bc704e24c01582052f5c544fae181d08386f",
     "target_commit": "2c3160304278d323da8485057770926d1b582579",
@@ -657,7 +657,7 @@
     }
   },
   {
-    "case_id": "flask-2c316030-load-dotenv-02",
+    "case_id": "flask-ce08bc704e24-2c3160304278-src-flask-cli-py-load-dotenv-02",
     "repository": "flask",
     "historical_commit": "ce08bc704e24c01582052f5c544fae181d08386f",
     "target_commit": "2c3160304278d323da8485057770926d1b582579",
@@ -703,7 +703,7 @@
     }
   },
   {
-    "case_id": "flask-2c316030-load-dotenv-03",
+    "case_id": "flask-ce08bc704e24-2c3160304278-src-flask-cli-py-load-dotenv-03",
     "repository": "flask",
     "historical_commit": "ce08bc704e24c01582052f5c544fae181d08386f",
     "target_commit": "2c3160304278d323da8485057770926d1b582579",
@@ -749,7 +749,7 @@
     }
   },
   {
-    "case_id": "flask-2c316030-load-dotenv-04",
+    "case_id": "flask-ce08bc704e24-2c3160304278-src-flask-cli-py-load-dotenv-04",
     "repository": "flask",
     "historical_commit": "ce08bc704e24c01582052f5c544fae181d08386f",
     "target_commit": "2c3160304278d323da8485057770926d1b582579",
@@ -795,7 +795,7 @@
     }
   },
   {
-    "case_id": "flask-2c316030-load-dotenv-05",
+    "case_id": "flask-ce08bc704e24-2c3160304278-src-flask-cli-py-load-dotenv-05",
     "repository": "flask",
     "historical_commit": "ce08bc704e24c01582052f5c544fae181d08386f",
     "target_commit": "2c3160304278d323da8485057770926d1b582579",
@@ -841,7 +841,7 @@
     }
   },
   {
-    "case_id": "flask-2c316030-load-dotenv-06",
+    "case_id": "flask-ce08bc704e24-2c3160304278-src-flask-cli-py-load-dotenv-06",
     "repository": "flask",
     "historical_commit": "ce08bc704e24c01582052f5c544fae181d08386f",
     "target_commit": "2c3160304278d323da8485057770926d1b582579",
@@ -887,7 +887,7 @@
     }
   },
   {
-    "case_id": "flask-6650764e-dumps-01",
+    "case_id": "flask-604de4b1dc07-6650764e9719-src-flask-json-init-py-dumps-01",
     "repository": "flask",
     "historical_commit": "604de4b1dc0729233704a08c32612c6f1221cccb",
     "target_commit": "6650764e9719402de2aaa6f321bdec587699c6b2",
@@ -935,7 +935,7 @@
     }
   },
   {
-    "case_id": "flask-6650764e-loads-01",
+    "case_id": "flask-604de4b1dc07-6650764e9719-src-flask-json-init-py-loads-01",
     "repository": "flask",
     "historical_commit": "604de4b1dc0729233704a08c32612c6f1221cccb",
     "target_commit": "6650764e9719402de2aaa6f321bdec587699c6b2",
@@ -983,7 +983,7 @@
     }
   },
   {
-    "case_id": "flask-ef95998d-show-server-banner-01",
+    "case_id": "flask-4c08e3a2ba3d-ef95998d79ee-src-flask-cli-py-show-server-banner-01",
     "repository": "flask",
     "historical_commit": "4c08e3a2ba3d42fbee63577bceedfe325f51b81d",
     "target_commit": "ef95998d79eed3b8350d8db825e3d98f25c179f2",
@@ -1030,7 +1030,7 @@
     }
   },
   {
-    "case_id": "flask-5d8e3565-show-server-banner-01",
+    "case_id": "flask-095651be9eec-5d8e35653fca-src-flask-cli-py-show-server-banner-01",
     "repository": "flask",
     "historical_commit": "095651be9eec58ddb0c2eb6158318b1c703c67c5",
     "target_commit": "5d8e35653fca0d7ee01519d556c7851089de82ea",
@@ -1076,7 +1076,7 @@
     }
   },
   {
-    "case_id": "flask-69f9845e-dumps-01",
+    "case_id": "flask-c356c6da5f25-69f9845ef2da-src-flask-json-init-py-dumps-01",
     "repository": "flask",
     "historical_commit": "c356c6da5f25ba70bd53448ff1d1bf6ad6967fd5",
     "target_commit": "69f9845ef2da3051d74d4dade3e88ccf5b2ee3de",
@@ -1124,7 +1124,7 @@
     }
   },
   {
-    "case_id": "flask-69f9845e-dumps-02",
+    "case_id": "flask-c356c6da5f25-69f9845ef2da-src-flask-json-init-py-dumps-02",
     "repository": "flask",
     "historical_commit": "c356c6da5f25ba70bd53448ff1d1bf6ad6967fd5",
     "target_commit": "69f9845ef2da3051d74d4dade3e88ccf5b2ee3de",
@@ -1171,7 +1171,7 @@
     }
   },
   {
-    "case_id": "flask-69f9845e-loads-01",
+    "case_id": "flask-c356c6da5f25-69f9845ef2da-src-flask-json-init-py-loads-01",
     "repository": "flask",
     "historical_commit": "c356c6da5f25ba70bd53448ff1d1bf6ad6967fd5",
     "target_commit": "69f9845ef2da3051d74d4dade3e88ccf5b2ee3de",
@@ -1218,7 +1218,7 @@
     }
   },
   {
-    "case_id": "flask-82c2e036-render-01",
+    "case_id": "flask-d597db67ded6-82c2e0366ce6-src-flask-templating-py-render-01",
     "repository": "flask",
     "historical_commit": "d597db67ded68d4aedf42b9d1d4570573fb79cd6",
     "target_commit": "82c2e0366ce6b74a3786a64631ce58b85b3a7d4e",
@@ -1264,7 +1264,7 @@
     }
   },
   {
-    "case_id": "flask-82c2e036-render-02",
+    "case_id": "flask-d597db67ded6-82c2e0366ce6-src-flask-templating-py-render-02",
     "repository": "flask",
     "historical_commit": "d597db67ded68d4aedf42b9d1d4570573fb79cd6",
     "target_commit": "82c2e0366ce6b74a3786a64631ce58b85b3a7d4e",
@@ -1310,7 +1310,7 @@
     }
   },
   {
-    "case_id": "flask-c2810ffd-prepare-send-file-kwargs-01",
+    "case_id": "flask-9e686d93b69f-c2810ffdd2f2-src-flask-helpers-py-prepare-send-file-kwargs-01",
     "repository": "flask",
     "historical_commit": "9e686d93b69f0e73f801cc11a57839f4dfe2ca1a",
     "target_commit": "c2810ffdd2f2becbc37d35f63b69034b8b9ed5b8",
@@ -1369,7 +1369,7 @@
     }
   },
   {
-    "case_id": "flask-c2810ffd-prepare-send-file-kwargs-02",
+    "case_id": "flask-9e686d93b69f-c2810ffdd2f2-src-flask-helpers-py-prepare-send-file-kwargs-02",
     "repository": "flask",
     "historical_commit": "9e686d93b69f0e73f801cc11a57839f4dfe2ca1a",
     "target_commit": "c2810ffdd2f2becbc37d35f63b69034b8b9ed5b8",
@@ -1415,7 +1415,7 @@
     }
   },
   {
-    "case_id": "flask-c2810ffd-send-from-directory-01",
+    "case_id": "flask-9e686d93b69f-c2810ffdd2f2-src-flask-helpers-py-send-from-directory-01",
     "repository": "flask",
     "historical_commit": "9e686d93b69f0e73f801cc11a57839f4dfe2ca1a",
     "target_commit": "c2810ffdd2f2becbc37d35f63b69034b8b9ed5b8",
@@ -1463,7 +1463,7 @@
     }
   },
   {
-    "case_id": "flask-88bcf784-find-package-path-01",
+    "case_id": "flask-fb89745408cc-88bcf78439b6-src-flask-scaffold-py-find-package-path-01",
     "repository": "flask",
     "historical_commit": "fb89745408cc02515815c792355c7e883b2d08a4",
     "target_commit": "88bcf78439b66b5fcba9f4d3a1c56307f98dbf1d",
@@ -1509,7 +1509,7 @@
     }
   },
   {
-    "case_id": "flask-e21e003f-find-best-app-01",
+    "case_id": "flask-ea93a52d7d94-e21e003f62b5-src-flask-cli-py-find-best-app-01",
     "repository": "flask",
     "historical_commit": "ea93a52d7d94ba093bbce4680c622cc4fc9771d8",
     "target_commit": "e21e003f62b57c35e1832c0bf14e9cd27f4e5bea",
@@ -1556,7 +1556,7 @@
     }
   },
   {
-    "case_id": "flask-e21e003f-find-best-app-02",
+    "case_id": "flask-ea93a52d7d94-e21e003f62b5-src-flask-cli-py-find-best-app-02",
     "repository": "flask",
     "historical_commit": "ea93a52d7d94ba093bbce4680c622cc4fc9771d8",
     "target_commit": "e21e003f62b57c35e1832c0bf14e9cd27f4e5bea",
@@ -1603,7 +1603,7 @@
     }
   },
   {
-    "case_id": "flask-e21e003f-find-best-app-03",
+    "case_id": "flask-ea93a52d7d94-e21e003f62b5-src-flask-cli-py-find-best-app-03",
     "repository": "flask",
     "historical_commit": "ea93a52d7d94ba093bbce4680c622cc4fc9771d8",
     "target_commit": "e21e003f62b57c35e1832c0bf14e9cd27f4e5bea",
@@ -1650,7 +1650,7 @@
     }
   },
   {
-    "case_id": "flask-e21e003f-find-best-app-04",
+    "case_id": "flask-ea93a52d7d94-e21e003f62b5-src-flask-cli-py-find-best-app-04",
     "repository": "flask",
     "historical_commit": "ea93a52d7d94ba093bbce4680c622cc4fc9771d8",
     "target_commit": "e21e003f62b57c35e1832c0bf14e9cd27f4e5bea",
@@ -1697,7 +1697,7 @@
     }
   },
   {
-    "case_id": "flask-e21e003f-find-best-app-05",
+    "case_id": "flask-ea93a52d7d94-e21e003f62b5-src-flask-cli-py-find-best-app-05",
     "repository": "flask",
     "historical_commit": "ea93a52d7d94ba093bbce4680c622cc4fc9771d8",
     "target_commit": "e21e003f62b57c35e1832c0bf14e9cd27f4e5bea",
@@ -1744,7 +1744,7 @@
     }
   },
   {
-    "case_id": "flask-e21e003f-find-best-app-06",
+    "case_id": "flask-ea93a52d7d94-e21e003f62b5-src-flask-cli-py-find-best-app-06",
     "repository": "flask",
     "historical_commit": "ea93a52d7d94ba093bbce4680c622cc4fc9771d8",
     "target_commit": "e21e003f62b57c35e1832c0bf14e9cd27f4e5bea",
@@ -1791,7 +1791,7 @@
     }
   },
   {
-    "case_id": "flask-e21e003f-find-best-app-07",
+    "case_id": "flask-ea93a52d7d94-e21e003f62b5-src-flask-cli-py-find-best-app-07",
     "repository": "flask",
     "historical_commit": "ea93a52d7d94ba093bbce4680c622cc4fc9771d8",
     "target_commit": "e21e003f62b57c35e1832c0bf14e9cd27f4e5bea",
@@ -1838,7 +1838,7 @@
     }
   },
   {
-    "case_id": "flask-e21e003f-find-best-app-08",
+    "case_id": "flask-ea93a52d7d94-e21e003f62b5-src-flask-cli-py-find-best-app-08",
     "repository": "flask",
     "historical_commit": "ea93a52d7d94ba093bbce4680c622cc4fc9771d8",
     "target_commit": "e21e003f62b57c35e1832c0bf14e9cd27f4e5bea",
@@ -1885,7 +1885,7 @@
     }
   },
   {
-    "case_id": "flask-e21e003f-find-app-by-string-01",
+    "case_id": "flask-ea93a52d7d94-e21e003f62b5-src-flask-cli-py-find-app-by-string-01",
     "repository": "flask",
     "historical_commit": "ea93a52d7d94ba093bbce4680c622cc4fc9771d8",
     "target_commit": "e21e003f62b57c35e1832c0bf14e9cd27f4e5bea",
@@ -1932,7 +1932,7 @@
     }
   },
   {
-    "case_id": "flask-e21e003f-locate-app-01",
+    "case_id": "flask-ea93a52d7d94-e21e003f62b5-src-flask-cli-py-locate-app-01",
     "repository": "flask",
     "historical_commit": "ea93a52d7d94ba093bbce4680c622cc4fc9771d8",
     "target_commit": "e21e003f62b57c35e1832c0bf14e9cd27f4e5bea",
@@ -1979,7 +1979,7 @@
     }
   },
   {
-    "case_id": "flask-e21e003f-locate-app-02",
+    "case_id": "flask-ea93a52d7d94-e21e003f62b5-src-flask-cli-py-locate-app-02",
     "repository": "flask",
     "historical_commit": "ea93a52d7d94ba093bbce4680c622cc4fc9771d8",
     "target_commit": "e21e003f62b57c35e1832c0bf14e9cd27f4e5bea",
@@ -2028,7 +2028,7 @@
     }
   },
   {
-    "case_id": "flask-e21e003f-locate-app-03",
+    "case_id": "flask-ea93a52d7d94-e21e003f62b5-src-flask-cli-py-locate-app-03",
     "repository": "flask",
     "historical_commit": "ea93a52d7d94ba093bbce4680c622cc4fc9771d8",
     "target_commit": "e21e003f62b57c35e1832c0bf14e9cd27f4e5bea",
@@ -2077,7 +2077,7 @@
     }
   },
   {
-    "case_id": "flask-e21e003f-locate-app-04",
+    "case_id": "flask-ea93a52d7d94-e21e003f62b5-src-flask-cli-py-locate-app-04",
     "repository": "flask",
     "historical_commit": "ea93a52d7d94ba093bbce4680c622cc4fc9771d8",
     "target_commit": "e21e003f62b57c35e1832c0bf14e9cd27f4e5bea",
@@ -2124,7 +2124,7 @@
     }
   },
   {
-    "case_id": "flask-e21e003f-locate-app-05",
+    "case_id": "flask-ea93a52d7d94-e21e003f62b5-src-flask-cli-py-locate-app-05",
     "repository": "flask",
     "historical_commit": "ea93a52d7d94ba093bbce4680c622cc4fc9771d8",
     "target_commit": "e21e003f62b57c35e1832c0bf14e9cd27f4e5bea",
@@ -2173,7 +2173,7 @@
     }
   },
   {
-    "case_id": "flask-e21e003f-locate-app-06",
+    "case_id": "flask-ea93a52d7d94-e21e003f62b5-src-flask-cli-py-locate-app-06",
     "repository": "flask",
     "historical_commit": "ea93a52d7d94ba093bbce4680c622cc4fc9771d8",
     "target_commit": "e21e003f62b57c35e1832c0bf14e9cd27f4e5bea",
@@ -2220,7 +2220,7 @@
     }
   },
   {
-    "case_id": "flask-fc82dd50-send-from-directory-01",
+    "case_id": "flask-80d9519a9c6f-fc82dd50e397-src-flask-helpers-py-send-from-directory-01",
     "repository": "flask",
     "historical_commit": "80d9519a9c6f6e84d93432a675326da0a983bd46",
     "target_commit": "fc82dd50e39700b14799df17578e2497b8f0248c",
@@ -2268,7 +2268,7 @@
     }
   },
   {
-    "case_id": "flask-055cdc26-main-01",
+    "case_id": "flask-64206c13c2bf-055cdc2625c0-src-flask-cli-py-main-01",
     "repository": "flask",
     "historical_commit": "64206c13c2bff0220328845db0995f451cefd3b1",
     "target_commit": "055cdc2625c0cdf8cea87524f5c6bcf07f7e5005",
@@ -2316,7 +2316,7 @@
     }
   },
   {
-    "case_id": "flask-055cdc26-main-02",
+    "case_id": "flask-64206c13c2bf-055cdc2625c0-src-flask-cli-py-main-02",
     "repository": "flask",
     "historical_commit": "64206c13c2bff0220328845db0995f451cefd3b1",
     "target_commit": "055cdc2625c0cdf8cea87524f5c6bcf07f7e5005",
@@ -2364,7 +2364,7 @@
     }
   },
   {
-    "case_id": "flask-14f56363-prepare-send-file-kwargs-01",
+    "case_id": "flask-1936ca8a2e17-14f56363a499-src-flask-helpers-py-prepare-send-file-kwargs-01",
     "repository": "flask",
     "historical_commit": "1936ca8a2e1789efd6169a901a8b60ec62ceb578",
     "target_commit": "14f56363a4992506f2b3670985fca4f0a29e5176",
@@ -2423,7 +2423,7 @@
     }
   },
   {
-    "case_id": "flask-14f56363-prepare-send-file-kwargs-02",
+    "case_id": "flask-1936ca8a2e17-14f56363a499-src-flask-helpers-py-prepare-send-file-kwargs-02",
     "repository": "flask",
     "historical_commit": "1936ca8a2e1789efd6169a901a8b60ec62ceb578",
     "target_commit": "14f56363a4992506f2b3670985fca4f0a29e5176",
@@ -2470,7 +2470,7 @@
     }
   },
   {
-    "case_id": "flask-dc11cdb4-send-file-01",
+    "case_id": "flask-15a49e72977d-dc11cdb4a462-src-flask-helpers-py-send-file-01",
     "repository": "flask",
     "historical_commit": "15a49e72977d7a44ec4f54de7078053fbfb4f3b6",
     "target_commit": "dc11cdb4a4627b9f8c79e47e39aa7e1357151896",
@@ -2517,7 +2517,7 @@
     }
   },
   {
-    "case_id": "flask-dc11cdb4-send-from-directory-01",
+    "case_id": "flask-15a49e72977d-dc11cdb4a462-src-flask-helpers-py-send-from-directory-01",
     "repository": "flask",
     "historical_commit": "15a49e72977d7a44ec4f54de7078053fbfb4f3b6",
     "target_commit": "dc11cdb4a4627b9f8c79e47e39aa7e1357151896",
@@ -2565,7 +2565,7 @@
     }
   },
   {
-    "case_id": "flask-ff2f7137-call-factory-01",
+    "case_id": "flask-0d04b40d130a-ff2f71379b71-src-flask-cli-py-call-factory-01",
     "repository": "flask",
     "historical_commit": "0d04b40d130a49cef0609ac95be48013528e97d9",
     "target_commit": "ff2f71379b719903e462ed6a83801b1736009000",
@@ -2612,7 +2612,7 @@
     }
   },
   {
-    "case_id": "flask-ff2f7137-call-factory-02",
+    "case_id": "flask-0d04b40d130a-ff2f71379b71-src-flask-cli-py-call-factory-02",
     "repository": "flask",
     "historical_commit": "0d04b40d130a49cef0609ac95be48013528e97d9",
     "target_commit": "ff2f71379b719903e462ed6a83801b1736009000",
@@ -2659,7 +2659,7 @@
     }
   },
   {
-    "case_id": "flask-ff2f7137-call-factory-03",
+    "case_id": "flask-0d04b40d130a-ff2f71379b71-src-flask-cli-py-call-factory-03",
     "repository": "flask",
     "historical_commit": "0d04b40d130a49cef0609ac95be48013528e97d9",
     "target_commit": "ff2f71379b719903e462ed6a83801b1736009000",
@@ -2706,7 +2706,7 @@
     }
   },
   {
-    "case_id": "flask-ff2f7137-called-with-wrong-args-01",
+    "case_id": "flask-0d04b40d130a-ff2f71379b71-src-flask-cli-py-called-with-wrong-args-01",
     "repository": "flask",
     "historical_commit": "0d04b40d130a49cef0609ac95be48013528e97d9",
     "target_commit": "ff2f71379b719903e462ed6a83801b1736009000",
@@ -2752,7 +2752,7 @@
     }
   },
   {
-    "case_id": "flask-ff2f7137-called-with-wrong-args-02",
+    "case_id": "flask-0d04b40d130a-ff2f71379b71-src-flask-cli-py-called-with-wrong-args-02",
     "repository": "flask",
     "historical_commit": "0d04b40d130a49cef0609ac95be48013528e97d9",
     "target_commit": "ff2f71379b719903e462ed6a83801b1736009000",
@@ -2798,7 +2798,7 @@
     }
   },
   {
-    "case_id": "flask-976dfeda-make-test-environ-builder-01",
+    "case_id": "flask-91e53da054c8-976dfedaa9ef-flask-testing-py-make-test-environ-builder-01",
     "repository": "flask",
     "historical_commit": "91e53da054c8e923ad6bf45cfb4c12de029de1b2",
     "target_commit": "976dfedaa9efdb566333ea829b12751820268f67",
@@ -2844,7 +2844,7 @@
     }
   },
   {
-    "case_id": "flask-976dfeda-make-test-environ-builder-02",
+    "case_id": "flask-91e53da054c8-976dfedaa9ef-flask-testing-py-make-test-environ-builder-02",
     "repository": "flask",
     "historical_commit": "91e53da054c8e923ad6bf45cfb4c12de029de1b2",
     "target_commit": "976dfedaa9efdb566333ea829b12751820268f67",
@@ -2890,7 +2890,7 @@
     }
   },
   {
-    "case_id": "flask-976dfeda-make-test-environ-builder-03",
+    "case_id": "flask-91e53da054c8-976dfedaa9ef-flask-testing-py-make-test-environ-builder-03",
     "repository": "flask",
     "historical_commit": "91e53da054c8e923ad6bf45cfb4c12de029de1b2",
     "target_commit": "976dfedaa9efdb566333ea829b12751820268f67",
@@ -2936,7 +2936,7 @@
     }
   },
   {
-    "case_id": "flask-976dfeda-make-test-environ-builder-04",
+    "case_id": "flask-91e53da054c8-976dfedaa9ef-flask-testing-py-make-test-environ-builder-04",
     "repository": "flask",
     "historical_commit": "91e53da054c8e923ad6bf45cfb4c12de029de1b2",
     "target_commit": "976dfedaa9efdb566333ea829b12751820268f67",
@@ -2982,7 +2982,7 @@
     }
   },
   {
-    "case_id": "flask-976dfeda-make-test-environ-builder-05",
+    "case_id": "flask-91e53da054c8-976dfedaa9ef-flask-testing-py-make-test-environ-builder-05",
     "repository": "flask",
     "historical_commit": "91e53da054c8e923ad6bf45cfb4c12de029de1b2",
     "target_commit": "976dfedaa9efdb566333ea829b12751820268f67",
@@ -3031,7 +3031,7 @@
     }
   },
   {
-    "case_id": "flask-976dfeda-make-test-environ-builder-06",
+    "case_id": "flask-91e53da054c8-976dfedaa9ef-flask-testing-py-make-test-environ-builder-06",
     "repository": "flask",
     "historical_commit": "91e53da054c8e923ad6bf45cfb4c12de029de1b2",
     "target_commit": "976dfedaa9efdb566333ea829b12751820268f67",
@@ -3077,7 +3077,7 @@
     }
   },
   {
-    "case_id": "flask-a4f0f197-dump-arg-defaults-01",
+    "case_id": "flask-f2c854060adf-a4f0f197962b-flask-json-init-py-dump-arg-defaults-01",
     "repository": "flask",
     "historical_commit": "f2c854060adf021347a6c4217fdb06a77a38bf58",
     "target_commit": "a4f0f197962b27a002c45f5e27b13a8d4a27ee63",
@@ -3123,7 +3123,7 @@
     }
   },
   {
-    "case_id": "flask-a4f0f197-dump-arg-defaults-02",
+    "case_id": "flask-f2c854060adf-a4f0f197962b-flask-json-init-py-dump-arg-defaults-02",
     "repository": "flask",
     "historical_commit": "f2c854060adf021347a6c4217fdb06a77a38bf58",
     "target_commit": "a4f0f197962b27a002c45f5e27b13a8d4a27ee63",
@@ -3169,7 +3169,7 @@
     }
   },
   {
-    "case_id": "flask-a4f0f197-load-arg-defaults-01",
+    "case_id": "flask-f2c854060adf-a4f0f197962b-flask-json-init-py-load-arg-defaults-01",
     "repository": "flask",
     "historical_commit": "f2c854060adf021347a6c4217fdb06a77a38bf58",
     "target_commit": "a4f0f197962b27a002c45f5e27b13a8d4a27ee63",
@@ -3215,7 +3215,7 @@
     }
   },
   {
-    "case_id": "flask-a4f0f197-load-arg-defaults-02",
+    "case_id": "flask-f2c854060adf-a4f0f197962b-flask-json-init-py-load-arg-defaults-02",
     "repository": "flask",
     "historical_commit": "f2c854060adf021347a6c4217fdb06a77a38bf58",
     "target_commit": "a4f0f197962b27a002c45f5e27b13a8d4a27ee63",
@@ -3261,7 +3261,7 @@
     }
   },
   {
-    "case_id": "flask-a4f0f197-dumps-01",
+    "case_id": "flask-f2c854060adf-a4f0f197962b-flask-json-init-py-dumps-01",
     "repository": "flask",
     "historical_commit": "f2c854060adf021347a6c4217fdb06a77a38bf58",
     "target_commit": "a4f0f197962b27a002c45f5e27b13a8d4a27ee63",
@@ -3310,7 +3310,7 @@
     }
   },
   {
-    "case_id": "flask-a4f0f197-dumps-02",
+    "case_id": "flask-f2c854060adf-a4f0f197962b-flask-json-init-py-dumps-02",
     "repository": "flask",
     "historical_commit": "f2c854060adf021347a6c4217fdb06a77a38bf58",
     "target_commit": "a4f0f197962b27a002c45f5e27b13a8d4a27ee63",
@@ -3356,7 +3356,7 @@
     }
   },
   {
-    "case_id": "flask-a4f0f197-dumps-03",
+    "case_id": "flask-f2c854060adf-a4f0f197962b-flask-json-init-py-dumps-03",
     "repository": "flask",
     "historical_commit": "f2c854060adf021347a6c4217fdb06a77a38bf58",
     "target_commit": "a4f0f197962b27a002c45f5e27b13a8d4a27ee63",
@@ -3404,7 +3404,7 @@
     }
   },
   {
-    "case_id": "flask-a4f0f197-loads-01",
+    "case_id": "flask-f2c854060adf-a4f0f197962b-flask-json-init-py-loads-01",
     "repository": "flask",
     "historical_commit": "f2c854060adf021347a6c4217fdb06a77a38bf58",
     "target_commit": "a4f0f197962b27a002c45f5e27b13a8d4a27ee63",
@@ -3452,7 +3452,7 @@
     }
   },
   {
-    "case_id": "flask-e08bcf9f-requestcontext-01",
+    "case_id": "flask-7e714bd28b6e-e08bcf9f9700-flask-ctx-py-requestcontext-01",
     "repository": "flask",
     "historical_commit": "7e714bd28b6e96d82b2848b48cf8ff48b517b09b",
     "target_commit": "e08bcf9f9700180a09f77f52604ea6de36fb83a8",
@@ -3498,7 +3498,7 @@
     }
   },
   {
-    "case_id": "flask-50227f09-scriptinfo-01",
+    "case_id": "flask-b34c7174e75d-50227f0954e0-flask-cli-py-scriptinfo-01",
     "repository": "flask",
     "historical_commit": "b34c7174e75db5ab43ff3d76a1c7027126e8c9b3",
     "target_commit": "50227f0954e06853bbadf93d1c62dd03429b6711",
@@ -3546,7 +3546,7 @@
     }
   },
   {
-    "case_id": "flask-50227f09-scriptinfo-02",
+    "case_id": "flask-b34c7174e75d-50227f0954e0-flask-cli-py-scriptinfo-02",
     "repository": "flask",
     "historical_commit": "b34c7174e75db5ab43ff3d76a1c7027126e8c9b3",
     "target_commit": "50227f0954e06853bbadf93d1c62dd03429b6711",
@@ -3594,7 +3594,7 @@
     }
   },
   {
-    "case_id": "flask-50227f09-scriptinfo-03",
+    "case_id": "flask-b34c7174e75d-50227f0954e0-flask-cli-py-scriptinfo-03",
     "repository": "flask",
     "historical_commit": "b34c7174e75db5ab43ff3d76a1c7027126e8c9b3",
     "target_commit": "50227f0954e06853bbadf93d1c62dd03429b6711",
@@ -3640,7 +3640,7 @@
     }
   },
   {
-    "case_id": "flask-50227f09-scriptinfo-04",
+    "case_id": "flask-b34c7174e75d-50227f0954e0-flask-cli-py-scriptinfo-04",
     "repository": "flask",
     "historical_commit": "b34c7174e75db5ab43ff3d76a1c7027126e8c9b3",
     "target_commit": "50227f0954e06853bbadf93d1c62dd03429b6711",
@@ -3686,7 +3686,7 @@
     }
   },
   {
-    "case_id": "flask-50227f09-scriptinfo-05",
+    "case_id": "flask-b34c7174e75d-50227f0954e0-flask-cli-py-scriptinfo-05",
     "repository": "flask",
     "historical_commit": "b34c7174e75db5ab43ff3d76a1c7027126e8c9b3",
     "target_commit": "50227f0954e06853bbadf93d1c62dd03429b6711",
@@ -3732,7 +3732,7 @@
     }
   },
   {
-    "case_id": "flask-50227f09-scriptinfo-06",
+    "case_id": "flask-b34c7174e75d-50227f0954e0-flask-cli-py-scriptinfo-06",
     "repository": "flask",
     "historical_commit": "b34c7174e75db5ab43ff3d76a1c7027126e8c9b3",
     "target_commit": "50227f0954e06853bbadf93d1c62dd03429b6711",
@@ -3778,7 +3778,7 @@
     }
   },
   {
-    "case_id": "flask-50227f09-scriptinfo-07",
+    "case_id": "flask-b34c7174e75d-50227f0954e0-flask-cli-py-scriptinfo-07",
     "repository": "flask",
     "historical_commit": "b34c7174e75db5ab43ff3d76a1c7027126e8c9b3",
     "target_commit": "50227f0954e06853bbadf93d1c62dd03429b6711",
@@ -3826,7 +3826,7 @@
     }
   },
   {
-    "case_id": "flask-50227f09-scriptinfo-08",
+    "case_id": "flask-b34c7174e75d-50227f0954e0-flask-cli-py-scriptinfo-08",
     "repository": "flask",
     "historical_commit": "b34c7174e75db5ab43ff3d76a1c7027126e8c9b3",
     "target_commit": "50227f0954e06853bbadf93d1c62dd03429b6711",
@@ -3874,7 +3874,7 @@
     }
   },
   {
-    "case_id": "flask-50227f09-flaskgroup-01",
+    "case_id": "flask-b34c7174e75d-50227f0954e0-flask-cli-py-flaskgroup-01",
     "repository": "flask",
     "historical_commit": "b34c7174e75db5ab43ff3d76a1c7027126e8c9b3",
     "target_commit": "50227f0954e06853bbadf93d1c62dd03429b6711",
@@ -3922,7 +3922,7 @@
     }
   },
   {
-    "case_id": "flask-50227f09-flaskgroup-02",
+    "case_id": "flask-b34c7174e75d-50227f0954e0-flask-cli-py-flaskgroup-02",
     "repository": "flask",
     "historical_commit": "b34c7174e75db5ab43ff3d76a1c7027126e8c9b3",
     "target_commit": "50227f0954e06853bbadf93d1c62dd03429b6711",
@@ -3970,7 +3970,7 @@
     }
   },
   {
-    "case_id": "flask-50227f09-flaskgroup-03",
+    "case_id": "flask-b34c7174e75d-50227f0954e0-flask-cli-py-flaskgroup-03",
     "repository": "flask",
     "historical_commit": "b34c7174e75db5ab43ff3d76a1c7027126e8c9b3",
     "target_commit": "50227f0954e06853bbadf93d1c62dd03429b6711",
@@ -4016,7 +4016,7 @@
     }
   },
   {
-    "case_id": "flask-80a9e0ed-show-server-banner-01",
+    "case_id": "flask-8f5168cb31a3-80a9e0edf620-flask-cli-py-show-server-banner-01",
     "repository": "flask",
     "historical_commit": "8f5168cb31a34c54c9a751cb386b8615e03fb148",
     "target_commit": "80a9e0edf6208b3c1c9bc28bfb1a5f04b1f59e1d",
@@ -4061,7 +4061,7 @@
     }
   },
   {
-    "case_id": "flask-8f5168cb-show-server-banner-01",
+    "case_id": "flask-3a0ea726bd45-8f5168cb31a3-flask-cli-py-show-server-banner-01",
     "repository": "flask",
     "historical_commit": "3a0ea726bd45280de3eb3042784613a676f68200",
     "target_commit": "8f5168cb31a34c54c9a751cb386b8615e03fb148",
@@ -4107,7 +4107,7 @@
     }
   },
   {
-    "case_id": "flask-2cba0d77-called-with-wrong-args-01",
+    "case_id": "flask-1a2dc6f20500-2cba0d77eef9-flask-cli-py-called-with-wrong-args-01",
     "repository": "flask",
     "historical_commit": "1a2dc6f205003cd2307b33927b8628a3d97b7ce6",
     "target_commit": "2cba0d77eef983b605bf2f5c85a9d02fe212eda0",
@@ -4153,7 +4153,7 @@
     }
   },
   {
-    "case_id": "flask-2cba0d77-called-with-wrong-args-02",
+    "case_id": "flask-1a2dc6f20500-2cba0d77eef9-flask-cli-py-called-with-wrong-args-02",
     "repository": "flask",
     "historical_commit": "1a2dc6f205003cd2307b33927b8628a3d97b7ce6",
     "target_commit": "2cba0d77eef983b605bf2f5c85a9d02fe212eda0",
@@ -4199,7 +4199,7 @@
     }
   },
   {
-    "case_id": "flask-2433522d-get-debug-flag-01",
+    "case_id": "flask-60eecb547d8a-2433522d2967-flask-helpers-py-get-debug-flag-01",
     "repository": "flask",
     "historical_commit": "60eecb547d8af9916c55163c7356999ca2d5ffb9",
     "target_commit": "2433522d2967b8a5e46f16de587a8fac5088a47c",
@@ -4247,7 +4247,7 @@
     }
   },
   {
-    "case_id": "flask-2433522d-get-debug-flag-02",
+    "case_id": "flask-60eecb547d8a-2433522d2967-flask-helpers-py-get-debug-flag-02",
     "repository": "flask",
     "historical_commit": "60eecb547d8af9916c55163c7356999ca2d5ffb9",
     "target_commit": "2433522d2967b8a5e46f16de587a8fac5088a47c",
@@ -4293,7 +4293,7 @@
     }
   },
   {
-    "case_id": "flask-2433522d-get-debug-flag-03",
+    "case_id": "flask-60eecb547d8a-2433522d2967-flask-helpers-py-get-debug-flag-03",
     "repository": "flask",
     "historical_commit": "60eecb547d8af9916c55163c7356999ca2d5ffb9",
     "target_commit": "2433522d2967b8a5e46f16de587a8fac5088a47c",
@@ -4339,7 +4339,7 @@
     }
   },
   {
-    "case_id": "flask-2433522d-get-debug-flag-04",
+    "case_id": "flask-60eecb547d8a-2433522d2967-flask-helpers-py-get-debug-flag-04",
     "repository": "flask",
     "historical_commit": "60eecb547d8af9916c55163c7356999ca2d5ffb9",
     "target_commit": "2433522d2967b8a5e46f16de587a8fac5088a47c",
@@ -4387,7 +4387,7 @@
     }
   },
   {
-    "case_id": "flask-2433522d-get-debug-flag-05",
+    "case_id": "flask-60eecb547d8a-2433522d2967-flask-helpers-py-get-debug-flag-05",
     "repository": "flask",
     "historical_commit": "60eecb547d8af9916c55163c7356999ca2d5ffb9",
     "target_commit": "2433522d2967b8a5e46f16de587a8fac5088a47c",
@@ -4433,7 +4433,7 @@
     }
   },
   {
-    "case_id": "flask-2433522d-get-debug-flag-06",
+    "case_id": "flask-60eecb547d8a-2433522d2967-flask-helpers-py-get-debug-flag-06",
     "repository": "flask",
     "historical_commit": "60eecb547d8af9916c55163c7356999ca2d5ffb9",
     "target_commit": "2433522d2967b8a5e46f16de587a8fac5088a47c",
@@ -4479,7 +4479,7 @@
     }
   },
   {
-    "case_id": "flask-5436dddf-call-factory-01",
+    "case_id": "flask-8020d5eac9e4-5436dddf64f0-flask-cli-py-call-factory-01",
     "repository": "flask",
     "historical_commit": "8020d5eac9e4bb0e40a47b82ca95713ee78fc73c",
     "target_commit": "5436dddf64f0103088c4ca212f16efa40c88766a",
@@ -4525,7 +4525,7 @@
     }
   },
   {
-    "case_id": "flask-5436dddf-call-factory-02",
+    "case_id": "flask-8020d5eac9e4-5436dddf64f0-flask-cli-py-call-factory-02",
     "repository": "flask",
     "historical_commit": "8020d5eac9e4bb0e40a47b82ca95713ee78fc73c",
     "target_commit": "5436dddf64f0103088c4ca212f16efa40c88766a",
@@ -4571,7 +4571,7 @@
     }
   },
   {
-    "case_id": "flask-5436dddf-call-factory-03",
+    "case_id": "flask-8020d5eac9e4-5436dddf64f0-flask-cli-py-call-factory-03",
     "repository": "flask",
     "historical_commit": "8020d5eac9e4bb0e40a47b82ca95713ee78fc73c",
     "target_commit": "5436dddf64f0103088c4ca212f16efa40c88766a",
@@ -4617,7 +4617,7 @@
     }
   },
   {
-    "case_id": "flask-5436dddf-call-factory-04",
+    "case_id": "flask-8020d5eac9e4-5436dddf64f0-flask-cli-py-call-factory-04",
     "repository": "flask",
     "historical_commit": "8020d5eac9e4bb0e40a47b82ca95713ee78fc73c",
     "target_commit": "5436dddf64f0103088c4ca212f16efa40c88766a",
@@ -4663,7 +4663,7 @@
     }
   },
   {
-    "case_id": "flask-5436dddf-find-app-by-string-01",
+    "case_id": "flask-8020d5eac9e4-5436dddf64f0-flask-cli-py-find-app-by-string-01",
     "repository": "flask",
     "historical_commit": "8020d5eac9e4bb0e40a47b82ca95713ee78fc73c",
     "target_commit": "5436dddf64f0103088c4ca212f16efa40c88766a",
@@ -4709,7 +4709,7 @@
     }
   },
   {
-    "case_id": "flask-491d331e-flaskgroup-01",
+    "case_id": "flask-77b98a2762b3-491d331e6e0a-flask-cli-py-flaskgroup-01",
     "repository": "flask",
     "historical_commit": "77b98a2762b358b1e90c350a33971a91f8a9375d",
     "target_commit": "491d331e6e0a7915c9e6d9b3287688ac7a3f56ca",
@@ -4757,7 +4757,7 @@
     }
   },
   {
-    "case_id": "flask-491d331e-flaskgroup-02",
+    "case_id": "flask-77b98a2762b3-491d331e6e0a-flask-cli-py-flaskgroup-02",
     "repository": "flask",
     "historical_commit": "77b98a2762b358b1e90c350a33971a91f8a9375d",
     "target_commit": "491d331e6e0a7915c9e6d9b3287688ac7a3f56ca",
@@ -4805,7 +4805,7 @@
     }
   },
   {
-    "case_id": "flask-fb845b90-locate-app-01",
+    "case_id": "flask-59f7966e3192-fb845b903282-flask-cli-py-locate-app-01",
     "repository": "flask",
     "historical_commit": "59f7966e3192bcf478a213ba0aa9cd3bda7da4e4",
     "target_commit": "fb845b90328278f4a557f898024a53800752fd53",
@@ -4852,7 +4852,7 @@
     }
   },
   {
-    "case_id": "flask-fb845b90-locate-app-02",
+    "case_id": "flask-59f7966e3192-fb845b903282-flask-cli-py-locate-app-02",
     "repository": "flask",
     "historical_commit": "59f7966e3192bcf478a213ba0aa9cd3bda7da4e4",
     "target_commit": "fb845b90328278f4a557f898024a53800752fd53",
@@ -4901,7 +4901,7 @@
     }
   },
   {
-    "case_id": "flask-fb845b90-locate-app-03",
+    "case_id": "flask-59f7966e3192-fb845b903282-flask-cli-py-locate-app-03",
     "repository": "flask",
     "historical_commit": "59f7966e3192bcf478a213ba0aa9cd3bda7da4e4",
     "target_commit": "fb845b90328278f4a557f898024a53800752fd53",
@@ -4950,7 +4950,7 @@
     }
   },
   {
-    "case_id": "flask-fb845b90-locate-app-04",
+    "case_id": "flask-59f7966e3192-fb845b903282-flask-cli-py-locate-app-04",
     "repository": "flask",
     "historical_commit": "59f7966e3192bcf478a213ba0aa9cd3bda7da4e4",
     "target_commit": "fb845b90328278f4a557f898024a53800752fd53",
@@ -4997,7 +4997,7 @@
     }
   },
   {
-    "case_id": "flask-fb845b90-locate-app-05",
+    "case_id": "flask-59f7966e3192-fb845b903282-flask-cli-py-locate-app-05",
     "repository": "flask",
     "historical_commit": "59f7966e3192bcf478a213ba0aa9cd3bda7da4e4",
     "target_commit": "fb845b90328278f4a557f898024a53800752fd53",
@@ -5044,7 +5044,7 @@
     }
   },
   {
-    "case_id": "flask-fb845b90-locate-app-06",
+    "case_id": "flask-59f7966e3192-fb845b903282-flask-cli-py-locate-app-06",
     "repository": "flask",
     "historical_commit": "59f7966e3192bcf478a213ba0aa9cd3bda7da4e4",
     "target_commit": "fb845b90328278f4a557f898024a53800752fd53",
@@ -5091,7 +5091,7 @@
     }
   },
   {
-    "case_id": "flask-fb845b90-locate-app-07",
+    "case_id": "flask-59f7966e3192-fb845b903282-flask-cli-py-locate-app-07",
     "repository": "flask",
     "historical_commit": "59f7966e3192bcf478a213ba0aa9cd3bda7da4e4",
     "target_commit": "fb845b90328278f4a557f898024a53800752fd53",
@@ -5138,7 +5138,7 @@
     }
   },
   {
-    "case_id": "flask-fb845b90-locate-app-08",
+    "case_id": "flask-59f7966e3192-fb845b903282-flask-cli-py-locate-app-08",
     "repository": "flask",
     "historical_commit": "59f7966e3192bcf478a213ba0aa9cd3bda7da4e4",
     "target_commit": "fb845b90328278f4a557f898024a53800752fd53",
@@ -5185,7 +5185,7 @@
     }
   },
   {
-    "case_id": "flask-7c40aa9e-locate-app-01",
+    "case_id": "flask-d625d411047f-7c40aa9e50d9-flask-cli-py-locate-app-01",
     "repository": "flask",
     "historical_commit": "d625d411047f335bb8586be3064c7c735ccb0cda",
     "target_commit": "7c40aa9e50d97b7c412745a53c8cdc2597c46680",
@@ -5231,7 +5231,7 @@
     }
   },
   {
-    "case_id": "flask-7c40aa9e-locate-app-02",
+    "case_id": "flask-d625d411047f-7c40aa9e50d9-flask-cli-py-locate-app-02",
     "repository": "flask",
     "historical_commit": "d625d411047f335bb8586be3064c7c735ccb0cda",
     "target_commit": "7c40aa9e50d97b7c412745a53c8cdc2597c46680",
@@ -5277,7 +5277,7 @@
     }
   },
   {
-    "case_id": "flask-7c40aa9e-locate-app-03",
+    "case_id": "flask-d625d411047f-7c40aa9e50d9-flask-cli-py-locate-app-03",
     "repository": "flask",
     "historical_commit": "d625d411047f335bb8586be3064c7c735ccb0cda",
     "target_commit": "7c40aa9e50d97b7c412745a53c8cdc2597c46680",
@@ -5323,7 +5323,7 @@
     }
   },
   {
-    "case_id": "flask-7c40aa9e-locate-app-04",
+    "case_id": "flask-d625d411047f-7c40aa9e50d9-flask-cli-py-locate-app-04",
     "repository": "flask",
     "historical_commit": "d625d411047f335bb8586be3064c7c735ccb0cda",
     "target_commit": "7c40aa9e50d97b7c412745a53c8cdc2597c46680",
@@ -5369,7 +5369,7 @@
     }
   },
   {
-    "case_id": "flask-7c40aa9e-locate-app-05",
+    "case_id": "flask-d625d411047f-7c40aa9e50d9-flask-cli-py-locate-app-05",
     "repository": "flask",
     "historical_commit": "d625d411047f335bb8586be3064c7c735ccb0cda",
     "target_commit": "7c40aa9e50d97b7c412745a53c8cdc2597c46680",
@@ -5415,7 +5415,7 @@
     }
   },
   {
-    "case_id": "flask-7c40aa9e-locate-app-06",
+    "case_id": "flask-d625d411047f-7c40aa9e50d9-flask-cli-py-locate-app-06",
     "repository": "flask",
     "historical_commit": "d625d411047f335bb8586be3064c7c735ccb0cda",
     "target_commit": "7c40aa9e50d97b7c412745a53c8cdc2597c46680",
@@ -5461,7 +5461,7 @@
     }
   },
   {
-    "case_id": "flask-7c40aa9e-locate-app-07",
+    "case_id": "flask-d625d411047f-7c40aa9e50d9-flask-cli-py-locate-app-07",
     "repository": "flask",
     "historical_commit": "d625d411047f335bb8586be3064c7c735ccb0cda",
     "target_commit": "7c40aa9e50d97b7c412745a53c8cdc2597c46680",
@@ -5507,7 +5507,7 @@
     }
   },
   {
-    "case_id": "flask-7c40aa9e-locate-app-08",
+    "case_id": "flask-d625d411047f-7c40aa9e50d9-flask-cli-py-locate-app-08",
     "repository": "flask",
     "historical_commit": "d625d411047f335bb8586be3064c7c735ccb0cda",
     "target_commit": "7c40aa9e50d97b7c412745a53c8cdc2597c46680",
@@ -5553,7 +5553,7 @@
     }
   },
   {
-    "case_id": "flask-e97253e4-make-test-environ-builder-01",
+    "case_id": "flask-dbc70c9274e5-e97253e4c1a0-flask-testing-py-make-test-environ-builder-01",
     "repository": "flask",
     "historical_commit": "dbc70c9274e56968976abd94333f690627abb61d",
     "target_commit": "e97253e4c1a0380f0b70108e8f984b0d9b87ac11",
@@ -5599,7 +5599,7 @@
     }
   },
   {
-    "case_id": "flask-e97253e4-make-test-environ-builder-02",
+    "case_id": "flask-dbc70c9274e5-e97253e4c1a0-flask-testing-py-make-test-environ-builder-02",
     "repository": "flask",
     "historical_commit": "dbc70c9274e56968976abd94333f690627abb61d",
     "target_commit": "e97253e4c1a0380f0b70108e8f984b0d9b87ac11",
@@ -5645,7 +5645,7 @@
     }
   },
   {
-    "case_id": "flask-48c29256-call-factory-01",
+    "case_id": "flask-7a1a594b2649-48c2925664e1-flask-cli-py-call-factory-01",
     "repository": "flask",
     "historical_commit": "7a1a594b2649890fca5d0e2a24db111046d68f39",
     "target_commit": "48c2925664e154711e97385cc197be8bbb59572d",
@@ -5692,7 +5692,7 @@
     }
   },
   {
-    "case_id": "flask-48c29256-call-factory-02",
+    "case_id": "flask-7a1a594b2649-48c2925664e1-flask-cli-py-call-factory-02",
     "repository": "flask",
     "historical_commit": "7a1a594b2649890fca5d0e2a24db111046d68f39",
     "target_commit": "48c2925664e154711e97385cc197be8bbb59572d",
@@ -5739,7 +5739,7 @@
     }
   },
   {
-    "case_id": "flask-48c29256-call-factory-03",
+    "case_id": "flask-7a1a594b2649-48c2925664e1-flask-cli-py-call-factory-03",
     "repository": "flask",
     "historical_commit": "7a1a594b2649890fca5d0e2a24db111046d68f39",
     "target_commit": "48c2925664e154711e97385cc197be8bbb59572d",
@@ -5786,7 +5786,7 @@
     }
   },
   {
-    "case_id": "flask-ae41df9a-find-best-app-01",
+    "case_id": "flask-81c2440a054a-ae41df9a77ce-flask-cli-py-find-best-app-01",
     "repository": "flask",
     "historical_commit": "81c2440a054a0aa9110ec1d5aa0955055c08050e",
     "target_commit": "ae41df9a77ceab4469029b043e38333b8654e1da",
@@ -5833,7 +5833,7 @@
     }
   },
   {
-    "case_id": "flask-ae41df9a-find-best-app-02",
+    "case_id": "flask-81c2440a054a-ae41df9a77ce-flask-cli-py-find-best-app-02",
     "repository": "flask",
     "historical_commit": "81c2440a054a0aa9110ec1d5aa0955055c08050e",
     "target_commit": "ae41df9a77ceab4469029b043e38333b8654e1da",
@@ -5880,7 +5880,7 @@
     }
   },
   {
-    "case_id": "flask-ae41df9a-find-best-app-03",
+    "case_id": "flask-81c2440a054a-ae41df9a77ce-flask-cli-py-find-best-app-03",
     "repository": "flask",
     "historical_commit": "81c2440a054a0aa9110ec1d5aa0955055c08050e",
     "target_commit": "ae41df9a77ceab4469029b043e38333b8654e1da",
@@ -5927,7 +5927,7 @@
     }
   },
   {
-    "case_id": "flask-ae41df9a-find-best-app-04",
+    "case_id": "flask-81c2440a054a-ae41df9a77ce-flask-cli-py-find-best-app-04",
     "repository": "flask",
     "historical_commit": "81c2440a054a0aa9110ec1d5aa0955055c08050e",
     "target_commit": "ae41df9a77ceab4469029b043e38333b8654e1da",
@@ -5974,7 +5974,7 @@
     }
   },
   {
-    "case_id": "flask-ae41df9a-find-best-app-05",
+    "case_id": "flask-81c2440a054a-ae41df9a77ce-flask-cli-py-find-best-app-05",
     "repository": "flask",
     "historical_commit": "81c2440a054a0aa9110ec1d5aa0955055c08050e",
     "target_commit": "ae41df9a77ceab4469029b043e38333b8654e1da",
@@ -6021,7 +6021,7 @@
     }
   },
   {
-    "case_id": "flask-ae41df9a-find-best-app-06",
+    "case_id": "flask-81c2440a054a-ae41df9a77ce-flask-cli-py-find-best-app-06",
     "repository": "flask",
     "historical_commit": "81c2440a054a0aa9110ec1d5aa0955055c08050e",
     "target_commit": "ae41df9a77ceab4469029b043e38333b8654e1da",
@@ -6068,7 +6068,7 @@
     }
   },
   {
-    "case_id": "flask-ae41df9a-find-best-app-07",
+    "case_id": "flask-81c2440a054a-ae41df9a77ce-flask-cli-py-find-best-app-07",
     "repository": "flask",
     "historical_commit": "81c2440a054a0aa9110ec1d5aa0955055c08050e",
     "target_commit": "ae41df9a77ceab4469029b043e38333b8654e1da",
@@ -6115,7 +6115,7 @@
     }
   },
   {
-    "case_id": "flask-ae41df9a-find-best-app-08",
+    "case_id": "flask-81c2440a054a-ae41df9a77ce-flask-cli-py-find-best-app-08",
     "repository": "flask",
     "historical_commit": "81c2440a054a0aa9110ec1d5aa0955055c08050e",
     "target_commit": "ae41df9a77ceab4469029b043e38333b8654e1da",
@@ -6162,7 +6162,7 @@
     }
   },
   {
-    "case_id": "flask-ae41df9a-locate-app-01",
+    "case_id": "flask-81c2440a054a-ae41df9a77ce-flask-cli-py-locate-app-01",
     "repository": "flask",
     "historical_commit": "81c2440a054a0aa9110ec1d5aa0955055c08050e",
     "target_commit": "ae41df9a77ceab4469029b043e38333b8654e1da",
@@ -6209,7 +6209,7 @@
     }
   },
   {
-    "case_id": "flask-ae41df9a-locate-app-02",
+    "case_id": "flask-81c2440a054a-ae41df9a77ce-flask-cli-py-locate-app-02",
     "repository": "flask",
     "historical_commit": "81c2440a054a0aa9110ec1d5aa0955055c08050e",
     "target_commit": "ae41df9a77ceab4469029b043e38333b8654e1da",
@@ -6256,7 +6256,7 @@
     }
   },
   {
-    "case_id": "flask-ae41df9a-locate-app-03",
+    "case_id": "flask-81c2440a054a-ae41df9a77ce-flask-cli-py-locate-app-03",
     "repository": "flask",
     "historical_commit": "81c2440a054a0aa9110ec1d5aa0955055c08050e",
     "target_commit": "ae41df9a77ceab4469029b043e38333b8654e1da",
@@ -6303,7 +6303,7 @@
     }
   },
   {
-    "case_id": "flask-ae41df9a-locate-app-04",
+    "case_id": "flask-81c2440a054a-ae41df9a77ce-flask-cli-py-locate-app-04",
     "repository": "flask",
     "historical_commit": "81c2440a054a0aa9110ec1d5aa0955055c08050e",
     "target_commit": "ae41df9a77ceab4469029b043e38333b8654e1da",
@@ -6350,7 +6350,7 @@
     }
   },
   {
-    "case_id": "flask-f75ad9fc-is-ip-01",
+    "case_id": "flask-c3d49e29ea42-f75ad9fca2e1-flask-helpers-py-is-ip-01",
     "repository": "flask",
     "historical_commit": "c3d49e29ea42d2f468bc780c15683ca197b50d02",
     "target_commit": "f75ad9fca2e17c4777a3d7efc65f3ccab261e22c",
@@ -6396,7 +6396,7 @@
     }
   },
   {
-    "case_id": "flask-62b0b665-make-test-environ-builder-01",
+    "case_id": "flask-866118302ef9-62b0b6652aab-flask-testing-py-make-test-environ-builder-01",
     "repository": "flask",
     "historical_commit": "866118302ef910f2b216e23783c9013d282e7807",
     "target_commit": "62b0b6652aab03fcf7c411de4d2cbd242ed05ec9",
@@ -6442,7 +6442,7 @@
     }
   },
   {
-    "case_id": "flask-62b0b665-make-test-environ-builder-02",
+    "case_id": "flask-866118302ef9-62b0b6652aab-flask-testing-py-make-test-environ-builder-02",
     "repository": "flask",
     "historical_commit": "866118302ef910f2b216e23783c9013d282e7807",
     "target_commit": "62b0b6652aab03fcf7c411de4d2cbd242ed05ec9",
@@ -6488,7 +6488,7 @@
     }
   },
   {
-    "case_id": "flask-23de5868-get-data-01",
+    "case_id": "flask-c9ef500c5c2b-23de58682c73-flask-wrappers-py-get-data-01",
     "repository": "flask",
     "historical_commit": "c9ef500c5c2bbc7cfcb51e8b599e00248d290fd4",
     "target_commit": "23de58682c730a67820e77605386a16303d57447",
@@ -6534,7 +6534,7 @@
     }
   },
   {
-    "case_id": "flask-c4139e0e-make-test-environ-builder-01",
+    "case_id": "flask-0f1cf50f97a6-c4139e0e5de5-flask-testing-py-make-test-environ-builder-01",
     "repository": "flask",
     "historical_commit": "0f1cf50f97a617114078be3dbae3152339ff13ad",
     "target_commit": "c4139e0e5de5ffa8f103956bdcc1ca7cf9e500fd",
@@ -6580,7 +6580,7 @@
     }
   },
   {
-    "case_id": "flask-c4139e0e-make-test-environ-builder-02",
+    "case_id": "flask-0f1cf50f97a6-c4139e0e5de5-flask-testing-py-make-test-environ-builder-02",
     "repository": "flask",
     "historical_commit": "0f1cf50f97a617114078be3dbae3152339ff13ad",
     "target_commit": "c4139e0e5de5ffa8f103956bdcc1ca7cf9e500fd",
@@ -6626,7 +6626,7 @@
     }
   },
   {
-    "case_id": "flask-af515cc7-send-file-01",
+    "case_id": "flask-64a37bb9b758-af515cc7ea56-flask-helpers-py-send-file-01",
     "repository": "flask",
     "historical_commit": "64a37bb9b758630c0f2c649d82e10e849c095d48",
     "target_commit": "af515cc7ea561292b07195c6a93662b7ca189e21",
@@ -6672,7 +6672,7 @@
     }
   },
   {
-    "case_id": "flask-03ea11fe-safe-join-01",
+    "case_id": "flask-9c236d3b8433-03ea11fe76a5-flask-helpers-py-safe-join-01",
     "repository": "flask",
     "historical_commit": "9c236d3b84332aef0c834266a0e3d2171fe5a7bd",
     "target_commit": "03ea11fe76a593c146c347f49d8285efb36bb886",
@@ -6718,7 +6718,7 @@
     }
   },
   {
-    "case_id": "flask-03ea11fe-safe-join-02",
+    "case_id": "flask-9c236d3b8433-03ea11fe76a5-flask-helpers-py-safe-join-02",
     "repository": "flask",
     "historical_commit": "9c236d3b84332aef0c834266a0e3d2171fe5a7bd",
     "target_commit": "03ea11fe76a593c146c347f49d8285efb36bb886",
@@ -6764,7 +6764,7 @@
     }
   },
   {
-    "case_id": "flask-6bee3e49-flaskgroup-01",
+    "case_id": "flask-e4c712ffd268-6bee3e499506-flask-cli-py-flaskgroup-01",
     "repository": "flask",
     "historical_commit": "e4c712ffd2682f963906e1d0d27e67b7f83d95ce",
     "target_commit": "6bee3e4995066466a35ac080844d4962a728d084",
@@ -6812,7 +6812,7 @@
     }
   },
   {
-    "case_id": "flask-523e2711-scriptinfo-01",
+    "case_id": "flask-92f63a1c1d48-523e27118359-flask-cli-py-scriptinfo-01",
     "repository": "flask",
     "historical_commit": "92f63a1c1d483c1a1636efb20cadb1c2932b33ff",
     "target_commit": "523e27118359425048541d92892f20ee048c0b76",
@@ -6861,7 +6861,7 @@
     }
   },
   {
-    "case_id": "flask-523e2711-scriptinfo-02",
+    "case_id": "flask-92f63a1c1d48-523e27118359-flask-cli-py-scriptinfo-02",
     "repository": "flask",
     "historical_commit": "92f63a1c1d483c1a1636efb20cadb1c2932b33ff",
     "target_commit": "523e27118359425048541d92892f20ee048c0b76",
@@ -6910,7 +6910,7 @@
     }
   },
   {
-    "case_id": "flask-523e2711-scriptinfo-03",
+    "case_id": "flask-92f63a1c1d48-523e27118359-flask-cli-py-scriptinfo-03",
     "repository": "flask",
     "historical_commit": "92f63a1c1d483c1a1636efb20cadb1c2932b33ff",
     "target_commit": "523e27118359425048541d92892f20ee048c0b76",
@@ -6959,7 +6959,7 @@
     }
   },
   {
-    "case_id": "flask-523e2711-scriptinfo-04",
+    "case_id": "flask-92f63a1c1d48-523e27118359-flask-cli-py-scriptinfo-04",
     "repository": "flask",
     "historical_commit": "92f63a1c1d483c1a1636efb20cadb1c2932b33ff",
     "target_commit": "523e27118359425048541d92892f20ee048c0b76",
@@ -7008,7 +7008,7 @@
     }
   },
   {
-    "case_id": "flask-523e2711-scriptinfo-05",
+    "case_id": "flask-92f63a1c1d48-523e27118359-flask-cli-py-scriptinfo-05",
     "repository": "flask",
     "historical_commit": "92f63a1c1d483c1a1636efb20cadb1c2932b33ff",
     "target_commit": "523e27118359425048541d92892f20ee048c0b76",
@@ -7057,7 +7057,7 @@
     }
   },
   {
-    "case_id": "flask-523e2711-flaskgroup-01",
+    "case_id": "flask-92f63a1c1d48-523e27118359-flask-cli-py-flaskgroup-01",
     "repository": "flask",
     "historical_commit": "92f63a1c1d483c1a1636efb20cadb1c2932b33ff",
     "target_commit": "523e27118359425048541d92892f20ee048c0b76",
@@ -7106,7 +7106,7 @@
     }
   },
   {
-    "case_id": "flask-daa3f272-make-test-environ-builder-01",
+    "case_id": "flask-6a6a6d87c2ae-daa3f272da47-flask-testing-py-make-test-environ-builder-01",
     "repository": "flask",
     "historical_commit": "6a6a6d87c2aea5db42ca00c3d6bdd9c36fe80ddf",
     "target_commit": "daa3f272da477470d23481d409d54f989136ac32",
@@ -7152,7 +7152,7 @@
     }
   },
   {
-    "case_id": "flask-daa3f272-make-test-environ-builder-02",
+    "case_id": "flask-6a6a6d87c2ae-daa3f272da47-flask-testing-py-make-test-environ-builder-02",
     "repository": "flask",
     "historical_commit": "6a6a6d87c2aea5db42ca00c3d6bdd9c36fe80ddf",
     "target_commit": "daa3f272da477470d23481d409d54f989136ac32",
@@ -7198,7 +7198,7 @@
     }
   },
   {
-    "case_id": "flask-96d81c29-fix-01",
+    "case_id": "flask-4a9e34a57476-96d81c297add-scripts-flaskext-migrate-py-fix-01",
     "repository": "flask",
     "historical_commit": "4a9e34a57476c92a4147f9ecafc357a681f1a19a",
     "target_commit": "96d81c297adddf034c8eef6b2c76cbd9181d6d22",
@@ -7244,7 +7244,7 @@
     }
   },
   {
-    "case_id": "flask-3569fc24-locate-app-01",
+    "case_id": "flask-81576c236a4d-3569fc24415f-flask-cli-py-locate-app-01",
     "repository": "flask",
     "historical_commit": "81576c236a4dde33aeed13c84abed0ad2e796c2f",
     "target_commit": "3569fc24415f8bac7b269ec041bd1f6bc23038ce",
@@ -7290,7 +7290,7 @@
     }
   },
   {
-    "case_id": "flask-3569fc24-locate-app-02",
+    "case_id": "flask-81576c236a4d-3569fc24415f-flask-cli-py-locate-app-02",
     "repository": "flask",
     "historical_commit": "81576c236a4dde33aeed13c84abed0ad2e796c2f",
     "target_commit": "3569fc24415f8bac7b269ec041bd1f6bc23038ce",
@@ -7336,7 +7336,7 @@
     }
   },
   {
-    "case_id": "flask-3569fc24-flaskgroup-01",
+    "case_id": "flask-81576c236a4d-3569fc24415f-flask-cli-py-flaskgroup-01",
     "repository": "flask",
     "historical_commit": "81576c236a4dde33aeed13c84abed0ad2e796c2f",
     "target_commit": "3569fc24415f8bac7b269ec041bd1f6bc23038ce",
@@ -7385,7 +7385,7 @@
     }
   },
   {
-    "case_id": "flask-81576c23-scriptinfo-01",
+    "case_id": "flask-ed7b4ccac1b6-81576c236a4d-flask-cli-py-scriptinfo-01",
     "repository": "flask",
     "historical_commit": "ed7b4ccac1b646aa725007db7fd3ec2d359beaf4",
     "target_commit": "81576c236a4dde33aeed13c84abed0ad2e796c2f",
@@ -7431,7 +7431,7 @@
     }
   },
   {
-    "case_id": "flask-81576c23-flaskgroup-01",
+    "case_id": "flask-ed7b4ccac1b6-81576c236a4d-flask-cli-py-flaskgroup-01",
     "repository": "flask",
     "historical_commit": "ed7b4ccac1b646aa725007db7fd3ec2d359beaf4",
     "target_commit": "81576c236a4dde33aeed13c84abed0ad2e796c2f",
@@ -7480,7 +7480,7 @@
     }
   },
   {
-    "case_id": "flask-4532e89e-dispatchingapp-01",
+    "case_id": "flask-b9013ede2213-4532e89efe9e-flask-cli-py-dispatchingapp-01",
     "repository": "flask",
     "historical_commit": "b9013ede2213e463c1b6d49b3651c796debc1ea4",
     "target_commit": "4532e89efe9ef1161d4cdbd12687dac0c19c49b7",
@@ -7527,7 +7527,7 @@
     }
   },
   {
-    "case_id": "flask-4532e89e-scriptinfo-01",
+    "case_id": "flask-b9013ede2213-4532e89efe9e-flask-cli-py-scriptinfo-01",
     "repository": "flask",
     "historical_commit": "b9013ede2213e463c1b6d49b3651c796debc1ea4",
     "target_commit": "4532e89efe9ef1161d4cdbd12687dac0c19c49b7",
@@ -7573,7 +7573,7 @@
     }
   },
   {
-    "case_id": "flask-e059bf31-scriptinfo-01",
+    "case_id": "flask-9ab59871007c-e059bf311c6a-flask-cli-py-scriptinfo-01",
     "repository": "flask",
     "historical_commit": "9ab59871007c12fad03f43ac08f889e4c080e64d",
     "target_commit": "e059bf311c6a75150275b434c53544f7528749bc",
@@ -7619,7 +7619,7 @@
     }
   },
   {
-    "case_id": "flask-a082a5e0-find-all-tests-01",
+    "case_id": "flask-5a4968855449-a082a5e0ba81-flask-testsuite-init-py-find-all-tests-01",
     "repository": "flask",
     "historical_commit": "5a496885544989ca702e2c9996372a8ebf2cf00d",
     "target_commit": "a082a5e0ba81af15653fe56501c8d2530d3621dc",
@@ -7665,7 +7665,7 @@
     }
   },
   {
-    "case_id": "flask-1d6f86bc-get-root-path-01",
+    "case_id": "flask-c3844d11026f-1d6f86bc8725-flask-helpers-py-get-root-path-01",
     "repository": "flask",
     "historical_commit": "c3844d11026f84400d5a088dd5c24c6a4a04dcd1",
     "target_commit": "1d6f86bc87253c1dc1cf0c156f421214c38c3202",
@@ -7711,7 +7711,7 @@
     }
   },
   {
-    "case_id": "flask-f7e71b51-blueprintsetupstate-01",
+    "case_id": "flask-7a08331ac062-f7e71b518f30-flask-blueprints-py-blueprintsetupstate-01",
     "repository": "flask",
     "historical_commit": "7a08331ac062ee1e2ae3c7547f77c2d342ddb3df",
     "target_commit": "f7e71b518f30923f494750e476f30d91c415723e",
@@ -7757,7 +7757,7 @@
     }
   },
   {
-    "case_id": "flask-d67a36cb-register-module-01",
+    "case_id": "flask-665fa2a32b5f-d67a36cbdb20-flask-module-py-register-module-01",
     "repository": "flask",
     "historical_commit": "665fa2a32b5ff2b1c1887a48ed69329110a555f7",
     "target_commit": "d67a36cbdb20bfd9cd9931bceb8e6e3c27e9263f",

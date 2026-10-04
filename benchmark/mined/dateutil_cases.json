@@ -1,6 +1,6 @@
 [
   {
-    "case_id": "dateutil-6f9422a0-main-01",
+    "case_id": "dateutil-27730189f3bd-6f9422a0bb39-updatezinfo-py-main-01",
     "repository": "dateutil",
     "historical_commit": "27730189f3bdc8a386b73e0cc97ee64801090f68",
     "target_commit": "6f9422a0bb398573eee9a81b47e4ac98abc17246",
@@ -46,7 +46,7 @@
     }
   },
   {
-    "case_id": "dateutil-4f9e2352-timelex-01",
+    "case_id": "dateutil-1b678d4bf598-4f9e2352ca9a-dateutil-parser-parser-py-timelex-01",
     "repository": "dateutil",
     "historical_commit": "1b678d4bf5983111367f5a2a1943d7d504ce11cf",
     "target_commit": "4f9e2352ca9ad13618b11eceef1c1dc48777bb8f",
@@ -92,7 +92,7 @@
     }
   },
   {
-    "case_id": "dateutil-4f9e2352-timelex-02",
+    "case_id": "dateutil-1b678d4bf598-4f9e2352ca9a-dateutil-parser-parser-py-timelex-02",
     "repository": "dateutil",
     "historical_commit": "1b678d4bf5983111367f5a2a1943d7d504ce11cf",
     "target_commit": "4f9e2352ca9ad13618b11eceef1c1dc48777bb8f",
@@ -138,7 +138,7 @@
     }
   },
   {
-    "case_id": "dateutil-1b678d4b-timelex-01",
+    "case_id": "dateutil-04d9c2ea3e03-1b678d4bf598-dateutil-parser-parser-py-timelex-01",
     "repository": "dateutil",
     "historical_commit": "04d9c2ea3e037a2952050549ae18f93a32a12fd9",
     "target_commit": "1b678d4bf5983111367f5a2a1943d7d504ce11cf",
@@ -184,7 +184,7 @@
     }
   },
   {
-    "case_id": "dateutil-1b678d4b-timelex-02",
+    "case_id": "dateutil-04d9c2ea3e03-1b678d4bf598-dateutil-parser-parser-py-timelex-02",
     "repository": "dateutil",
     "historical_commit": "04d9c2ea3e037a2952050549ae18f93a32a12fd9",
     "target_commit": "1b678d4bf5983111367f5a2a1943d7d504ce11cf",
@@ -230,7 +230,7 @@
     }
   },
   {
-    "case_id": "dateutil-fcc61608-isoparser-01",
+    "case_id": "dateutil-5bf007f68a67-fcc616087952-dateutil-parser-isoparser-py-isoparser-01",
     "repository": "dateutil",
     "historical_commit": "5bf007f68a67c9fdcb0e4f0b668d4b39a7f70170",
     "target_commit": "fcc616087952c41dc8f14370fd4f19072444397e",
@@ -276,7 +276,7 @@
     }
   },
   {
-    "case_id": "dateutil-e077d05a-isoparser-01",
+    "case_id": "dateutil-f2261cf37c0b-e077d05ab640-dateutil-parser-isoparser-py-isoparser-01",
     "repository": "dateutil",
     "historical_commit": "f2261cf37c0bb01b8383d5e5eaef8a667b6642a5",
     "target_commit": "e077d05ab640d97b0ca426e9142cb8d81dacaf2a",
@@ -322,7 +322,7 @@
     }
   },
   {
-    "case_id": "dateutil-bfa44c77-ymd-01",
+    "case_id": "dateutil-64c6c85ded28-bfa44c771736-dateutil-parser-parser-py-ymd-01",
     "repository": "dateutil",
     "historical_commit": "64c6c85ded28dea8a617b91258aabf269d1ca34a",
     "target_commit": "bfa44c7717367dcf5af17947d4894c239ff95638",
@@ -368,7 +368,7 @@
     }
   },
   {
-    "case_id": "dateutil-bfa44c77-ymd-02",
+    "case_id": "dateutil-64c6c85ded28-bfa44c771736-dateutil-parser-parser-py-ymd-02",
     "repository": "dateutil",
     "historical_commit": "64c6c85ded28dea8a617b91258aabf269d1ca34a",
     "target_commit": "bfa44c7717367dcf5af17947d4894c239ff95638",
@@ -414,7 +414,7 @@
     }
   },
   {
-    "case_id": "dateutil-bfa44c77-ymd-03",
+    "case_id": "dateutil-64c6c85ded28-bfa44c771736-dateutil-parser-parser-py-ymd-03",
     "repository": "dateutil",
     "historical_commit": "64c6c85ded28dea8a617b91258aabf269d1ca34a",
     "target_commit": "bfa44c7717367dcf5af17947d4894c239ff95638",
@@ -460,7 +460,7 @@
     }
   },
   {
-    "case_id": "dateutil-0686d8cc-parse-hms-01",
+    "case_id": "dateutil-123bcd2f9563-0686d8cc52f3-dateutil-parser-py-parse-hms-01",
     "repository": "dateutil",
     "historical_commit": "123bcd2f95633862f9a2e86696e961467ae1a72c",
     "target_commit": "0686d8cc52f3231086cf42214d2ec00848c1e0ee",
@@ -506,7 +506,7 @@
     }
   },
   {
-    "case_id": "dateutil-b7de8ea6-weekday-01",
+    "case_id": "dateutil-1d0b15ca9dbb-b7de8ea612e6-dateutil-rrule-py-weekday-01",
     "repository": "dateutil",
     "historical_commit": "1d0b15ca9dbbc7148aff61cfa6b7ed5cf2858031",
     "target_commit": "b7de8ea612e6e0162ea72153a9cf4e2cff60a1b6",
@@ -552,7 +552,7 @@
     }
   },
   {
-    "case_id": "dateutil-b7de8ea6-weekday-02",
+    "case_id": "dateutil-1d0b15ca9dbb-b7de8ea612e6-dateutil-rrule-py-weekday-02",
     "repository": "dateutil",
     "historical_commit": "1d0b15ca9dbbc7148aff61cfa6b7ed5cf2858031",
     "target_commit": "b7de8ea612e6e0162ea72153a9cf4e2cff60a1b6",
@@ -598,7 +598,7 @@
     }
   },
   {
-    "case_id": "dateutil-b7de8ea6-weekday-03",
+    "case_id": "dateutil-1d0b15ca9dbb-b7de8ea612e6-dateutil-rrule-py-weekday-03",
     "repository": "dateutil",
     "historical_commit": "1d0b15ca9dbbc7148aff61cfa6b7ed5cf2858031",
     "target_commit": "b7de8ea612e6e0162ea72153a9cf4e2cff60a1b6",
@@ -644,7 +644,7 @@
     }
   },
   {
-    "case_id": "dateutil-b7de8ea6-weekday-04",
+    "case_id": "dateutil-1d0b15ca9dbb-b7de8ea612e6-dateutil-rrule-py-weekday-04",
     "repository": "dateutil",
     "historical_commit": "1d0b15ca9dbbc7148aff61cfa6b7ed5cf2858031",
     "target_commit": "b7de8ea612e6e0162ea72153a9cf4e2cff60a1b6",
@@ -690,7 +690,7 @@
     }
   },
   {
-    "case_id": "dateutil-b7de8ea6-weekday-05",
+    "case_id": "dateutil-1d0b15ca9dbb-b7de8ea612e6-dateutil-rrule-py-weekday-05",
     "repository": "dateutil",
     "historical_commit": "1d0b15ca9dbbc7148aff61cfa6b7ed5cf2858031",
     "target_commit": "b7de8ea612e6e0162ea72153a9cf4e2cff60a1b6",
@@ -736,7 +736,7 @@
     }
   },
   {
-    "case_id": "dateutil-b7de8ea6-weekday-06",
+    "case_id": "dateutil-1d0b15ca9dbb-b7de8ea612e6-dateutil-rrule-py-weekday-06",
     "repository": "dateutil",
     "historical_commit": "1d0b15ca9dbbc7148aff61cfa6b7ed5cf2858031",
     "target_commit": "b7de8ea612e6e0162ea72153a9cf4e2cff60a1b6",
@@ -782,7 +782,7 @@
     }
   },
   {
-    "case_id": "dateutil-c92cb00c-tzstr-01",
+    "case_id": "dateutil-e3c1c70d5f88-c92cb00c1170-dateutil-tz-tz-py-tzstr-01",
     "repository": "dateutil",
     "historical_commit": "e3c1c70d5f8897265ae3cc854052527f26cf8ea9",
     "target_commit": "c92cb00c11702f82713cf0367cdf75d7d887d484",
@@ -828,7 +828,7 @@
     }
   },
   {
-    "case_id": "dateutil-2719fabc-tzfile-01",
+    "case_id": "dateutil-3105b669f909-2719fabcd4b8-dateutil-tz-tz-py-tzfile-01",
     "repository": "dateutil",
     "historical_commit": "3105b669f909cedca8a5f169c454b2ca7a7419f4",
     "target_commit": "2719fabcd4b8f5dacb2946c746972e87f0587f75",
@@ -874,7 +874,7 @@
     }
   },
   {
-    "case_id": "dateutil-1622e2b4-parserinfo-01",
+    "case_id": "dateutil-ad8c7447efc5-1622e2b4c596-dateutil-parser-py-parserinfo-01",
     "repository": "dateutil",
     "historical_commit": "ad8c7447efc57dffb237db8239879b969889f2b7",
     "target_commit": "1622e2b4c596a863928e4c37a353e0a1677d46f1",
@@ -920,7 +920,7 @@
     }
   },
   {
-    "case_id": "dateutil-4704a151-ymd-01",
+    "case_id": "dateutil-fc6962540e2c-4704a151ade5-dateutil-parser-py-ymd-01",
     "repository": "dateutil",
     "historical_commit": "fc6962540e2ca256eafe25778c13425c8f3bbd2e",
     "target_commit": "4704a151ade5e5c0ad262e2e34bfd6506e7e4419",
@@ -966,7 +966,7 @@
     }
   },
   {
-    "case_id": "dateutil-a0e8518a-rebuild-01",
+    "case_id": "dateutil-f7a1d4efa774-a0e8518a203c-dateutil-zoneinfo-init-py-rebuild-01",
     "repository": "dateutil",
     "historical_commit": "f7a1d4efa774ef3408b77c4dfd467c5225c3c4b6",
     "target_commit": "a0e8518a203c71e549439772630e9e26d4bc0614",
@@ -1014,7 +1014,7 @@
     }
   },
   {
-    "case_id": "dateutil-1652d81f-parserinfo-01",
+    "case_id": "dateutil-29876e428846-1652d81f0d98-dateutil-parser-py-parserinfo-01",
     "repository": "dateutil",
     "historical_commit": "29876e42884625ccdbac8aa3ec6c82e814b36036",
     "target_commit": "1652d81f0d982f9f73aea4082c15584b22bacf36",
@@ -1060,7 +1060,7 @@
     }
   },
   {
-    "case_id": "dateutil-b759afd4-zoneinfofile-01",
+    "case_id": "dateutil-549dcc81b57d-b759afd4f3a1-dateutil-zoneinfo-init-py-zoneinfofile-01",
     "repository": "dateutil",
     "historical_commit": "549dcc81b57d7a6469dab6f771a152633977f894",
     "target_commit": "b759afd4f3a17ab9b3d9107f5d9cce350da51bee",
@@ -1106,7 +1106,7 @@
     }
   },
   {
-    "case_id": "dateutil-549dcc81-tzfile-01",
+    "case_id": "dateutil-611189232184-549dcc81b57d-dateutil-tz-py-tzfile-01",
     "repository": "dateutil",
     "historical_commit": "61118923218429fffed2146997d8162fe3fee4d0",
     "target_commit": "549dcc81b57d7a6469dab6f771a152633977f894",
@@ -1152,7 +1152,7 @@
     }
   },
   {
-    "case_id": "dateutil-549dcc81-tzfile-02",
+    "case_id": "dateutil-611189232184-549dcc81b57d-dateutil-tz-py-tzfile-02",
     "repository": "dateutil",
     "historical_commit": "61118923218429fffed2146997d8162fe3fee4d0",
     "target_commit": "549dcc81b57d7a6469dab6f771a152633977f894",
@@ -1198,7 +1198,7 @@
     }
   },
   {
-    "case_id": "dateutil-549dcc81-tzfile-03",
+    "case_id": "dateutil-611189232184-549dcc81b57d-dateutil-tz-py-tzfile-03",
     "repository": "dateutil",
     "historical_commit": "61118923218429fffed2146997d8162fe3fee4d0",
     "target_commit": "549dcc81b57d7a6469dab6f771a152633977f894",
@@ -1244,7 +1244,7 @@
     }
   },
   {
-    "case_id": "dateutil-549dcc81-tzfile-04",
+    "case_id": "dateutil-611189232184-549dcc81b57d-dateutil-tz-py-tzfile-04",
     "repository": "dateutil",
     "historical_commit": "61118923218429fffed2146997d8162fe3fee4d0",
     "target_commit": "549dcc81b57d7a6469dab6f771a152633977f894",
@@ -1290,7 +1290,7 @@
     }
   },
   {
-    "case_id": "dateutil-61118923-rebuild-01",
+    "case_id": "dateutil-4f81f55a6e12-611189232184-dateutil-zoneinfo-init-py-rebuild-01",
     "repository": "dateutil",
     "historical_commit": "4f81f55a6e123c5f079d5a5eeb6a6ea1f58fe644",
     "target_commit": "61118923218429fffed2146997d8162fe3fee4d0",

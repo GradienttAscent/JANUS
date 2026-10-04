@@ -1,6 +1,6 @@
 [
   {
-    "case_id": "packaging-58c6cd70-rich-specifier-sets-01",
+    "case_id": "packaging-09cd322453d9-58c6cd700bdf-tests-property-strategies-py-rich-specifier-sets-01",
     "repository": "packaging",
     "historical_commit": "09cd322453d90bc234d08c8e32e1fb6a41786ee7",
     "target_commit": "58c6cd700bdfd33cb3ebfbb9ad5d8cfde4e82f08",
@@ -46,7 +46,7 @@
     }
   },
   {
-    "case_id": "packaging-58c6cd70-rich-specifier-sets-02",
+    "case_id": "packaging-09cd322453d9-58c6cd700bdf-tests-property-strategies-py-rich-specifier-sets-02",
     "repository": "packaging",
     "historical_commit": "09cd322453d90bc234d08c8e32e1fb6a41786ee7",
     "target_commit": "58c6cd700bdfd33cb3ebfbb9ad5d8cfde4e82f08",
@@ -92,7 +92,7 @@
     }
   },
   {
-    "case_id": "packaging-58c6cd70-rich-specifier-sets-03",
+    "case_id": "packaging-09cd322453d9-58c6cd700bdf-tests-property-strategies-py-rich-specifier-sets-03",
     "repository": "packaging",
     "historical_commit": "09cd322453d90bc234d08c8e32e1fb6a41786ee7",
     "target_commit": "58c6cd700bdfd33cb3ebfbb9ad5d8cfde4e82f08",
@@ -138,7 +138,7 @@
     }
   },
   {
-    "case_id": "packaging-58c6cd70-rich-specifier-sets-04",
+    "case_id": "packaging-09cd322453d9-58c6cd700bdf-tests-property-strategies-py-rich-specifier-sets-04",
     "repository": "packaging",
     "historical_commit": "09cd322453d90bc234d08c8e32e1fb6a41786ee7",
     "target_commit": "58c6cd700bdfd33cb3ebfbb9ad5d8cfde4e82f08",
@@ -184,7 +184,7 @@
     }
   },
   {
-    "case_id": "packaging-58c6cd70-rich-specifier-sets-05",
+    "case_id": "packaging-09cd322453d9-58c6cd700bdf-tests-property-strategies-py-rich-specifier-sets-05",
     "repository": "packaging",
     "historical_commit": "09cd322453d90bc234d08c8e32e1fb6a41786ee7",
     "target_commit": "58c6cd700bdfd33cb3ebfbb9ad5d8cfde4e82f08",
@@ -230,7 +230,7 @@
     }
   },
   {
-    "case_id": "packaging-58c6cd70-rich-specifier-sets-06",
+    "case_id": "packaging-09cd322453d9-58c6cd700bdf-tests-property-strategies-py-rich-specifier-sets-06",
     "repository": "packaging",
     "historical_commit": "09cd322453d90bc234d08c8e32e1fb6a41786ee7",
     "target_commit": "58c6cd700bdfd33cb3ebfbb9ad5d8cfde4e82f08",
@@ -276,7 +276,7 @@
     }
   },
   {
-    "case_id": "packaging-58c6cd70-rich-specifier-sets-07",
+    "case_id": "packaging-09cd322453d9-58c6cd700bdf-tests-property-strategies-py-rich-specifier-sets-07",
     "repository": "packaging",
     "historical_commit": "09cd322453d90bc234d08c8e32e1fb6a41786ee7",
     "target_commit": "58c6cd700bdfd33cb3ebfbb9ad5d8cfde4e82f08",
@@ -322,7 +322,7 @@
     }
   },
   {
-    "case_id": "packaging-58c6cd70-rich-specifier-sets-08",
+    "case_id": "packaging-09cd322453d9-58c6cd700bdf-tests-property-strategies-py-rich-specifier-sets-08",
     "repository": "packaging",
     "historical_commit": "09cd322453d90bc234d08c8e32e1fb6a41786ee7",
     "target_commit": "58c6cd700bdfd33cb3ebfbb9ad5d8cfde4e82f08",
@@ -368,7 +368,7 @@
     }
   },
   {
-    "case_id": "packaging-c411a96f-filter-by-ranges-01",
+    "case_id": "packaging-9377ef405915-c411a96fea8d-src-packaging-ranges-py-filter-by-ranges-01",
     "repository": "packaging",
     "historical_commit": "9377ef40591513b0de635a9607491f32daf6d13f",
     "target_commit": "c411a96fea8dd0091db7044c52d26bfb2e70cfa8",
@@ -414,7 +414,7 @@
     }
   },
   {
-    "case_id": "packaging-c411a96f-filter-by-ranges-02",
+    "case_id": "packaging-9377ef405915-c411a96fea8d-src-packaging-ranges-py-filter-by-ranges-02",
     "repository": "packaging",
     "historical_commit": "9377ef40591513b0de635a9607491f32daf6d13f",
     "target_commit": "c411a96fea8dd0091db7044c52d26bfb2e70cfa8",
@@ -460,7 +460,7 @@
     }
   },
   {
-    "case_id": "packaging-c411a96f-filter-by-ranges-03",
+    "case_id": "packaging-9377ef405915-c411a96fea8d-src-packaging-ranges-py-filter-by-ranges-03",
     "repository": "packaging",
     "historical_commit": "9377ef40591513b0de635a9607491f32daf6d13f",
     "target_commit": "c411a96fea8dd0091db7044c52d26bfb2e70cfa8",
@@ -506,7 +506,7 @@
     }
   },
   {
-    "case_id": "packaging-4c362e39-parse-tag-01",
+    "case_id": "packaging-84833cc16be8-4c362e39d483-src-packaging-tags-py-parse-tag-01",
     "repository": "packaging",
     "historical_commit": "84833cc16be84bc7f1d9f64e2818afe0dd48aade",
     "target_commit": "4c362e39d4834d2973cd9b02a6f42a4cc6b937cf",
@@ -554,7 +554,7 @@
     }
   },
   {
-    "case_id": "packaging-0d799f1a-release-versions-01",
+    "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-release-versions-01",
     "repository": "packaging",
     "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
     "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
@@ -600,7 +600,7 @@
     }
   },
   {
-    "case_id": "packaging-0d799f1a-release-versions-02",
+    "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-release-versions-02",
     "repository": "packaging",
     "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
     "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
@@ -646,7 +646,7 @@
     }
   },
   {
-    "case_id": "packaging-0d799f1a-release-versions-03",
+    "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-release-versions-03",
     "repository": "packaging",
     "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
     "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
@@ -692,7 +692,7 @@
     }
   },
   {
-    "case_id": "packaging-0d799f1a-release-versions-04",
+    "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-release-versions-04",
     "repository": "packaging",
     "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
     "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
@@ -738,7 +738,7 @@
     }
   },
   {
-    "case_id": "packaging-0d799f1a-release-versions-05",
+    "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-release-versions-05",
     "repository": "packaging",
     "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
     "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
@@ -784,7 +784,7 @@
     }
   },
   {
-    "case_id": "packaging-0d799f1a-release-versions-06",
+    "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-release-versions-06",
     "repository": "packaging",
     "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
     "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
@@ -830,7 +830,7 @@
     }
   },
   {
-    "case_id": "packaging-0d799f1a-release-versions-07",
+    "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-release-versions-07",
     "repository": "packaging",
     "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
     "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
@@ -876,7 +876,7 @@
     }
   },
   {
-    "case_id": "packaging-0d799f1a-release-versions-08",
+    "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-release-versions-08",
     "repository": "packaging",
     "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
     "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
@@ -922,7 +922,7 @@
     }
   },
   {
-    "case_id": "packaging-0d799f1a-specifier-sets-01",
+    "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-specifier-sets-01",
     "repository": "packaging",
     "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
     "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
@@ -968,7 +968,7 @@
     }
   },
   {
-    "case_id": "packaging-0d799f1a-specifier-sets-02",
+    "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-specifier-sets-02",
     "repository": "packaging",
     "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
     "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
@@ -1014,7 +1014,7 @@
     }
   },
   {
-    "case_id": "packaging-0d799f1a-specifier-sets-03",
+    "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-specifier-sets-03",
     "repository": "packaging",
     "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
     "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
@@ -1060,7 +1060,7 @@
     }
   },
   {
-    "case_id": "packaging-0d799f1a-specifier-sets-04",
+    "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-specifier-sets-04",
     "repository": "packaging",
     "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
     "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
@@ -1106,7 +1106,7 @@
     }
   },
   {
-    "case_id": "packaging-0d799f1a-specifier-sets-05",
+    "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-specifier-sets-05",
     "repository": "packaging",
     "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
     "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
@@ -1152,7 +1152,7 @@
     }
   },
   {
-    "case_id": "packaging-0d799f1a-specifier-sets-06",
+    "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-specifier-sets-06",
     "repository": "packaging",
     "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
     "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
@@ -1198,7 +1198,7 @@
     }
   },
   {
-    "case_id": "packaging-0d799f1a-specifier-sets-07",
+    "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-specifier-sets-07",
     "repository": "packaging",
     "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
     "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
@@ -1244,7 +1244,7 @@
     }
   },
   {
-    "case_id": "packaging-0d799f1a-specifier-sets-08",
+    "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-specifier-sets-08",
     "repository": "packaging",
     "historical_commit": "0cc1cc8eea11da73a3ae540b92c51255d7d1d690",
     "target_commit": "0d799f1ae4ae15be8636ffb514dc014aa81c0b8e",
@@ -1290,7 +1290,7 @@
     }
   },
   {
-    "case_id": "packaging-905c90c1-parse-tag-01",
+    "case_id": "packaging-af0026cff97a-905c90c1eb8c-src-packaging-tags-py-parse-tag-01",
     "repository": "packaging",
     "historical_commit": "af0026cff97a8f28d165d6ac4afb58b2cdc8ffc5",
     "target_commit": "905c90c1eb8c77dede11899194ca4b0f5eaf188d",
@@ -1336,7 +1336,7 @@
     }
   },
   {
-    "case_id": "packaging-905c90c1-parse-wheel-filename-01",
+    "case_id": "packaging-af0026cff97a-905c90c1eb8c-src-packaging-utils-py-parse-wheel-filename-01",
     "repository": "packaging",
     "historical_commit": "af0026cff97a8f28d165d6ac4afb58b2cdc8ffc5",
     "target_commit": "905c90c1eb8c77dede11899194ca4b0f5eaf188d",
@@ -1382,7 +1382,7 @@
     }
   },
   {
-    "case_id": "packaging-905c90c1-parse-wheel-filename-02",
+    "case_id": "packaging-af0026cff97a-905c90c1eb8c-src-packaging-utils-py-parse-wheel-filename-02",
     "repository": "packaging",
     "historical_commit": "af0026cff97a8f28d165d6ac4afb58b2cdc8ffc5",
     "target_commit": "905c90c1eb8c77dede11899194ca4b0f5eaf188d",
@@ -1428,7 +1428,7 @@
     }
   },
   {
-    "case_id": "packaging-905c90c1-parse-wheel-filename-03",
+    "case_id": "packaging-af0026cff97a-905c90c1eb8c-src-packaging-utils-py-parse-wheel-filename-03",
     "repository": "packaging",
     "historical_commit": "af0026cff97a8f28d165d6ac4afb58b2cdc8ffc5",
     "target_commit": "905c90c1eb8c77dede11899194ca4b0f5eaf188d",
@@ -1474,7 +1474,7 @@
     }
   },
   {
-    "case_id": "packaging-905c90c1-parse-wheel-filename-04",
+    "case_id": "packaging-af0026cff97a-905c90c1eb8c-src-packaging-utils-py-parse-wheel-filename-04",
     "repository": "packaging",
     "historical_commit": "af0026cff97a8f28d165d6ac4afb58b2cdc8ffc5",
     "target_commit": "905c90c1eb8c77dede11899194ca4b0f5eaf188d",
@@ -1520,7 +1520,7 @@
     }
   },
   {
-    "case_id": "packaging-b002be54-eval-op-01",
+    "case_id": "packaging-b20096ccce1c-b002be54d39b-src-packaging-markers-py-eval-op-01",
     "repository": "packaging",
     "historical_commit": "b20096ccce1ca389fa1d3c4290065ab4ede370cc",
     "target_commit": "b002be54d39b675840ebbe725345a28195492bd4",
@@ -1566,7 +1566,7 @@
     }
   },
   {
-    "case_id": "packaging-888eb145-parse-requirement-marker-01",
+    "case_id": "packaging-d08417c707d2-888eb1452625-src-packaging-parser-py-parse-requirement-marker-01",
     "repository": "packaging",
     "historical_commit": "d08417c707d2d5355c85d58e588a1cbefcb3f432",
     "target_commit": "888eb1452625196985701e2727c5416b70e969fd",
@@ -1616,7 +1616,7 @@
     }
   },
   {
-    "case_id": "packaging-888eb145-parse-requirement-marker-02",
+    "case_id": "packaging-d08417c707d2-888eb1452625-src-packaging-parser-py-parse-requirement-marker-02",
     "repository": "packaging",
     "historical_commit": "d08417c707d2d5355c85d58e588a1cbefcb3f432",
     "target_commit": "888eb1452625196985701e2727c5416b70e969fd",
@@ -1666,7 +1666,7 @@
     }
   },
   {
-    "case_id": "packaging-39101290-normalize-01",
+    "case_id": "packaging-8e49b4373731-3910129009b2-src-packaging-markers-py-normalize-01",
     "repository": "packaging",
     "historical_commit": "8e49b4373731bffb110c9583e64ad802cb67c7ea",
     "target_commit": "3910129009b25dd1aa1fe32e644bc891188c56fe",
@@ -1715,7 +1715,7 @@
     }
   },
   {
-    "case_id": "packaging-7e4f2588-abi3-applies-01",
+    "case_id": "packaging-8e49113181b7-7e4f2588923e-src-packaging-tags-py-abi3-applies-01",
     "repository": "packaging",
     "historical_commit": "8e49113181b7f586a58c48338e3cafc6bb4f495f",
     "target_commit": "7e4f2588923e647bb7c3d5b350473e39e4b279d4",
@@ -1761,7 +1761,7 @@
     }
   },
   {
-    "case_id": "packaging-7e4f2588-abi3-applies-02",
+    "case_id": "packaging-8e49113181b7-7e4f2588923e-src-packaging-tags-py-abi3-applies-02",
     "repository": "packaging",
     "historical_commit": "8e49113181b7f586a58c48338e3cafc6bb4f495f",
     "target_commit": "7e4f2588923e647bb7c3d5b350473e39e4b279d4",
@@ -1807,7 +1807,7 @@
     }
   },
   {
-    "case_id": "packaging-61e6efb6-canonicalize-name-01",
+    "case_id": "packaging-33cc1f75a0b9-61e6efb6b6ee-src-packaging-utils-py-canonicalize-name-01",
     "repository": "packaging",
     "historical_commit": "33cc1f75a0b91113ca1feb0751416ec4a165e3f4",
     "target_commit": "61e6efb6b6ee99e445f575bc522b716daeaa37cf",
@@ -1853,7 +1853,7 @@
     }
   },
   {
-    "case_id": "packaging-61e6efb6-canonicalize-name-02",
+    "case_id": "packaging-33cc1f75a0b9-61e6efb6b6ee-src-packaging-utils-py-canonicalize-name-02",
     "repository": "packaging",
     "historical_commit": "33cc1f75a0b91113ca1feb0751416ec4a165e3f4",
     "target_commit": "61e6efb6b6ee99e445f575bc522b716daeaa37cf",
@@ -1899,7 +1899,7 @@
     }
   },
   {
-    "case_id": "packaging-61e6efb6-canonicalize-name-03",
+    "case_id": "packaging-33cc1f75a0b9-61e6efb6b6ee-src-packaging-utils-py-canonicalize-name-03",
     "repository": "packaging",
     "historical_commit": "33cc1f75a0b91113ca1feb0751416ec4a165e3f4",
     "target_commit": "61e6efb6b6ee99e445f575bc522b716daeaa37cf",
@@ -1945,7 +1945,7 @@
     }
   },
   {
-    "case_id": "packaging-61e6efb6-canonicalize-name-04",
+    "case_id": "packaging-33cc1f75a0b9-61e6efb6b6ee-src-packaging-utils-py-canonicalize-name-04",
     "repository": "packaging",
     "historical_commit": "33cc1f75a0b91113ca1feb0751416ec4a165e3f4",
     "target_commit": "61e6efb6b6ee99e445f575bc522b716daeaa37cf",
@@ -1991,7 +1991,7 @@
     }
   },
   {
-    "case_id": "packaging-61e6efb6-canonicalize-name-05",
+    "case_id": "packaging-33cc1f75a0b9-61e6efb6b6ee-src-packaging-utils-py-canonicalize-name-05",
     "repository": "packaging",
     "historical_commit": "33cc1f75a0b91113ca1feb0751416ec4a165e3f4",
     "target_commit": "61e6efb6b6ee99e445f575bc522b716daeaa37cf",
@@ -2037,7 +2037,7 @@
     }
   },
   {
-    "case_id": "packaging-61e6efb6-canonicalize-name-06",
+    "case_id": "packaging-33cc1f75a0b9-61e6efb6b6ee-src-packaging-utils-py-canonicalize-name-06",
     "repository": "packaging",
     "historical_commit": "33cc1f75a0b91113ca1feb0751416ec4a165e3f4",
     "target_commit": "61e6efb6b6ee99e445f575bc522b716daeaa37cf",
@@ -2083,7 +2083,7 @@
     }
   },
   {
-    "case_id": "packaging-61e6efb6-canonicalize-name-07",
+    "case_id": "packaging-33cc1f75a0b9-61e6efb6b6ee-src-packaging-utils-py-canonicalize-name-07",
     "repository": "packaging",
     "historical_commit": "33cc1f75a0b91113ca1feb0751416ec4a165e3f4",
     "target_commit": "61e6efb6b6ee99e445f575bc522b716daeaa37cf",
@@ -2129,7 +2129,7 @@
     }
   },
   {
-    "case_id": "packaging-61e6efb6-canonicalize-name-08",
+    "case_id": "packaging-33cc1f75a0b9-61e6efb6b6ee-src-packaging-utils-py-canonicalize-name-08",
     "repository": "packaging",
     "historical_commit": "33cc1f75a0b91113ca1feb0751416ec4a165e3f4",
     "target_commit": "61e6efb6b6ee99e445f575bc522b716daeaa37cf",
@@ -2175,7 +2175,7 @@
     }
   },
   {
-    "case_id": "packaging-12779046-have-compatible-abi-01",
+    "case_id": "packaging-2f80de7fd2a8-1277904652c4-src-packaging-manylinux-py-have-compatible-abi-01",
     "repository": "packaging",
     "historical_commit": "2f80de7fd2a8bc199dadf5cf3f5f302a17084792",
     "target_commit": "1277904652c497ec84560a830a2e01d434358818",
@@ -2221,7 +2221,7 @@
     }
   },
   {
-    "case_id": "packaging-12779046-platform-tags-01",
+    "case_id": "packaging-2f80de7fd2a8-1277904652c4-src-packaging-musllinux-py-platform-tags-01",
     "repository": "packaging",
     "historical_commit": "2f80de7fd2a8bc199dadf5cf3f5f302a17084792",
     "target_commit": "1277904652c497ec84560a830a2e01d434358818",
@@ -2267,7 +2267,7 @@
     }
   },
   {
-    "case_id": "packaging-538cd15c-is-compatible-01",
+    "case_id": "packaging-2b389f3a1ae8-538cd15c7d73-src-packaging-manylinux-py-is-compatible-01",
     "repository": "packaging",
     "historical_commit": "2b389f3a1ae895d050e4afc5152877f2c100564a",
     "target_commit": "538cd15c7d73d5a7466f8343e256923e77ab7113",
@@ -2314,7 +2314,7 @@
     }
   },
   {
-    "case_id": "packaging-538cd15c-is-compatible-02",
+    "case_id": "packaging-2b389f3a1ae8-538cd15c7d73-src-packaging-manylinux-py-is-compatible-02",
     "repository": "packaging",
     "historical_commit": "2b389f3a1ae895d050e4afc5152877f2c100564a",
     "target_commit": "538cd15c7d73d5a7466f8343e256923e77ab7113",
@@ -2361,7 +2361,7 @@
     }
   },
   {
-    "case_id": "packaging-538cd15c-is-compatible-03",
+    "case_id": "packaging-2b389f3a1ae8-538cd15c7d73-src-packaging-manylinux-py-is-compatible-03",
     "repository": "packaging",
     "historical_commit": "2b389f3a1ae895d050e4afc5152877f2c100564a",
     "target_commit": "538cd15c7d73d5a7466f8343e256923e77ab7113",
@@ -2408,7 +2408,7 @@
     }
   },
   {
-    "case_id": "packaging-538cd15c-is-compatible-04",
+    "case_id": "packaging-2b389f3a1ae8-538cd15c7d73-src-packaging-manylinux-py-is-compatible-04",
     "repository": "packaging",
     "historical_commit": "2b389f3a1ae895d050e4afc5152877f2c100564a",
     "target_commit": "538cd15c7d73d5a7466f8343e256923e77ab7113",
@@ -2455,7 +2455,7 @@
     }
   },
   {
-    "case_id": "packaging-538cd15c-is-compatible-05",
+    "case_id": "packaging-2b389f3a1ae8-538cd15c7d73-src-packaging-manylinux-py-is-compatible-05",
     "repository": "packaging",
     "historical_commit": "2b389f3a1ae895d050e4afc5152877f2c100564a",
     "target_commit": "538cd15c7d73d5a7466f8343e256923e77ab7113",
@@ -2502,7 +2502,7 @@
     }
   },
   {
-    "case_id": "packaging-538cd15c-is-compatible-06",
+    "case_id": "packaging-2b389f3a1ae8-538cd15c7d73-src-packaging-manylinux-py-is-compatible-06",
     "repository": "packaging",
     "historical_commit": "2b389f3a1ae895d050e4afc5152877f2c100564a",
     "target_commit": "538cd15c7d73d5a7466f8343e256923e77ab7113",
@@ -2549,7 +2549,7 @@
     }
   },
   {
-    "case_id": "packaging-538cd15c-is-compatible-07",
+    "case_id": "packaging-2b389f3a1ae8-538cd15c7d73-src-packaging-manylinux-py-is-compatible-07",
     "repository": "packaging",
     "historical_commit": "2b389f3a1ae895d050e4afc5152877f2c100564a",
     "target_commit": "538cd15c7d73d5a7466f8343e256923e77ab7113",
@@ -2596,7 +2596,7 @@
     }
   },
   {
-    "case_id": "packaging-538cd15c-is-compatible-08",
+    "case_id": "packaging-2b389f3a1ae8-538cd15c7d73-src-packaging-manylinux-py-is-compatible-08",
     "repository": "packaging",
     "historical_commit": "2b389f3a1ae895d050e4afc5152877f2c100564a",
     "target_commit": "538cd15c7d73d5a7466f8343e256923e77ab7113",
@@ -2643,7 +2643,7 @@
     }
   },
   {
-    "case_id": "packaging-31435f49-parse-requirement-01",
+    "case_id": "packaging-5b0f1b29d69b-31435f490e0b-packaging-parser-py-parse-requirement-01",
     "repository": "packaging",
     "historical_commit": "5b0f1b29d69be011ca7e3a9cc8178d473946e877",
     "target_commit": "31435f490e0b82cb952997d1f4b941605e14e39b",
@@ -2689,7 +2689,7 @@
     }
   },
   {
-    "case_id": "packaging-31435f49-parse-marker-expr-01",
+    "case_id": "packaging-5b0f1b29d69b-31435f490e0b-packaging-parser-py-parse-marker-expr-01",
     "repository": "packaging",
     "historical_commit": "5b0f1b29d69be011ca7e3a9cc8178d473946e877",
     "target_commit": "31435f490e0b82cb952997d1f4b941605e14e39b",
@@ -2735,7 +2735,7 @@
     }
   },
   {
-    "case_id": "packaging-31435f49-tokenizer-01",
+    "case_id": "packaging-5b0f1b29d69b-31435f490e0b-packaging-tokenizer-py-tokenizer-01",
     "repository": "packaging",
     "historical_commit": "5b0f1b29d69be011ca7e3a9cc8178d473946e877",
     "target_commit": "31435f490e0b82cb952997d1f4b941605e14e39b",
@@ -2782,7 +2782,7 @@
     }
   },
   {
-    "case_id": "packaging-31435f49-tokenizer-02",
+    "case_id": "packaging-5b0f1b29d69b-31435f490e0b-packaging-tokenizer-py-tokenizer-02",
     "repository": "packaging",
     "historical_commit": "5b0f1b29d69be011ca7e3a9cc8178d473946e877",
     "target_commit": "31435f490e0b82cb952997d1f4b941605e14e39b",
@@ -2829,7 +2829,7 @@
     }
   },
   {
-    "case_id": "packaging-6f820245-tokenizer-01",
+    "case_id": "packaging-dc8582dfa3ea-6f82024515ca-packaging-tokenizer-py-tokenizer-01",
     "repository": "packaging",
     "historical_commit": "dc8582dfa3ea5dd9b13651b8be2141a06ec1bc5a",
     "target_commit": "6f82024515ca44eba2d659bfeaebe40fb6cfcbb7",
@@ -2874,7 +2874,7 @@
     }
   },
   {
-    "case_id": "packaging-6f820245-tokenizer-02",
+    "case_id": "packaging-dc8582dfa3ea-6f82024515ca-packaging-tokenizer-py-tokenizer-02",
     "repository": "packaging",
     "historical_commit": "dc8582dfa3ea5dd9b13651b8be2141a06ec1bc5a",
     "target_commit": "6f82024515ca44eba2d659bfeaebe40fb6cfcbb7",
@@ -2919,7 +2919,7 @@
     }
   },
   {
-    "case_id": "packaging-93852765-is-linux-armhf-01",
+    "case_id": "packaging-cb2b89f5ac9f-93852765222b-packaging-manylinux-py-is-linux-armhf-01",
     "repository": "packaging",
     "historical_commit": "cb2b89f5ac9faf5d87af0ab3d4c345bc2727a0c5",
     "target_commit": "93852765222ba7b408a83de9d755924df627fc81",
@@ -2965,7 +2965,7 @@
     }
   },
   {
-    "case_id": "packaging-93852765-is-linux-armhf-02",
+    "case_id": "packaging-cb2b89f5ac9f-93852765222b-packaging-manylinux-py-is-linux-armhf-02",
     "repository": "packaging",
     "historical_commit": "cb2b89f5ac9faf5d87af0ab3d4c345bc2727a0c5",
     "target_commit": "93852765222ba7b408a83de9d755924df627fc81",
@@ -3011,7 +3011,7 @@
     }
   },
   {
-    "case_id": "packaging-93852765-is-linux-i686-01",
+    "case_id": "packaging-cb2b89f5ac9f-93852765222b-packaging-manylinux-py-is-linux-i686-01",
     "repository": "packaging",
     "historical_commit": "cb2b89f5ac9faf5d87af0ab3d4c345bc2727a0c5",
     "target_commit": "93852765222ba7b408a83de9d755924df627fc81",
@@ -3057,7 +3057,7 @@
     }
   },
   {
-    "case_id": "packaging-93852765-is-linux-i686-02",
+    "case_id": "packaging-cb2b89f5ac9f-93852765222b-packaging-manylinux-py-is-linux-i686-02",
     "repository": "packaging",
     "historical_commit": "cb2b89f5ac9faf5d87af0ab3d4c345bc2727a0c5",
     "target_commit": "93852765222ba7b408a83de9d755924df627fc81",
@@ -3103,7 +3103,7 @@
     }
   },
   {
-    "case_id": "packaging-93852765-have-compatible-abi-01",
+    "case_id": "packaging-cb2b89f5ac9f-93852765222b-packaging-manylinux-py-have-compatible-abi-01",
     "repository": "packaging",
     "historical_commit": "cb2b89f5ac9faf5d87af0ab3d4c345bc2727a0c5",
     "target_commit": "93852765222ba7b408a83de9d755924df627fc81",
@@ -3150,7 +3150,7 @@
     }
   },
   {
-    "case_id": "packaging-e99b37ea-canonicalize-version-01",
+    "case_id": "packaging-5984e3b25f4f-e99b37eae68d-packaging-utils-py-canonicalize-version-01",
     "repository": "packaging",
     "historical_commit": "5984e3b25f4fdee64aad20e98668c402f7ed5041",
     "target_commit": "e99b37eae68da4016d8d015452a3c031e5d75e5d",
@@ -3196,7 +3196,7 @@
     }
   },
   {
-    "case_id": "packaging-e99b37ea-canonicalize-version-02",
+    "case_id": "packaging-5984e3b25f4f-e99b37eae68d-packaging-utils-py-canonicalize-version-02",
     "repository": "packaging",
     "historical_commit": "5984e3b25f4fdee64aad20e98668c402f7ed5041",
     "target_commit": "e99b37eae68da4016d8d015452a3c031e5d75e5d",
@@ -3242,7 +3242,7 @@
     }
   },
   {
-    "case_id": "packaging-320a305b-cpython-tags-01",
+    "case_id": "packaging-bcd68bca7cb3-320a305b4d30-packaging-tags-py-cpython-tags-01",
     "repository": "packaging",
     "historical_commit": "bcd68bca7cb3d855e98c1515349306fdc8647f3d",
     "target_commit": "320a305b4d3066071aafa921b4641a68ede2c8ae",
@@ -3290,7 +3290,7 @@
     }
   },
   {
-    "case_id": "packaging-320a305b-generic-tags-01",
+    "case_id": "packaging-bcd68bca7cb3-320a305b4d30-packaging-tags-py-generic-tags-01",
     "repository": "packaging",
     "historical_commit": "bcd68bca7cb3d855e98c1515349306fdc8647f3d",
     "target_commit": "320a305b4d3066071aafa921b4641a68ede2c8ae",
@@ -3336,7 +3336,7 @@
     }
   },
   {
-    "case_id": "packaging-320a305b-interpreter-version-01",
+    "case_id": "packaging-bcd68bca7cb3-320a305b4d30-packaging-tags-py-interpreter-version-01",
     "repository": "packaging",
     "historical_commit": "bcd68bca7cb3d855e98c1515349306fdc8647f3d",
     "target_commit": "320a305b4d3066071aafa921b4641a68ede2c8ae",
@@ -3384,7 +3384,7 @@
     }
   },
   {
-    "case_id": "packaging-34ec49f0-canonicalize-version-01",
+    "case_id": "packaging-1a7f729d3b01-34ec49f0b759-packaging-utils-py-canonicalize-version-01",
     "repository": "packaging",
     "historical_commit": "1a7f729d3b01acb0357a0a37b88c9befeceece22",
     "target_commit": "34ec49f0b75990bae4db75769b49508bf8791513",
@@ -3430,7 +3430,7 @@
     }
   },
   {
-    "case_id": "packaging-34ec49f0-canonicalize-version-02",
+    "case_id": "packaging-1a7f729d3b01-34ec49f0b759-packaging-utils-py-canonicalize-version-02",
     "repository": "packaging",
     "historical_commit": "1a7f729d3b01acb0357a0a37b88c9befeceece22",
     "target_commit": "34ec49f0b75990bae4db75769b49508bf8791513",
@@ -3476,7 +3476,7 @@
     }
   },
   {
-    "case_id": "packaging-28a2e2bb-is-manylinux-compatible-01",
+    "case_id": "packaging-19fbc45b24ca-28a2e2bb88a8-packaging-tags-py-is-manylinux-compatible-01",
     "repository": "packaging",
     "historical_commit": "19fbc45b24ca0d577c9b256bb404b0dbaf4903da",
     "target_commit": "28a2e2bb88a8d3fdc4035783597e22a53eff4445",
@@ -3523,7 +3523,7 @@
     }
   },
   {
-    "case_id": "packaging-6b2ede66-cpython-abis-01",
+    "case_id": "packaging-c95460726f86-6b2ede66fc33-packaging-tags-py-cpython-abis-01",
     "repository": "packaging",
     "historical_commit": "c95460726f8642da20eff22f4f627744f499a7ca",
     "target_commit": "6b2ede66fc33214c9b1e77b64f229f68925b6f4f",
@@ -3569,7 +3569,7 @@
     }
   },
   {
-    "case_id": "packaging-6b2ede66-generic-interpreter-01",
+    "case_id": "packaging-c95460726f86-6b2ede66fc33-packaging-tags-py-generic-interpreter-01",
     "repository": "packaging",
     "historical_commit": "c95460726f8642da20eff22f4f627744f499a7ca",
     "target_commit": "6b2ede66fc33214c9b1e77b64f229f68925b6f4f",
@@ -3615,7 +3615,7 @@
     }
   },
   {
-    "case_id": "packaging-8fb32c75-canonicalize-version-01",
+    "case_id": "packaging-2f8a31c0fb5a-8fb32c75a6a0-packaging-utils-py-canonicalize-version-01",
     "repository": "packaging",
     "historical_commit": "2f8a31c0fb5a3e566592678a1281f8ff66217af5",
     "target_commit": "8fb32c75a6a01d633dde87a5c5913b5be5f75622",
@@ -3661,7 +3661,7 @@
     }
   },
   {
-    "case_id": "packaging-fda938fa-cpython-tags-01",
+    "case_id": "packaging-33bf9990ac90-fda938fa3372-packaging-tags-py-cpython-tags-01",
     "repository": "packaging",
     "historical_commit": "33bf9990ac9084237a479cdd65f5e398a25d047b",
     "target_commit": "fda938fa3372363600ab4b7a81267215f8b7b9c3",
@@ -3707,7 +3707,7 @@
     }
   },
   {
-    "case_id": "packaging-c0b59f0b-specifier-01",
+    "case_id": "packaging-9a97ee389038-c0b59f0b0316-packaging-version-py-specifier-01",
     "repository": "packaging",
     "historical_commit": "9a97ee389038dfc0f232df7f3080b3eb51693552",
     "target_commit": "c0b59f0b0316b0115ae33a852ed6e4068b69a91c",
@@ -3752,7 +3752,7 @@
     }
   },
   {
-    "case_id": "packaging-c0b59f0b-specifier-02",
+    "case_id": "packaging-9a97ee389038-c0b59f0b0316-packaging-version-py-specifier-02",
     "repository": "packaging",
     "historical_commit": "9a97ee389038dfc0f232df7f3080b3eb51693552",
     "target_commit": "c0b59f0b0316b0115ae33a852ed6e4068b69a91c",
@@ -3797,7 +3797,7 @@
     }
   },
   {
-    "case_id": "packaging-c0b59f0b-specifier-03",
+    "case_id": "packaging-9a97ee389038-c0b59f0b0316-packaging-version-py-specifier-03",
     "repository": "packaging",
     "historical_commit": "9a97ee389038dfc0f232df7f3080b3eb51693552",
     "target_commit": "c0b59f0b0316b0115ae33a852ed6e4068b69a91c",
@@ -3842,7 +3842,7 @@
     }
   },
   {
-    "case_id": "packaging-c0b59f0b-specifier-04",
+    "case_id": "packaging-9a97ee389038-c0b59f0b0316-packaging-version-py-specifier-04",
     "repository": "packaging",
     "historical_commit": "9a97ee389038dfc0f232df7f3080b3eb51693552",
     "target_commit": "c0b59f0b0316b0115ae33a852ed6e4068b69a91c",
@@ -3887,7 +3887,7 @@
     }
   },
   {
-    "case_id": "packaging-c0b59f0b-specifier-05",
+    "case_id": "packaging-9a97ee389038-c0b59f0b0316-packaging-version-py-specifier-05",
     "repository": "packaging",
     "historical_commit": "9a97ee389038dfc0f232df7f3080b3eb51693552",
     "target_commit": "c0b59f0b0316b0115ae33a852ed6e4068b69a91c",
@@ -3932,7 +3932,7 @@
     }
   },
   {
-    "case_id": "packaging-c0b59f0b-specifier-06",
+    "case_id": "packaging-9a97ee389038-c0b59f0b0316-packaging-version-py-specifier-06",
     "repository": "packaging",
     "historical_commit": "9a97ee389038dfc0f232df7f3080b3eb51693552",
     "target_commit": "c0b59f0b0316b0115ae33a852ed6e4068b69a91c",
@@ -3977,7 +3977,7 @@
     }
   },
   {
-    "case_id": "packaging-c0b59f0b-specifier-07",
+    "case_id": "packaging-9a97ee389038-c0b59f0b0316-packaging-version-py-specifier-07",
     "repository": "packaging",
     "historical_commit": "9a97ee389038dfc0f232df7f3080b3eb51693552",
     "target_commit": "c0b59f0b0316b0115ae33a852ed6e4068b69a91c",
@@ -4022,7 +4022,7 @@
     }
   },
   {
-    "case_id": "packaging-c0b59f0b-specifier-08",
+    "case_id": "packaging-9a97ee389038-c0b59f0b0316-packaging-version-py-specifier-08",
     "repository": "packaging",
     "historical_commit": "9a97ee389038dfc0f232df7f3080b3eb51693552",
     "target_commit": "c0b59f0b0316b0115ae33a852ed6e4068b69a91c",
