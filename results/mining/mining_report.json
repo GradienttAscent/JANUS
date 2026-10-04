@@ -4,7 +4,7 @@
     "mined_symbols": "module-level functions and classes with a direct __init__",
     "historical_definition": "verbatim definition at the first parent commit",
     "target_definition": "verbatim definition at the evolving commit",
-    "usage_scope": "the defining module plus modules that import the symbol by name (from <module> import <symbol>, including relative imports)",
+    "usage_scope": "the defining module plus modules that import the defining module or the symbol by name, including relative imports and `import module as alias` call sites",
     "compatibility": "janus.scoring.engine.assess_compatibility",
     "evolution_category_precedence": [
       "PARAMETER_REMOVED",
@@ -18,7 +18,7 @@
     "max_usages_per_event": 8,
     "example_limit": 5,
     "git": "C:\\Program Files\\Git\\cmd\\git.EXE",
-    "python": "3.13.14"
+    "python": "3.13.6"
   },
   "repositories": [
     {
@@ -414,7 +414,7 @@
   },
   "examples_changed_but_compatible": [
     {
-      "case_id": "urllib3-ac2ab40f-tests-impl-01",
+      "case_id": "urllib3-6568c5950208-ac2ab40fb652-noxfile-py-tests-impl-01",
       "repository": "urllib3",
       "symbol": "tests_impl",
       "file": "noxfile.py",
@@ -431,7 +431,7 @@
       "reason": "Historical call is valid against target signature."
     },
     {
-      "case_id": "urllib3-ac2ab40f-tests-impl-02",
+      "case_id": "urllib3-6568c5950208-ac2ab40fb652-noxfile-py-tests-impl-02",
       "repository": "urllib3",
       "symbol": "tests_impl",
       "file": "noxfile.py",
@@ -448,7 +448,7 @@
       "reason": "Historical call is valid against target signature."
     },
     {
-      "case_id": "urllib3-ac2ab40f-tests-impl-03",
+      "case_id": "urllib3-6568c5950208-ac2ab40fb652-noxfile-py-tests-impl-03",
       "repository": "urllib3",
       "symbol": "tests_impl",
       "file": "noxfile.py",
@@ -465,7 +465,7 @@
       "reason": "Historical call is valid against target signature."
     },
     {
-      "case_id": "urllib3-ac2ab40f-tests-impl-04",
+      "case_id": "urllib3-6568c5950208-ac2ab40fb652-noxfile-py-tests-impl-04",
       "repository": "urllib3",
       "symbol": "tests_impl",
       "file": "noxfile.py",
@@ -482,7 +482,7 @@
       "reason": "Historical call is valid against target signature."
     },
     {
-      "case_id": "urllib3-13f0bfd5-retry-01",
+      "case_id": "urllib3-8c480bf87bce-13f0bfd55e44-src-urllib3-util-retry-py-retry-01",
       "repository": "urllib3",
       "symbol": "Retry",
       "file": "src/urllib3/util/retry.py",
@@ -501,7 +501,7 @@
   ],
   "examples_changed_and_incompatible": [
     {
-      "case_id": "urllib3-d7030c00-make-headers-01",
+      "case_id": "urllib3-5cf0247049a4-d7030c0077b6-src-urllib3-util-request-py-make-headers-01",
       "repository": "urllib3",
       "symbol": "make_headers",
       "file": "src/urllib3/util/request.py",
@@ -518,7 +518,7 @@
       "reason": "Variadic call expansions are unsupported in V1."
     },
     {
-      "case_id": "urllib3-6568c595-is-has-never-check-common-name-reliable-01",
+      "case_id": "urllib3-fc76bcb911ef-6568c5950208-src-urllib3-util-ssl-py-is-has-never-check-common-name-reliable-01",
       "repository": "urllib3",
       "symbol": "_is_has_never_check_common_name_reliable",
       "file": "src/urllib3/util/ssl_.py",
@@ -535,7 +535,7 @@
       "reason": "Too many positional arguments for target signature."
     },
     {
-      "case_id": "urllib3-6568c595-is-has-never-check-common-name-reliable-02",
+      "case_id": "urllib3-fc76bcb911ef-6568c5950208-src-urllib3-util-ssl-py-is-has-never-check-common-name-reliable-02",
       "repository": "urllib3",
       "symbol": "_is_has_never_check_common_name_reliable",
       "file": "src/urllib3/util/ssl_.py",
@@ -552,7 +552,7 @@
       "reason": "Too many positional arguments for target signature."
     },
     {
-      "case_id": "urllib3-9996e0fb-serverrunnerinfo-01",
+      "case_id": "urllib3-4fd1a99a5972-9996e0fbf90b-test-contrib-emscripten-conftest-py-serverrunnerinfo-01",
       "repository": "urllib3",
       "symbol": "ServerRunnerInfo",
       "file": "test/contrib/emscripten/conftest.py",
@@ -569,7 +569,7 @@
       "reason": "Missing required argument 'has_jspi'."
     },
     {
-      "case_id": "urllib3-8b2474d3-serverrunnerinfo-01",
+      "case_id": "urllib3-6868c159deda-8b2474d32b57-test-contrib-emscripten-conftest-py-serverrunnerinfo-01",
       "repository": "urllib3",
       "symbol": "ServerRunnerInfo",
       "file": "test/contrib/emscripten/conftest.py",
@@ -702,26 +702,26 @@
     "count": 172,
     "note": "Records whose only incompatibility reason is that V1 cannot bind `*args`/`**kwargs` call expansions. The label is a conservative static DROP, not a verified runtime failure.",
     "case_ids": [
-      "urllib3-d7030c00-make-headers-01",
-      "urllib3-bfccaee4-proxymanager-01",
-      "urllib3-66981b5d-httpsconnectionpool-01",
-      "urllib3-51f4c679-wait-for-socket-01",
-      "urllib3-b6061f09-httpconnectionpool-01",
-      "urllib3-b6061f09-httpsconnectionpool-01",
-      "urllib3-691679f7-httpconnectionpool-01",
-      "urllib3-691679f7-proxymanager-01",
-      "urllib3-8c7a43b4-proxymanager-01",
-      "urllib3-f0d9ebc4-httpresponse-01",
-      "urllib3-f0d9ebc4-httpresponse-02",
-      "urllib3-791e9b4a-httpsconnectionpool-01",
-      "urllib3-a8db45c3-httpsconnectionpool-01",
-      "urllib3-c08c7c1d-httpsconnectionpool-01",
-      "urllib3-2841e7d2-httpsconnectionpool-01",
-      "urllib3-d00556a6-httpsconnectionpool-01",
-      "urllib3-6b2bd1ad-httpsconnectionpool-04",
-      "urllib3-caf12399-httpresponse-04",
-      "requests-99fa7bec-httpresponse-01",
-      "requests-4bf88661-server-02"
+      "urllib3-5cf0247049a4-d7030c0077b6-src-urllib3-util-request-py-make-headers-01",
+      "urllib3-cd089ae948ad-bfccaee4b3c4-src-urllib3-poolmanager-py-proxymanager-01",
+      "urllib3-c9ac6c69c12c-66981b5dea3b-src-urllib3-connectionpool-py-httpsconnectionpool-01",
+      "urllib3-51b3bb55ef23-51f4c679e5e6-src-urllib3-util-wait-py-wait-for-socket-01",
+      "urllib3-a83c5da1590c-b6061f097410-src-urllib3-connectionpool-py-httpconnectionpool-01",
+      "urllib3-a83c5da1590c-b6061f097410-src-urllib3-connectionpool-py-httpsconnectionpool-01",
+      "urllib3-382ab32f2379-691679f738ae-src-urllib3-connectionpool-py-httpconnectionpool-01",
+      "urllib3-382ab32f2379-691679f738ae-src-urllib3-poolmanager-py-proxymanager-01",
+      "urllib3-33a29c5e34ee-8c7a43b4a4ca-src-urllib3-poolmanager-py-proxymanager-01",
+      "urllib3-deb21bc858bb-f0d9ebc41e51-src-urllib3-response-py-httpresponse-01",
+      "urllib3-deb21bc858bb-f0d9ebc41e51-src-urllib3-response-py-httpresponse-02",
+      "urllib3-a14fbc274671-791e9b4a97d7-src-urllib3-connectionpool-py-httpsconnectionpool-01",
+      "urllib3-95b23902c4f2-a8db45c3152b-urllib3-connectionpool-py-httpsconnectionpool-01",
+      "urllib3-3ff5ff0ff819-c08c7c1dabb3-urllib3-connectionpool-py-httpsconnectionpool-01",
+      "urllib3-04abe31a1ce9-2841e7d2abef-urllib3-connectionpool-py-httpsconnectionpool-01",
+      "urllib3-e2353dc176fd-d00556a6315c-urllib3-connectionpool-py-httpsconnectionpool-01",
+      "urllib3-e52c57d7e862-6b2bd1ad109f-urllib3-connectionpool-py-httpsconnectionpool-04",
+      "urllib3-1689afe41fb9-caf123994afc-urllib3-response-py-httpresponse-04",
+      "requests-e2408fce9dd3-99fa7becf263-requests-packages-urllib3-response-py-httpresponse-01",
+      "requests-1121f8b91500-4bf886617207-tests-testserver-server-py-server-02"
     ]
   },
   "change_only_vs_janus_core": {
@@ -729,26 +729,26 @@
     "change_only_false_drops": 1779,
     "change_only_false_keeps": 0,
     "change_only_false_drop_case_ids": [
-      "urllib3-ac2ab40f-tests-impl-01",
-      "urllib3-ac2ab40f-tests-impl-02",
-      "urllib3-ac2ab40f-tests-impl-03",
-      "urllib3-ac2ab40f-tests-impl-04",
-      "urllib3-13f0bfd5-retry-01",
-      "urllib3-13f0bfd5-retry-02",
-      "urllib3-13f0bfd5-retry-03",
-      "urllib3-13f0bfd5-retry-04",
-      "urllib3-13f0bfd5-retry-05",
-      "urllib3-13f0bfd5-retry-06",
-      "urllib3-13f0bfd5-retry-07",
-      "urllib3-13f0bfd5-retry-08",
-      "urllib3-c19571de-tests-impl-01",
-      "urllib3-c19571de-tests-impl-02",
-      "urllib3-c19571de-tests-impl-03",
-      "urllib3-c19571de-tests-impl-04",
-      "urllib3-7e5bcfc4-serverrunnerinfo-01",
-      "urllib3-75709c1d-create-urllib3-context-01",
-      "urllib3-75709c1d-create-urllib3-context-02",
-      "urllib3-75709c1d-create-urllib3-context-03"
+      "urllib3-6568c5950208-ac2ab40fb652-noxfile-py-tests-impl-01",
+      "urllib3-6568c5950208-ac2ab40fb652-noxfile-py-tests-impl-02",
+      "urllib3-6568c5950208-ac2ab40fb652-noxfile-py-tests-impl-03",
+      "urllib3-6568c5950208-ac2ab40fb652-noxfile-py-tests-impl-04",
+      "urllib3-8c480bf87bce-13f0bfd55e44-src-urllib3-util-retry-py-retry-01",
+      "urllib3-8c480bf87bce-13f0bfd55e44-src-urllib3-util-retry-py-retry-02",
+      "urllib3-8c480bf87bce-13f0bfd55e44-src-urllib3-util-retry-py-retry-03",
+      "urllib3-8c480bf87bce-13f0bfd55e44-src-urllib3-util-retry-py-retry-04",
+      "urllib3-8c480bf87bce-13f0bfd55e44-src-urllib3-util-retry-py-retry-05",
+      "urllib3-8c480bf87bce-13f0bfd55e44-src-urllib3-util-retry-py-retry-06",
+      "urllib3-8c480bf87bce-13f0bfd55e44-src-urllib3-util-retry-py-retry-07",
+      "urllib3-8c480bf87bce-13f0bfd55e44-src-urllib3-util-retry-py-retry-08",
+      "urllib3-816fcf04528b-c19571de34c4-noxfile-py-tests-impl-01",
+      "urllib3-816fcf04528b-c19571de34c4-noxfile-py-tests-impl-02",
+      "urllib3-816fcf04528b-c19571de34c4-noxfile-py-tests-impl-03",
+      "urllib3-816fcf04528b-c19571de34c4-noxfile-py-tests-impl-04",
+      "urllib3-b85700e9d9c8-7e5bcfc46a6c-test-contrib-emscripten-conftest-py-serverrunnerinfo-01",
+      "urllib3-5c8f82a2f1c1-75709c1dbd67-src-urllib3-util-ssl-py-create-urllib3-context-01",
+      "urllib3-5c8f82a2f1c1-75709c1dbd67-src-urllib3-util-ssl-py-create-urllib3-context-02",
+      "urllib3-5c8f82a2f1c1-75709c1dbd67-src-urllib3-util-ssl-py-create-urllib3-context-03"
     ]
   },
   "events": [

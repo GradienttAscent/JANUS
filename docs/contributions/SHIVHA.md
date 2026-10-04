@@ -147,9 +147,25 @@ Verification performed:
 
 ## KNOWN LIMITATIONS
 
-- Labels are JANUS STATIC-ONLY verdicts produced by the same engine this
-  project evaluates; they are not human-adjudicated ground truth and no
-  independent labelling was performed. The report calls this
+### Final V2 Validation
+
+`results/mining/human_audit_results.json` records the completed independent
+human audit. Its frozen evaluation set contains 100 cases from 100 unique
+evolution events: 49 human-compatible and 51 human-incompatible. JANUS V1
+agrees on 95 cases (95.0%). This is a stratified validation sample, not a random
+prevalence sample, so it must not be interpreted as expected GitHub-wide
+accuracy. It also does not establish that evolution information beats
+STATIC-ONLY.
+
+`results/mining/v3_handoff.json` separates two datasets for V3: a 2,269-usage
+retrieval/corpus pool with 172 unsupported variadic cases flagged and 2,097
+decidable pseudo-labelled candidates, and the 100-case human-labelled frozen
+evaluation set. The former is not independent ground truth; JANUS V1 must not
+be tuned from the frozen evaluation labels.
+
+- Full-corpus labels are JANUS STATIC-ONLY verdicts produced by the same engine this
+  project evaluates; outside the frozen 100-case audit, they are not
+  human-adjudicated ground truth. The report calls this
   `ground_truth_compatible` because the schema field is frozen, not because the
   label is independent of JANUS.
 - 172 of the 490 usage-level incompatible labels are conservative
@@ -185,5 +201,5 @@ Verification performed:
 - Re-mining is a single command; the report carries the protocol, the pinned
   revisions, per-record provenance, the exclusion tally, and the label-reason
   breakdown needed to interpret any slice.
-- The event-level deduplicated labels and the mixed-outcome event counts are
-  available for V3 retrieval experiments without re-mining.
+- V3 receives the 2,269-usage retrieval/corpus pool separately from the frozen
+  100-case human-labelled evaluation set; the latter must remain frozen.
