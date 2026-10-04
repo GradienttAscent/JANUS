@@ -1,0 +1,86 @@
+[
+  {
+    "id": "struct_wrapper_click_01",
+    "repository": "pallets/click",
+    "category": "FORWARDING_WRAPPER",
+    "evolution_type": "STRUCTURAL_WRAPPER",
+    "old_commit": "v7.0.0",
+    "target_commit": "v8.0.0",
+    "historical_snippet": "import click\n\n@click.command()\ndef main():\n    pass\n\nmain.resultcallback()(lambda x: x)",
+    "target_symbol": "click.core.Command.result_callback",
+    "ground_truth_compatible": true,
+    "lineage_evidence": {
+      "old_name": "resultcallback",
+      "new_name": "result_callback",
+      "mechanism": "forwarding_wrapper_deprecation"
+    },
+    "description": "Click renamed resultcallback to result_callback but retained a forwarding wrapper."
+  },
+  {
+    "id": "struct_reexport_urllib3_01",
+    "repository": "urllib3/urllib3",
+    "category": "RE_EXPORT",
+    "evolution_type": "STRUCTURAL_REEXPORT",
+    "old_commit": "v1.25.0",
+    "target_commit": "v2.0.0",
+    "historical_snippet": "from urllib3.util import parse_url\n\nparsed = parse_url('https://example.com')",
+    "target_symbol": "urllib3.util.url.parse_url",
+    "ground_truth_compatible": true,
+    "lineage_evidence": {
+      "original_module": "urllib3.util",
+      "submodule": "urllib3.util.url",
+      "mechanism": "package_reexport"
+    },
+    "description": "urllib3 moved parse_url into submodules while re-exporting it at the package root/subpackage."
+  },
+  {
+    "id": "struct_move_requests_compatible_01",
+    "repository": "psf/requests",
+    "category": "MODULE_MOVE",
+    "evolution_type": "PACKAGE_MOVE_PRESERVED",
+    "old_commit": "v2.20.0",
+    "target_commit": "v2.28.0",
+    "historical_snippet": "import requests\n\nresponse = requests.get('https://api.github.com')",
+    "target_symbol": "requests.api.get",
+    "ground_truth_compatible": true,
+    "lineage_evidence": {
+      "source_dir": "requests/",
+      "target_dir": "src/requests/",
+      "mechanism": "package_restructure_reexported"
+    },
+    "description": "Requests moved internal modules under src/requests while keeping public top-level imports stable."
+  },
+  {
+    "id": "struct_import_change_requests_incompatible_01",
+    "repository": "psf/requests",
+    "category": "IMPORT_CHANGE",
+    "evolution_type": "HARD_IMPORT_BREAK",
+    "old_commit": "v2.20.0",
+    "target_commit": "v2.28.0",
+    "historical_snippet": "from requests.packages.urllib3.poolmanager import PoolManager\n\npm = PoolManager()",
+    "target_symbol": "urllib3.poolmanager.PoolManager",
+    "ground_truth_compatible": false,
+    "lineage_evidence": {
+      "removed_path": "requests.packages.urllib3",
+      "mechanism": "hard_import_removal"
+    },
+    "description": "Internal vendor import path removed completely without fallback or re-export."
+  },
+  {
+    "id": "struct_alias_dataclass_01",
+    "repository": "python/cpython",
+    "category": "RENAMED_ATTRIBUTE_ALIAS",
+    "evolution_type": "ATTRIBUTE_ALIAS",
+    "old_commit": "v3.9.0",
+    "target_commit": "v3.10.0",
+    "historical_snippet": "from dataclasses import dataclass\n\n@dataclass\nclass Config:\n    old_attr: int = 10\n    new_attr = old_attr",
+    "target_symbol": "dataclasses.Config.old_attr",
+    "ground_truth_compatible": true,
+    "lineage_evidence": {
+      "old_name": "old_attr",
+      "new_name": "new_attr",
+      "mechanism": "attribute_alias"
+    },
+    "description": "Attribute renamed but old attribute maintained as an alias."
+  }
+]
