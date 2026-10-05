@@ -1,47 +1,43 @@
-"""Comprehensive evaluation of repository-scale code retrieval under evolution."""
+"""Repository retrieval evaluated against one explicit target API contract."""
 
 from __future__ import annotations
 
 import ast
 import json
-import re
-from dataclasses import asdict, dataclass, field
+from dataclasses import dataclass
 from enum import Enum
 from pathlib import Path
 from typing import Any, Sequence
 
-from janus.retrieval.bm25 import RankedChunk, rank_bm25
+from janus.retrieval.bm25 import rank_bm25
 from janus.retrieval.chunker import CodeChunk
 from janus.retrieval.corpus import RepositoryChunk, RepositoryCorpus
-from janus.retrieval.dense import rank_dense
 from janus.scoring.engine import assess_compatibility
 
 
-TOKEN_PATTERN = re.compile(r"[A-Za-z_][A-Za-z0-9_]*")
-STOPWORDS = {
-    "self", "true", "false", "none", "and", "or", "not", "in", "is",
-    "for", "if", "else", "import", "from", "def", "class", "return", "pass", "lambda",
-}
-
-
 class FilterMethod(str, Enum):
-    """The five filtering baselines and methods evaluated in V3."""
+    """Supported V3 filtering methods."""
 
     RAW = "raw"
     RECENCY = "recency"
     CHANGE_ONLY = "change_only"
     STATIC_ONLY = "static_only"
-    JANUS = "janus"
+
+
+class CompatibilityStatus(str, Enum):
+    COMPATIBLE = "compatible"
+    INCOMPATIBLE = "incompatible"
+    ANALYSIS_ERROR = "analysis_error"
+    UNSUPPORTED = "unsupported"
 
 
 @dataclass(frozen=True)
 class EvaluationQuery:
-    """A developer query tied to an independently audited evolution event."""
-
     query_id: str
     audit_id: str
     case_id: str
     repo: str
+    file_path: str
     symbol: str
     query_text: str
     historical_call: str
@@ -50,35 +46,48 @@ class EvaluationQuery:
     historical_commit: str
     target_commit: str
     evolution_type: str
-    human_label: str  # "compatible" | "incompatible"
+    human_label: str
     human_reason: str
     janus_prediction: str
 
 
+@dataclass(frozen=True)
+class CompatibilityAssessment:
+    status: CompatibilityStatus
+    compatible: bool | None
+    reason: str
+
+
 @dataclass
 class SlotResult:
-    """Evaluation outcome for one retrieved slot in top-k."""
-
     chunk_id: str
     rank: int
     relevance_score: float
     repo: str
+    file_path: str
     symbol: str
+    source_commit: str
+    provenance: str
     is_target_case: bool
     is_human_audited: bool
-    ground_truth_compatible: bool
-    label_source: str  # "human_audit" or "janus_pseudolabel"
-    filter_verdicts: dict[str, bool]  # method -> keep (True) or drop (False)
+    ground_truth_compatible: bool | None
+    label_source: str
+    compatibility_mode: str
+    compatibility_status: str
+    compatibility_reason: str
+    filter_verdicts: dict[str, bool]
     filter_reasons: dict[str, str]
+    historical_source: str
+    historical_usage: str
 
 
 @dataclass
 class QueryRetrievalResult:
-    """Full retrieval and filtering record for a single evaluation query."""
-
     query: EvaluationQuery
     retriever: str
     k: int
+    candidate_pool_size: int
+    status: str
     retrieved_slots: list[SlotResult]
     target_retrieved: bool
     target_rank: int | None
@@ -86,567 +95,201 @@ class QueryRetrievalResult:
 
 
 def extract_target_params(target_def: str) -> list[str]:
-    """Extract parameter names from a target signature AST.
-
-    Excludes non-informative receiver parameters ('self', 'cls') and variadics
-    ('*args', '**kwargs'). Preserves deterministic parameter order from definition.
-    """
+    """Extract deterministic, non-variadic parameter names from a target definition."""
     try:
         mod = ast.parse(target_def)
     except SyntaxError:
         return []
-
     fn_node = None
     for node in mod.body:
         if isinstance(node, ast.ClassDef):
-            for sub in node.body:
-                if isinstance(sub, (ast.FunctionDef, ast.AsyncFunctionDef)) and sub.name == "__init__":
-                    fn_node = sub
-                    break
-            if fn_node is not None:
-                break
+            fn_node = next(
+                (sub for sub in node.body if isinstance(sub, (ast.FunctionDef, ast.AsyncFunctionDef)) and sub.name == "__init__"),
+                None,
+            )
         elif isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef)):
             fn_node = node
+        if fn_node is not None:
             break
-
-    if not fn_node:
+    if fn_node is None:
         return []
-
-    params: list[str] = []
-    for arg in getattr(fn_node.args, "posonlyargs", []):
-        if arg.arg not in {"self", "cls"}:
-            params.append(arg.arg)
-    for arg in fn_node.args.args:
-        if arg.arg not in {"self", "cls"}:
-            params.append(arg.arg)
-    for arg in fn_node.args.kwonlyargs:
-        if arg.arg not in {"self", "cls"}:
-            params.append(arg.arg)
-
-    return params
+    return [
+        arg.arg
+        for group in (getattr(fn_node.args, "posonlyargs", []), fn_node.args.args, fn_node.args.kwonlyargs)
+        for arg in group
+        if arg.arg not in {"self", "cls"}
+    ]
 
 
-def extract_target_query_text(
-    symbol: str,
-    target_definition: str,
-    max_params: int = 4,
-) -> str:
-    """Construct an un-leaked evaluation query strictly from current target-state information.
-
-    The query consists of the target callable symbol followed by up to `max_params`
-    parameter names extracted from the target signature AST (excluding self, cls,
-    *args, and **kwargs). It does NOT consult, tokenize, or derive any tokens
-    from historical calls.
-    """
-    params = extract_target_params(target_definition)
-    parts = [symbol] + params[:max_params]
-    return " ".join(parts).strip()
+def extract_target_query_text(symbol: str, target_definition: str, max_params: int = 4) -> str:
+    """Build a target-state-only query; historical usage is never an input."""
+    return " ".join([symbol] + extract_target_params(target_definition)[:max_params]).strip()
 
 
-# Backward compatibility alias
 extract_query_text = extract_target_query_text
 
 
-def build_evaluation_queries(
-    audit_path: Path | str | None = None,
-    corpus: RepositoryCorpus | None = None,
-) -> list[EvaluationQuery]:
-    """Construct the frozen primary evaluation queries from human audit cases."""
+def build_evaluation_queries(audit_path: Path | str | None = None, corpus: RepositoryCorpus | None = None) -> list[EvaluationQuery]:
+    """Build frozen audit queries and require every target to identify one corpus API."""
     if corpus is None:
         corpus = RepositoryCorpus.load_from_mined(audit_path=audit_path)
-
-    a_path = Path(audit_path) if audit_path else corpus.chunks[0].metadata.get("audit_path")
-    if not a_path or not Path(a_path).exists():
-        a_path = Path(__file__).resolve().parents[2] / "results" / "mining" / "human_audit_results.json"
-
+    a_path = Path(audit_path) if audit_path else Path(__file__).resolve().parents[2] / "results" / "mining" / "human_audit_results.json"
     with open(a_path, encoding="utf-8") as fp:
-        audit_data = json.load(fp)
+        items = json.load(fp).get("frozen_evaluation_set", {}).get("items", [])
 
-    items = audit_data.get("frozen_evaluation_set", {}).get("items", [])
     queries: list[EvaluationQuery] = []
-
+    seen_ids: set[str] = set()
     for item in items:
-        cid = item["upstream_provenance"]["case_id"]
-        chunk = corpus.get_chunk(cid)
-        symbol = chunk.symbol if chunk else item.get("symbol", "")
-        call = item["historical_call"]
-        target_def = item["target_definition"]
-        q_text = extract_target_query_text(symbol, target_def, max_params=4)
-
-        queries.append(
-            EvaluationQuery(
-                query_id=f"query-{item['audit_id']}",
-                audit_id=item["audit_id"],
-                case_id=cid,
-                repo=item["repo"],
-                symbol=symbol,
-                query_text=q_text,
-                historical_call=call,
-                historical_definition=item["historical_definition"],
-                target_definition=item["target_definition"],
-                historical_commit=item["historical_commit"],
-                target_commit=item["target_commit"],
-                evolution_type=item["evolution_type"],
-                human_label=item["human_label"],
-                human_reason=item.get("human_reason", ""),
-                janus_prediction=item.get("janus_prediction", ""),
-            )
-        )
-
+        case_id = item.get("upstream_provenance", {}).get("case_id")
+        chunk = corpus.get_chunk(case_id) if case_id else None
+        if chunk is None:
+            raise ValueError(f"Frozen audit target is missing from corpus: {case_id}")
+        if item.get("audit_id") in seen_ids:
+            raise ValueError(f"Duplicate frozen audit_id: {item['audit_id']}")
+        seen_ids.add(item["audit_id"])
+        target_def = item.get("target_definition")
+        if not isinstance(target_def, str) or not target_def.strip():
+            raise ValueError(f"Frozen audit target has no target definition: {case_id}")
+        queries.append(EvaluationQuery(
+            query_id=f"query-{item['audit_id']}", audit_id=item["audit_id"], case_id=case_id,
+            repo=chunk.repo, file_path=chunk.file_path, symbol=chunk.symbol,
+            query_text=extract_target_query_text(chunk.symbol, target_def),
+            historical_call=item["historical_call"], historical_definition=item["historical_definition"],
+            target_definition=target_def, historical_commit=item["historical_commit"],
+            target_commit=item["target_commit"], evolution_type=item["evolution_type"],
+            human_label=item["human_label"], human_reason=item.get("human_reason", ""),
+            janus_prediction=item.get("janus_prediction", ""),
+        ))
     return queries
 
 
-def evaluate_chunk_filters(
-    chunk: RepositoryChunk,
-    target_sig: str,
-    target_symbol: str,
-) -> tuple[dict[str, bool], dict[str, str]]:
-    """Compute filtering decisions for all 5 methods on one retrieved chunk."""
-    verdicts: dict[str, bool] = {}
-    reasons: dict[str, str] = {}
-
-    # A. RAW: Keep everything
-    verdicts[FilterMethod.RAW.value] = True
-    reasons[FilterMethod.RAW.value] = "Retained by raw relevance retrieval."
-
-    # B. RECENCY / LATEST: Drop historical code
-    if chunk.is_historical:
-        verdicts[FilterMethod.RECENCY.value] = False
-        reasons[FilterMethod.RECENCY.value] = "Dropped by recency heuristic: historical context discarded."
-    else:
-        verdicts[FilterMethod.RECENCY.value] = True
-        reasons[FilterMethod.RECENCY.value] = "Retained by recency heuristic: target-state context."
-
-    # C. CHANGE-ONLY: Drop if API changed
-    has_change = bool(chunk.evolution_event)
-    if has_change:
-        verdicts[FilterMethod.CHANGE_ONLY.value] = False
-        reasons[FilterMethod.CHANGE_ONLY.value] = (
-            f"Dropped by change-only heuristic: API changed ({chunk.evolution_event})."
-        )
-    else:
-        verdicts[FilterMethod.CHANGE_ONLY.value] = True
-        reasons[FilterMethod.CHANGE_ONLY.value] = "Retained by change-only heuristic: unchanged API."
-
-    # D. STATIC-ONLY & E. JANUS
-    # If the chunk calls the target symbol, assess against query's target signature.
-    # If it calls another symbol, assess against its own target signature.
-    eval_sig = target_sig if chunk.symbol == target_symbol else chunk.target_signature
-    eval_sym = target_symbol if chunk.symbol == target_symbol else chunk.symbol
-
+def assess_candidate(chunk: RepositoryChunk, query: EvaluationQuery) -> CompatibilityAssessment:
+    """Assess a candidate only when it belongs to the query's exact API contract."""
+    if (chunk.repo, chunk.file_path, chunk.symbol) != (query.repo, query.file_path, query.symbol):
+        return CompatibilityAssessment(CompatibilityStatus.UNSUPPORTED, None, "Candidate does not match the query target API.")
+    if chunk.is_variadic:
+        return CompatibilityAssessment(CompatibilityStatus.UNSUPPORTED, None, "Variadic candidate is unsupported by the V1 validator.")
     try:
-        res = assess_compatibility(
-            historical_source=chunk.historical_source,
-            target_source=eval_sig,
-            historical_usage=chunk.historical_usage,
-            function_name=eval_sym,
-        )
-        compat = res.compatible
-        reason_msg = res.reasons[0] if res.reasons else "Assessed by V1 compatibility engine."
+        result = assess_compatibility(chunk.historical_source, query.target_definition, chunk.historical_usage, query.symbol)
     except Exception as exc:
-        compat = False
-        reason_msg = f"Analysis exception: {exc}"
-
-    # D. STATIC-ONLY verdict
-    verdicts[FilterMethod.STATIC_ONLY.value] = compat
-    reasons[FilterMethod.STATIC_ONLY.value] = reason_msg
-
-    # E. JANUS verdict (V1 gate)
-    verdicts[FilterMethod.JANUS.value] = compat
-    reasons[FilterMethod.JANUS.value] = reason_msg
-
-    return verdicts, reasons
+        return CompatibilityAssessment(CompatibilityStatus.ANALYSIS_ERROR, None, f"Compatibility analysis failed: {type(exc).__name__}: {exc}")
+    if result.compatible:
+        return CompatibilityAssessment(CompatibilityStatus.COMPATIBLE, True, result.reasons[0])
+    return CompatibilityAssessment(CompatibilityStatus.INCOMPATIBLE, False, result.reasons[0])
 
 
-def run_repository_retrieval(
-    corpus: RepositoryCorpus,
-    queries: Sequence[EvaluationQuery],
-    retriever_type: str = "bm25",
-    k: int = 5,
-    scope: str = "repository",  # "repository" or "global"
-) -> list[QueryRetrievalResult]:
-    """Execute retrieval and multi-baseline filtering for all queries."""
-    results: list[QueryRetrievalResult] = []
+def evaluate_chunk_filters(chunk: RepositoryChunk, query: EvaluationQuery) -> tuple[dict[str, bool], dict[str, str], CompatibilityAssessment]:
+    """Evaluate supported filters without converting analysis failures into incompatibility."""
+    assessment = assess_candidate(chunk, query)
+    verdicts = {FilterMethod.RAW.value: True, FilterMethod.RECENCY.value: not chunk.is_historical, FilterMethod.CHANGE_ONLY.value: not bool(chunk.evolution_event)}
+    reasons = {
+        FilterMethod.RAW.value: "Retained by raw relevance retrieval.",
+        FilterMethod.RECENCY.value: "Retained by recency heuristic: target-state context." if not chunk.is_historical else "Dropped by recency heuristic: historical context discarded.",
+        FilterMethod.CHANGE_ONLY.value: "Retained by change-only heuristic: unchanged API." if not chunk.evolution_event else f"Dropped by change-only heuristic: API changed ({chunk.evolution_event}).",
+    }
+    verdicts[FilterMethod.STATIC_ONLY.value] = assessment.compatible is True
+    reasons[FilterMethod.STATIC_ONLY.value] = assessment.reason
+    return verdicts, reasons, assessment
 
-    # Pre-build dense index if requested
-    dense_retrievers: dict[str, Any] = {}
+
+def _query_candidates(corpus: RepositoryCorpus, query: EvaluationQuery) -> list[RepositoryChunk]:
+    """Restrict retrieval to the exact repository API represented by the query."""
+    return [chunk for chunk in corpus.get_repo_chunks(query.repo) if (chunk.file_path, chunk.symbol) == (query.file_path, query.symbol)]
+
+
+def run_repository_retrieval(corpus: RepositoryCorpus, queries: Sequence[EvaluationQuery], retriever_type: str = "bm25", k: int = 5, scope: str = "repository") -> list[QueryRetrievalResult]:
+    """Retrieve historical usages for each exact target API and assess them against it."""
+    if scope != "repository":
+        raise ValueError("Only exact repository API retrieval is supported")
+    if retriever_type not in {"bm25", "dense"}:
+        raise ValueError(f"Unknown retriever type: {retriever_type}")
+    dense_retrievers: dict[tuple[str, str, str], Any] = {}
     if retriever_type == "dense":
         from janus.retrieval.dense import DenseRetriever
+        for query in queries:
+            key = (query.repo, query.file_path, query.symbol)
+            if key not in dense_retrievers:
+                dense_retrievers[key] = DenseRetriever.index(_query_candidates(corpus, query))
 
-        if scope == "repository":
-            for repo, r_chunks in corpus.chunks_by_repo.items():
-                dense_retrievers[repo] = DenseRetriever.index(r_chunks)
-        else:
-            dense_retrievers["all"] = DenseRetriever.index(corpus.chunks)
-
-    for q in queries:
-        if scope == "repository":
-            pool: Sequence[CodeChunk] = corpus.get_repo_chunks(q.repo)
-        else:
-            pool = corpus.chunks
-
-        if retriever_type == "bm25":
-            ranked_chunks = rank_bm25(q.query_text, list(pool), k=k)
-        elif retriever_type == "dense":
-            rtr = dense_retrievers[q.repo if scope == "repository" else "all"]
-            ranked_chunks = rtr.query(q.query_text, k=k)
-        else:
-            raise ValueError(f"Unknown retriever type: {retriever_type}")
-
-        slot_results: list[SlotResult] = []
-        target_rank: int | None = None
-
-        for rc in ranked_chunks:
-            chunk = corpus.get_chunk(rc.chunk.chunk_id) or rc.chunk
-            is_target = chunk.chunk_id == q.case_id
+    results: list[QueryRetrievalResult] = []
+    for query in queries:
+        candidates = _query_candidates(corpus, query)
+        if not candidates:
+            results.append(QueryRetrievalResult(query, retriever_type, k, 0, "candidate_pool_empty", [], False, None, 0.0))
+            continue
+        ranked = rank_bm25(query.query_text, candidates, k) if retriever_type == "bm25" else dense_retrievers[(query.repo, query.file_path, query.symbol)].query(query.query_text, k)
+        slots: list[SlotResult] = []
+        target_rank = None
+        for ranked_chunk in ranked:
+            chunk = ranked_chunk.chunk
+            verdicts, reasons, assessment = evaluate_chunk_filters(chunk, query)
+            is_target = chunk.chunk_id == query.case_id
             if is_target:
-                target_rank = rc.rank
-
-            # Determine ground truth compatibility
-            is_audit = getattr(chunk, "is_human_audited", False)
-            if is_target:
-                gt_comp = q.human_label == "compatible"
-                lbl_src = "human_audit"
-            elif is_audit:
-                gt_comp = getattr(chunk, "ground_truth_compatible", True)
-                lbl_src = "human_audit"
-            else:
-                gt_comp = getattr(chunk, "ground_truth_compatible", True)
-                lbl_src = "janus_pseudolabel"
-
-            verdicts, reasons = evaluate_chunk_filters(
-                chunk=chunk,
-                target_sig=q.target_definition,
-                target_symbol=q.symbol,
-            )
-
-            slot_results.append(
-                SlotResult(
-                    chunk_id=chunk.chunk_id,
-                    rank=rc.rank,
-                    relevance_score=rc.relevance_score,
-                    repo=getattr(chunk, "repo", q.repo),
-                    symbol=getattr(chunk, "symbol", q.symbol),
-                    is_target_case=is_target,
-                    is_human_audited=is_audit or is_target,
-                    ground_truth_compatible=gt_comp,
-                    label_source=lbl_src,
-                    filter_verdicts=verdicts,
-                    filter_reasons=reasons,
-                )
-            )
-
-        rr = 1.0 / target_rank if target_rank is not None else 0.0
-        results.append(
-            QueryRetrievalResult(
-                query=q,
-                retriever=retriever_type,
-                k=k,
-                retrieved_slots=slot_results,
-                target_retrieved=target_rank is not None,
-                target_rank=target_rank,
-                reciprocal_rank=rr,
-            )
-        )
-
+                target_rank = ranked_chunk.rank
+            slots.append(SlotResult(
+                chunk_id=chunk.chunk_id, rank=ranked_chunk.rank, relevance_score=ranked_chunk.relevance_score,
+                repo=chunk.repo, file_path=chunk.file_path, symbol=chunk.symbol, source_commit=chunk.source_commit,
+                provenance=chunk.provenance, is_target_case=is_target, is_human_audited=chunk.is_human_audited,
+                ground_truth_compatible=(query.human_label == "compatible") if is_target else None,
+                label_source="human_audit" if is_target else "not_independently_labeled",
+                compatibility_mode="v1_static_signature", compatibility_status=assessment.status.value,
+                compatibility_reason=assessment.reason, filter_verdicts=verdicts, filter_reasons=reasons,
+                historical_source=chunk.historical_source, historical_usage=chunk.historical_usage,
+            ))
+        results.append(QueryRetrievalResult(query, retriever_type, k, len(candidates), "ok", slots, target_rank is not None, target_rank, 1.0 / target_rank if target_rank else 0.0))
     return results
 
 
-def compute_retrieval_metrics(
-    query_results: Sequence[QueryRetrievalResult],
-) -> dict[str, Any]:
-    """Compute primary retrieval, filtering, and comparative metrics."""
-    total_queries = len(query_results)
-    if total_queries == 0:
+def compute_retrieval_metrics(query_results: Sequence[QueryRetrievalResult]) -> dict[str, Any]:
+    """Compute metrics only where a frozen human label exists: the target slot."""
+    if not query_results:
         return {}
-
-    k = query_results[0].k
-    retriever = query_results[0].retriever
-
-    # 1. Retrieval Quality Metrics (Recall@k, MRR)
-    target_hits = sum(1 for qr in query_results if qr.target_retrieved)
-    recall_at_k = target_hits / total_queries
-    mrr = sum(qr.reciprocal_rank for qr in query_results) / total_queries
-
-    # 2. Slot-Level Incompatibility Rates Before vs After
-    total_slots = sum(len(qr.retrieved_slots) for qr in query_results)
-
-    raw_incomp_slots = sum(
-        1 for qr in query_results for s in qr.retrieved_slots if not s.ground_truth_compatible
-    )
-    janus_incomp_slots = sum(
-        1 for qr in query_results for s in qr.retrieved_slots
-        if not s.ground_truth_compatible and s.filter_verdicts.get(FilterMethod.JANUS.value, False)
-    )
-    static_incomp_slots = sum(
-        1 for qr in query_results for s in qr.retrieved_slots
-        if not s.ground_truth_compatible and s.filter_verdicts.get(FilterMethod.STATIC_ONLY.value, False)
-    )
-    recency_incomp_slots = sum(
-        1 for qr in query_results for s in qr.retrieved_slots
-        if not s.ground_truth_compatible and s.filter_verdicts.get(FilterMethod.RECENCY.value, False)
-    )
-    change_incomp_slots = sum(
-        1 for qr in query_results for s in qr.retrieved_slots
-        if not s.ground_truth_compatible and s.filter_verdicts.get(FilterMethod.CHANGE_ONLY.value, False)
-    )
-
-    # 3. Query-Level Incompatibility Rates
-    def queries_with_incompatible(method: str) -> int:
-        count = 0
-        for qr in query_results:
-            has_incomp = any(
-                (not s.ground_truth_compatible) and s.filter_verdicts.get(method, False)
-                for s in qr.retrieved_slots
-            )
-            if has_incomp:
-                count += 1
-        return count
-
-    raw_incomp_queries = queries_with_incompatible(FilterMethod.RAW.value)
-    janus_incomp_queries = queries_with_incompatible(FilterMethod.JANUS.value)
-    static_incomp_queries = queries_with_incompatible(FilterMethod.STATIC_ONLY.value)
-    recency_incomp_queries = queries_with_incompatible(FilterMethod.RECENCY.value)
-    change_incomp_queries = queries_with_incompatible(FilterMethod.CHANGE_ONLY.value)
-
-    # 4. Primary Human-Audited Target Cases Analysis
-    incompat_target_queries = [qr for qr in query_results if qr.query.human_label == "incompatible"]
-    compat_target_queries = [qr for qr in query_results if qr.query.human_label == "compatible"]
-
-    harmful_surfaced = sum(1 for qr in incompat_target_queries if qr.target_retrieved)
-    useful_surfaced = sum(1 for qr in compat_target_queries if qr.target_retrieved)
-
-    # Harmful Removal: proportion of surfaced harmful chunks dropped
-    def harmful_dropped_count(method: str) -> int:
-        count = 0
-        for qr in incompat_target_queries:
-            target_slot = next((s for s in qr.retrieved_slots if s.is_target_case), None)
-            if target_slot and not target_slot.filter_verdicts.get(method, True):
-                count += 1
-        return count
-
-    # Useful Retention: proportion of surfaced useful chunks kept
-    def useful_retained_count(method: str) -> int:
-        count = 0
-        for qr in compat_target_queries:
-            target_slot = next((s for s in qr.retrieved_slots if s.is_target_case), None)
-            if target_slot and target_slot.filter_verdicts.get(method, False):
-                count += 1
-        return count
-
-    janus_harmful_dropped = harmful_dropped_count(FilterMethod.JANUS.value)
-    static_harmful_dropped = harmful_dropped_count(FilterMethod.STATIC_ONLY.value)
-    recency_harmful_dropped = harmful_dropped_count(FilterMethod.RECENCY.value)
-    change_harmful_dropped = harmful_dropped_count(FilterMethod.CHANGE_ONLY.value)
-
-    janus_useful_retained = useful_retained_count(FilterMethod.JANUS.value)
-    static_useful_retained = useful_retained_count(FilterMethod.STATIC_ONLY.value)
-    recency_useful_retained = useful_retained_count(FilterMethod.RECENCY.value)
-    change_useful_retained = useful_retained_count(FilterMethod.CHANGE_ONLY.value)
-
-    harmful_removal_rate_janus = (
-        janus_harmful_dropped / harmful_surfaced if harmful_surfaced > 0 else 1.0
-    )
-    harmful_removal_rate_static = (
-        static_harmful_dropped / harmful_surfaced if harmful_surfaced > 0 else 1.0
-    )
-    harmful_removal_rate_recency = (
-        recency_harmful_dropped / harmful_surfaced if harmful_surfaced > 0 else 1.0
-    )
-    harmful_removal_rate_change = (
-        change_harmful_dropped / harmful_surfaced if harmful_surfaced > 0 else 1.0
-    )
-
-    useful_retention_rate_janus = (
-        janus_useful_retained / useful_surfaced if useful_surfaced > 0 else 1.0
-    )
-    useful_retention_rate_static = (
-        static_useful_retained / useful_surfaced if useful_surfaced > 0 else 1.0
-    )
-    useful_retention_rate_recency = (
-        recency_useful_retained / useful_surfaced if useful_surfaced > 0 else 0.0
-    )
-    useful_retention_rate_change = (
-        change_useful_retained / useful_surfaced if useful_surfaced > 0 else 0.0
-    )
-
-    # 5. Disagreements: STATIC-ONLY vs JANUS
-    total_compared_slots = 0
-    disagreements = 0
-    for qr in query_results:
-        for s in qr.retrieved_slots:
-            total_compared_slots += 1
-            if s.filter_verdicts[FilterMethod.STATIC_ONLY.value] != s.filter_verdicts[FilterMethod.JANUS.value]:
-                disagreements += 1
-
+    targets = [next((slot for slot in result.retrieved_slots if slot.is_target_case), None) for result in query_results]
+    audited = [(result, slot) for result, slot in zip(query_results, targets) if slot is not None]
+    assessed = [(result, slot) for result, slot in audited if slot.compatibility_status in {CompatibilityStatus.COMPATIBLE.value, CompatibilityStatus.INCOMPATIBLE.value}]
+    harmful = [(result, slot) for result, slot in assessed if result.query.human_label == "incompatible"]
+    useful = [(result, slot) for result, slot in assessed if result.query.human_label == "compatible"]
+    kept_harmful = sum(slot.filter_verdicts[FilterMethod.STATIC_ONLY.value] for _, slot in harmful)
+    kept_useful = sum(slot.filter_verdicts[FilterMethod.STATIC_ONLY.value] for _, slot in useful)
+    status_counts = {status.value: sum(slot.compatibility_status == status.value for result in query_results for slot in result.retrieved_slots) for status in CompatibilityStatus}
+    total = len(query_results)
+    hits = sum(result.target_retrieved for result in query_results)
     return {
-        "k": k,
-        "retriever": retriever,
-        "total_queries": total_queries,
-        "total_slots": total_slots,
-        "retrieval_performance": {
-            "target_hits": target_hits,
-            "recall_at_k": recall_at_k,
-            "mrr": mrr,
+        "k": query_results[0].k, "retriever": query_results[0].retriever, "total_queries": total,
+        "candidate_pool_empty_count": sum(result.status != "ok" for result in query_results),
+        "retrieval_performance": {"target_hits": hits, "recall_at_k": hits / total if total else 0.0, "mrr": sum(result.reciprocal_rank for result in query_results) / total if total else 0.0},
+        "target_filtering": {
+            "human_labeled_target_slots": len(audited), "assessed_human_labeled_target_slots": len(assessed), "harmful_target_slots": len(harmful), "useful_target_slots": len(useful),
+            "static_only_harmful_kept": kept_harmful, "static_only_harmful_removal_rate": 1 - kept_harmful / len(harmful) if harmful else None,
+            "static_only_useful_kept": kept_useful, "static_only_useful_retention_rate": kept_useful / len(useful) if useful else None,
         },
-        "slot_incompatible_at_k": {
-            "raw": raw_incomp_slots / total_slots if total_slots else 0.0,
-            "raw_count": raw_incomp_slots,
-            "janus": janus_incomp_slots / total_slots if total_slots else 0.0,
-            "janus_count": janus_incomp_slots,
-            "static_only": static_incomp_slots / total_slots if total_slots else 0.0,
-            "static_only_count": static_incomp_slots,
-            "recency": recency_incomp_slots / total_slots if total_slots else 0.0,
-            "change_only": change_incomp_slots / total_slots if total_slots else 0.0,
-        },
-        "query_incompatible_rate": {
-            "raw": raw_incomp_queries / total_queries,
-            "raw_count": raw_incomp_queries,
-            "janus": janus_incomp_queries / total_queries,
-            "janus_count": janus_incomp_queries,
-            "static_only": static_incomp_queries / total_queries,
-            "static_only_count": static_incomp_queries,
-            "recency": recency_incomp_queries / total_queries,
-            "change_only": change_incomp_queries / total_queries,
-        },
-        "harmful_retrieval_removal_rate": {
-            "harmful_surfaced_count": harmful_surfaced,
-            "janus": harmful_removal_rate_janus,
-            "janus_dropped": janus_harmful_dropped,
-            "static_only": harmful_removal_rate_static,
-            "recency": harmful_removal_rate_recency,
-            "change_only": harmful_removal_rate_change,
-        },
-        "compatible_historical_retention_rate": {
-            "useful_surfaced_count": useful_surfaced,
-            "janus": useful_retention_rate_janus,
-            "janus_retained": janus_useful_retained,
-            "static_only": useful_retention_rate_static,
-            "recency": useful_retention_rate_recency,
-            "change_only": useful_retention_rate_change,
-        },
-        "useful_old_code_loss_rate": {
-            "janus": 1.0 - useful_retention_rate_janus,
-            "static_only": 1.0 - useful_retention_rate_static,
-            "recency": 1.0 - useful_retention_rate_recency,
-            "change_only": 1.0 - useful_retention_rate_change,
-        },
-        "static_only_vs_janus": {
-            "compared_slots": total_compared_slots,
-            "disagreements": disagreements,
-            "disagreement_rate": disagreements / total_compared_slots if total_compared_slots else 0.0,
-            "identical": disagreements == 0,
-        },
+        "candidate_assessment_status_counts": status_counts,
+        "metric_scope": "Target filtering metrics use only retrieved frozen human-audited target cases; non-target candidates have no independent compatibility label.",
     }
 
 
-def compute_metrics_by_repository(
-    query_results: Sequence[QueryRetrievalResult],
-) -> dict[str, Any]:
-    """Compute retrieval and filtering metrics grouped by repository."""
-    by_repo: dict[str, list[QueryRetrievalResult]] = {}
-    for qr in query_results:
-        by_repo.setdefault(qr.query.repo, []).append(qr)
-
-    return {repo: compute_retrieval_metrics(qrs) for repo, qrs in sorted(by_repo.items())}
+def compute_metrics_by_repository(query_results: Sequence[QueryRetrievalResult]) -> dict[str, Any]:
+    return {repo: compute_retrieval_metrics([result for result in query_results if result.query.repo == repo]) for repo in sorted({result.query.repo for result in query_results})}
 
 
-def compute_metrics_by_evolution_type(
-    query_results: Sequence[QueryRetrievalResult],
-) -> dict[str, Any]:
-    """Compute retrieval and filtering metrics grouped by API evolution type."""
-    by_type: dict[str, list[QueryRetrievalResult]] = {}
-    for qr in query_results:
-        by_type.setdefault(qr.query.evolution_type, []).append(qr)
-
-    return {etype: compute_retrieval_metrics(qrs) for etype, qrs in sorted(by_type.items())}
-
+def compute_metrics_by_evolution_type(query_results: Sequence[QueryRetrievalResult]) -> dict[str, Any]:
+    return {event: compute_retrieval_metrics([result for result in query_results if result.query.evolution_type == event]) for event in sorted({result.query.evolution_type for result in query_results})}
 
 
 def analyze_errors(query_results: Sequence[QueryRetrievalResult]) -> dict[str, Any]:
-    """Extract and categorize retrieval misses and filtering failures."""
-    retrieval_misses: list[dict[str, Any]] = []
-    filtering_false_positives: list[dict[str, Any]] = []  # Incompatible kept
-    filtering_false_negatives: list[dict[str, Any]] = []  # Compatible dropped
-
-    for qr in query_results:
-        # Check retrieval miss
-        if not qr.target_retrieved:
-            retrieval_misses.append(
-                {
-                    "audit_id": qr.query.audit_id,
-                    "case_id": qr.query.case_id,
-                    "repo": qr.query.repo,
-                    "symbol": qr.query.symbol,
-                    "query": qr.query.query_text,
-                    "human_label": qr.query.human_label,
-                    "reason": "Target historical chunk not retrieved in top-k",
-                }
-            )
-
-        # Check filtering on target chunk if retrieved
-        target_slot = next((s for s in qr.retrieved_slots if s.is_target_case), None)
-        if target_slot:
-            human_label = qr.query.human_label
-            janus_verdict = target_slot.filter_verdicts[FilterMethod.JANUS.value]
-
-            # False Positive: human says incompatible, but filter kept it
-            if human_label == "incompatible" and janus_verdict is True:
-                fail_cat = "positional_semantic_drift"
-                note = (
-                    "Positional semantic drift: Arguments passed positionally matched "
-                    "parameter count, but mapped to different parameters in the new signature."
-                )
-                filtering_false_positives.append(
-                    {
-                        "audit_id": qr.query.audit_id,
-                        "case_id": qr.query.case_id,
-                        "repo": qr.query.repo,
-                        "symbol": qr.query.symbol,
-                        "query": qr.query.query_text,
-                        "rank": target_slot.rank,
-                        "human_label": human_label,
-                        "filtering_decision": "KEEP",
-                        "failure_category": fail_cat,
-                        "explanation": note,
-                        "human_reason": qr.query.human_reason,
-                    }
-                )
-
-            # False Negative: human says compatible, but filter dropped it
-            elif human_label == "compatible" and janus_verdict is False:
-                fail_cat = "framework_mediated_invocation"
-                note = (
-                    "Framework-mediated invocation: Decorated function (e.g. hypothesis @composite) "
-                    "receives arguments via runtime injection, which static analysis treated as missing."
-                )
-                filtering_false_negatives.append(
-                    {
-                        "audit_id": qr.query.audit_id,
-                        "case_id": qr.query.case_id,
-                        "repo": qr.query.repo,
-                        "symbol": qr.query.symbol,
-                        "query": qr.query.query_text,
-                        "rank": target_slot.rank,
-                        "human_label": human_label,
-                        "filtering_decision": "DROP",
-                        "failure_category": fail_cat,
-                        "explanation": note,
-                        "human_reason": qr.query.human_reason,
-                    }
-                )
-
-    return {
-        "summary": {
-            "retrieval_misses_count": len(retrieval_misses),
-            "filtering_false_positives_count": len(filtering_false_positives),
-            "filtering_false_negatives_count": len(filtering_false_negatives),
-            "known_v1_limitations_observed": {
-                "positional_semantic_drift": len(filtering_false_positives),
-                "framework_mediated_invocation": len(filtering_false_negatives),
-            },
-        },
-        "retrieval_misses": retrieval_misses,
-        "filtering_false_positives": filtering_false_positives,
-        "filtering_false_negatives": filtering_false_negatives,
-    }
+    """Report misses, target-label disagreements, and operational analysis failures separately."""
+    misses = []
+    false_positives = []
+    false_negatives = []
+    analysis_failures = []
+    for result in query_results:
+        target = next((slot for slot in result.retrieved_slots if slot.is_target_case), None)
+        if target is None:
+            misses.append({"audit_id": result.query.audit_id, "case_id": result.query.case_id, "reason": "Target historical chunk not retrieved in top-k"})
+        elif target.compatibility_status == CompatibilityStatus.ANALYSIS_ERROR.value:
+            analysis_failures.append({"audit_id": result.query.audit_id, "case_id": result.query.case_id, "reason": target.compatibility_reason})
+        elif result.query.human_label == "incompatible" and target.filter_verdicts[FilterMethod.STATIC_ONLY.value]:
+            false_positives.append({"audit_id": result.query.audit_id, "case_id": result.query.case_id, "reason": result.query.human_reason})
+        elif result.query.human_label == "compatible" and not target.filter_verdicts[FilterMethod.STATIC_ONLY.value]:
+            false_negatives.append({"audit_id": result.query.audit_id, "case_id": result.query.case_id, "reason": result.query.human_reason})
+    return {"summary": {"retrieval_misses_count": len(misses), "filtering_false_positives_count": len(false_positives), "filtering_false_negatives_count": len(false_negatives), "analysis_failures_count": len(analysis_failures)}, "retrieval_misses": misses, "filtering_false_positives": false_positives, "filtering_false_negatives": false_negatives, "analysis_failures": analysis_failures}

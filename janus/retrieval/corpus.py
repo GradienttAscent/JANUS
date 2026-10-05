@@ -67,6 +67,16 @@ class RepositoryCorpus:
         h_path = Path(handoff_path) if handoff_path else HANDOFF_PATH
         a_path = Path(audit_path) if audit_path else AUDIT_PATH
 
+        if not bench_dir.is_dir():
+            raise ValueError(f"Mined benchmark directory does not exist: {bench_dir}")
+        if not h_path.is_file():
+            raise ValueError(f"V3 handoff does not exist: {h_path}")
+        if not a_path.is_file():
+            raise ValueError(f"Human audit does not exist: {a_path}")
+
+        with open(h_path, encoding="utf-8") as fp:
+            handoff_data = json.load(fp)
+
         audit_map: dict[str, dict[str, Any]] = {}
         if a_path.exists():
             with open(a_path, encoding="utf-8") as fp:
@@ -77,7 +87,10 @@ class RepositoryCorpus:
                     audit_map[case_id] = item
 
         cases: list[dict[str, Any]] = []
-        for file in sorted(bench_dir.glob("*_cases.json")):
+        case_files = sorted(bench_dir.glob("*_cases.json"))
+        if not case_files:
+            raise ValueError(f"No mined case files found in: {bench_dir}")
+        for file in case_files:
             with open(file, encoding="utf-8") as fp:
                 cases.extend(json.load(fp))
 
@@ -89,7 +102,11 @@ class RepositoryCorpus:
         variadic_chunks: list[RepositoryChunk] = []
 
         for c in cases:
+            if not isinstance(c, dict) or not c.get("case_id"):
+                raise ValueError("Mined case is missing a non-empty case_id")
             case_id = str(c["case_id"])
+            if case_id in chunks_by_id:
+                raise ValueError(f"Duplicate mined case_id: {case_id}")
             repo = str(c.get("repository", ""))
             hist_commit = str(c.get("historical_commit", ""))
             tgt_commit = str(c.get("target_commit", ""))
@@ -162,6 +179,13 @@ class RepositoryCorpus:
                 decidable_chunks.append(chunk)
             if is_variadic:
                 variadic_chunks.append(chunk)
+
+        expected_pool = handoff_data.get("retrieval_corpus_pool", {})
+        expected_total = expected_pool.get("total_mined_historical_usages")
+        expected_decidable = expected_pool.get("decidable_candidate_usages")
+        expected_variadic = expected_pool.get("unsupported_uncertain_variadic_cases")
+        if expected_total != len(chunks) or expected_decidable != len(decidable_chunks) or expected_variadic != len(variadic_chunks):
+            raise ValueError("Mined corpus does not match the V3 handoff partition")
 
         return cls(
             chunks=chunks,

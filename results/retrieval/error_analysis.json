@@ -1,1305 +1,629 @@
 {
+  "artifact_version": 2,
   "status": "v3_error_analysis_complete",
+  "compatibility_mode": "v1_static_signature",
+  "input_manifest_sha256": {
+    "benchmark/mined/click_cases.json": "38db19e224e6e1efa1154b8a1efc34b4a5cc47041d61d8160344c6e1c86fe081",
+    "benchmark/mined/dateutil_cases.json": "3e5737f312bf234365e6d7837ae548e010233918251b4cd7e0f654c789ff084d",
+    "benchmark/mined/flask_cases.json": "ac7483d0bd5f3e4839631851e6e09c86998aedb00f261960736f1e8ac0aafa38",
+    "benchmark/mined/itsdangerous_cases.json": "1e95135702ee0b418c4c622c79a1167b4927e91b00549d0a684345ce846b6bec",
+    "benchmark/mined/jinja_cases.json": "8761685e477f3628ba867e087deb9e0606f19d568fafe715ab6120b8a144e934",
+    "benchmark/mined/packaging_cases.json": "942b03f386ee518e7c59181fa4c89a5aa0cc3427b3bdd5c21b0951e2d8a7160e",
+    "benchmark/mined/requests_cases.json": "0d507b8c33e2d20a16f35cfb220ef3fe36ea4538d488c1399224f638ba35e821",
+    "benchmark/mined/urllib3_cases.json": "ed2ca2e8ee48247ca4e9392dba02cb1712bfffdeb42fa8696a7feca4b629abcd",
+    "benchmark/mined/werkzeug_cases.json": "618b94ee62cee4b32d622b5600b6adce08c47aedb857e18de6ee551864b8f5c2",
+    "results/mining/human_audit_results.json": "e5bd07ed361e9251252babcadf2233c92401274a2f99930d51fe7bfd7edfa708",
+    "results/mining/v3_handoff.json": "6e89a9151d646d995f3e5b07226a0dd991d678524eb3c5ca22313236b55294ca"
+  },
   "analysis_notes": {
-    "positional_semantic_drift": "Known V1 limitation where arguments passed positionally match target parameter count but bind to different parameters. Observed in werkzeug cases (V2-HA-063, V2-HA-067, V2-HA-071).",
-    "framework_mediated_invocation": "Known V1 limitation where framework decorators (e.g. hypothesis @composite) supply arguments at runtime. Static analysis marks omitted arguments as missing. Observed in packaging cases (V2-HA-016, V2-HA-018)."
+    "scope": "Only target slots have independent human labels; analysis failures are reported separately from incompatible calls."
   },
   "error_analysis_by_retriever": {
     "bm25": {
-      "k5": {
+      "k1": {
         "summary": {
-          "retrieval_misses_count": 39,
-          "filtering_false_positives_count": 2,
+          "retrieval_misses_count": 71,
+          "filtering_false_positives_count": 0,
           "filtering_false_negatives_count": 0,
-          "known_v1_limitations_observed": {
-            "positional_semantic_drift": 2,
-            "framework_mediated_invocation": 0
-          }
+          "analysis_failures_count": 0
         },
         "retrieval_misses": [
           {
+            "audit_id": "V2-HA-001",
+            "case_id": "click-9dd12077eed3-9e0d0b26d9c2-src-click-core-py-group-07",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-002",
+            "case_id": "dateutil-611189232184-549dcc81b57d-dateutil-tz-py-tzfile-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
             "audit_id": "V2-HA-003",
             "case_id": "urllib3-69f16a0c5553-3d7f98b07b6e-urllib3-util-retry-py-retry-08",
-            "repo": "urllib3",
-            "symbol": "Retry",
-            "query": "Retry total connect read redirect",
-            "human_label": "compatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-004",
             "case_id": "urllib3-33a29c5e34ee-8c7a43b4a4ca-src-urllib3-poolmanager-py-proxymanager-05",
-            "repo": "urllib3",
-            "symbol": "ProxyManager",
-            "query": "ProxyManager proxy_url num_pools headers proxy_headers",
-            "human_label": "compatible",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-005",
+            "case_id": "jinja-95632c4dae69-31bbd9e34d2c-jinja2-exceptions-py-templatenotfound-02",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-007",
             "case_id": "flask-d625d411047f-7c40aa9e50d9-flask-cli-py-locate-app-04",
-            "repo": "flask",
-            "symbol": "locate_app",
-            "query": "locate_app script_info app_id raise_if_not_found",
-            "human_label": "compatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-010",
             "case_id": "werkzeug-daad95172be6-33c50d2a6324-werkzeug-compat-py-to-unicode-02",
-            "repo": "werkzeug",
-            "symbol": "to_unicode",
-            "query": "to_unicode x charset errors allow_none_charset",
-            "human_label": "compatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-011",
             "case_id": "urllib3-da106d802a21-d48061505e72-src-urllib3-util-ssl-py-create-urllib3-context-08",
-            "repo": "urllib3",
-            "symbol": "create_urllib3_context",
-            "query": "create_urllib3_context ssl_version cert_reqs options ciphers",
-            "human_label": "compatible",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-012",
+            "case_id": "dateutil-04d9c2ea3e03-1b678d4bf598-dateutil-parser-parser-py-timelex-02",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-013",
             "case_id": "click-fde47b4b4f97-5961d31fb566-src-click-core-py-option-03",
-            "repo": "click",
-            "symbol": "Option",
-            "query": "Option param_decls show_default prompt confirmation_prompt",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-016",
-            "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-release-versions-08",
-            "repo": "packaging",
-            "symbol": "release_versions",
-            "query": "release_versions draw min_segments allow_epoch",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-017",
-            "case_id": "click-537e51eb7812-52f9d9b68893-click-termui-impl-py-nullpager-02",
-            "repo": "click",
-            "symbol": "_nullpager",
-            "query": "_nullpager stream text color",
-            "human_label": "incompatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-018",
-            "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-specifier-sets-06",
-            "repo": "packaging",
-            "symbol": "specifier_sets",
-            "query": "specifier_sets draw vary_prereleases",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-022",
-            "case_id": "requests-ad65b0cb1912-85400d8d6751-requests-utils-py-get-environ-proxies-02",
-            "repo": "requests",
-            "symbol": "get_environ_proxies",
-            "query": "get_environ_proxies url no_proxy",
-            "human_label": "incompatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-023",
-            "case_id": "click-537e51eb7812-52f9d9b68893-click-termui-impl-py-pipepager-02",
-            "repo": "click",
-            "symbol": "_pipepager",
-            "query": "_pipepager text cmd color",
-            "human_label": "incompatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-033",
-            "case_id": "click-77ce48f8d7d3-0103c9570650-tests-test-termui-py-create-progress-08",
-            "repo": "click",
-            "symbol": "_create_progress",
-            "query": "_create_progress length",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-034",
-            "case_id": "urllib3-17aacb60ea36-c6629d4612b5-dummyserver-server-py-tornadoserverthread-03",
-            "repo": "urllib3",
-            "symbol": "TornadoServerThread",
-            "query": "TornadoServerThread host port scheme certs",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-035",
-            "case_id": "click-948d7a707a0a-0e0c00324a5a-src-click-testing-py-clirunner-04",
-            "repo": "click",
-            "symbol": "CliRunner",
-            "query": "CliRunner charset env echo_stdin",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-038",
-            "case_id": "werkzeug-11cf4006304e-9c2be3c7d6a1-werkzeug-datastructures-py-headers-08",
-            "repo": "werkzeug",
-            "symbol": "Headers",
-            "query": "Headers defaults",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-042",
-            "case_id": "urllib3-494213c96915-c67c0949e9c9-src-urllib3-util-retry-py-retry-02",
-            "repo": "urllib3",
-            "symbol": "Retry",
-            "query": "Retry total connect read redirect",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-044",
-            "case_id": "urllib3-f28041449069-54d26d62547a-urllib3-response-py-httpresponse-04",
-            "repo": "urllib3",
-            "symbol": "HTTPResponse",
-            "query": "HTTPResponse body headers status version",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-049",
-            "case_id": "urllib3-fc76bcb911ef-6568c5950208-src-urllib3-util-ssl-py-is-has-never-check-common-name-reliable-01",
-            "repo": "urllib3",
-            "symbol": "_is_has_never_check_common_name_reliable",
-            "query": "_is_has_never_check_common_name_reliable openssl_version",
-            "human_label": "incompatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-057",
-            "case_id": "click-c5cced7b3096-c69643b60cf9-src-click-termui-impl-py-nullpager-01",
-            "repo": "click",
-            "symbol": "_nullpager",
-            "query": "_nullpager stream color",
-            "human_label": "incompatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-061",
-            "case_id": "werkzeug-6c11af5ab0b0-b01ff62f2867-src-werkzeug-utils-py-send-file-02",
-            "repo": "werkzeug",
-            "symbol": "send_file",
-            "query": "send_file path_or_file environ mimetype as_attachment",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-063",
-            "case_id": "werkzeug-7842df853bed-4f0fe2944342-werkzeug-urls-py-url-quote-03",
-            "repo": "werkzeug",
-            "symbol": "url_quote",
-            "query": "url_quote string encoding safe errors",
-            "human_label": "incompatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-064",
-            "case_id": "jinja-f76c3edf2b2b-2319cd540991-jinja2-filters-py-make-attrgetter-05",
-            "repo": "jinja",
-            "symbol": "make_attrgetter",
-            "query": "make_attrgetter environment attribute default postprocess",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-068",
-            "case_id": "urllib3-b34619f94ece-52392654b301-src-urllib3-response-py-httpresponse-07",
-            "repo": "urllib3",
-            "symbol": "HTTPResponse",
-            "query": "HTTPResponse body headers status version",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-069",
-            "case_id": "werkzeug-8f19cc210a68-b658dca43640-werkzeug-serving-py-run-simple-06",
-            "repo": "werkzeug",
-            "symbol": "run_simple",
-            "query": "run_simple hostname port application use_reloader",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-072",
-            "case_id": "requests-823519d45c0b-d49f3e258ca6-requests-packages-urllib3-util-retry-py-retry-02",
-            "repo": "requests",
-            "symbol": "Retry",
-            "query": "Retry total connect read redirect",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-073",
-            "case_id": "jinja-5236d8cc7ef9-68f7767541fc-jinja2-exceptions-py-templatesyntaxerror-02",
-            "repo": "jinja",
-            "symbol": "TemplateSyntaxError",
-            "query": "TemplateSyntaxError message lineno name",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-074",
-            "case_id": "urllib3-70628ce8ebb2-bedc00c44cc6-urllib3-connectionpool-py-httpsconnectionpool-08",
-            "repo": "urllib3",
-            "symbol": "HTTPSConnectionPool",
-            "query": "HTTPSConnectionPool host port strict timeout",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-075",
-            "case_id": "urllib3-d0fde3672e4a-6ea85ca539bf-urllib3-response-py-httpresponse-02",
-            "repo": "urllib3",
-            "symbol": "HTTPResponse",
-            "query": "HTTPResponse body headers status version",
-            "human_label": "incompatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-076",
-            "case_id": "urllib3-e67f13c44fa4-7e3884d973c5-src-urllib3-util-ssl-py-is-has-never-check-common-name-reliable-01",
-            "repo": "urllib3",
-            "symbol": "_is_has_never_check_common_name_reliable",
-            "query": "_is_has_never_check_common_name_reliable openssl_version openssl_version_number implementation_name version_info",
-            "human_label": "incompatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-078",
-            "case_id": "werkzeug-a78a378ea13a-e91b36da9bca-src-werkzeug-utils-py-send-file-02",
-            "repo": "werkzeug",
-            "symbol": "send_file",
-            "query": "send_file path_or_file environ mimetype as_attachment",
-            "human_label": "incompatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-079",
-            "case_id": "werkzeug-9fd03aa9679f-5bd20c3121b0-werkzeug-urls-py-url-quote-08",
-            "repo": "werkzeug",
-            "symbol": "url_quote",
-            "query": "url_quote string safe charset errors",
-            "human_label": "incompatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-083",
-            "case_id": "click-607f015ad5b4-f41b71ccd765-click-exceptions-py-badoptionusage-03",
-            "repo": "click",
-            "symbol": "BadOptionUsage",
-            "query": "BadOptionUsage option_name message ctx",
-            "human_label": "incompatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-084",
-            "case_id": "flask-81c2440a054a-ae41df9a77ce-flask-cli-py-find-best-app-04",
-            "repo": "flask",
-            "symbol": "find_best_app",
-            "query": "find_best_app script_info module",
-            "human_label": "incompatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-086",
-            "case_id": "flask-81c2440a054a-ae41df9a77ce-flask-cli-py-locate-app-03",
-            "repo": "flask",
-            "symbol": "locate_app",
-            "query": "locate_app script_info app_id",
-            "human_label": "incompatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-088",
-            "case_id": "urllib3-13b0ab1c1bbd-e1416c471482-urllib3-util-py-timeout-06",
-            "repo": "urllib3",
-            "symbol": "Timeout",
-            "query": "Timeout connect read total",
-            "human_label": "incompatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-091",
-            "case_id": "werkzeug-ba43808a2fea-97d6d2cf0d56-werkzeug-routing-py-map-02",
-            "repo": "werkzeug",
-            "symbol": "Map",
-            "query": "Map rules default_subdomain charset strict_slashes",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-094",
-            "case_id": "click-77ce48f8d7d3-0103c9570650-src-click-testing-py-namedtextiowrapper-02",
-            "repo": "click",
-            "symbol": "_NamedTextIOWrapper",
-            "query": "_NamedTextIOWrapper buffer name mode",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-095",
-            "case_id": "urllib3-8640a3131be2-f6217168638e-urllib3-response-py-httpresponse-03",
-            "repo": "urllib3",
-            "symbol": "HTTPResponse",
-            "query": "HTTPResponse body headers status version",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-097",
-            "case_id": "werkzeug-cd0cc09fc31b-aee68cfa9a76-werkzeug-compat-py-to-bytes-02",
-            "repo": "werkzeug",
-            "symbol": "to_bytes",
-            "query": "to_bytes x charset",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          }
-        ],
-        "filtering_false_positives": [
-          {
-            "audit_id": "V2-HA-067",
-            "case_id": "werkzeug-8f19cc210a68-b658dca43640-werkzeug-reloader-py-find-observable-paths-01",
-            "repo": "werkzeug",
-            "symbol": "_find_observable_paths",
-            "query": "_find_observable_paths reloader_modules extra_files",
-            "rank": 3,
-            "human_label": "incompatible",
-            "filtering_decision": "KEEP",
-            "failure_category": "positional_semantic_drift",
-            "explanation": "Positional semantic drift: Arguments passed positionally matched parameter count, but mapped to different parameters in the new signature.",
-            "human_reason": "positional semantic drift / changed positional binding"
-          },
-          {
-            "audit_id": "V2-HA-071",
-            "case_id": "werkzeug-14400a6d442e-cc23b3550d12-werkzeug-serving-py-run-simple-02",
-            "repo": "werkzeug",
-            "symbol": "run_simple",
-            "query": "run_simple hostname port application use_reloader",
-            "rank": 3,
-            "human_label": "incompatible",
-            "filtering_decision": "KEEP",
-            "failure_category": "positional_semantic_drift",
-            "explanation": "Positional semantic drift: Arguments passed positionally matched parameter count, but mapped to different parameters in the new signature.",
-            "human_reason": "positional semantic drift / changed positional binding"
-          }
-        ],
-        "filtering_false_negatives": []
-      },
-      "k10": {
-        "summary": {
-          "retrieval_misses_count": 21,
-          "filtering_false_positives_count": 2,
-          "filtering_false_negatives_count": 2,
-          "known_v1_limitations_observed": {
-            "positional_semantic_drift": 2,
-            "framework_mediated_invocation": 2
-          }
-        },
-        "retrieval_misses": [
-          {
-            "audit_id": "V2-HA-003",
-            "case_id": "urllib3-69f16a0c5553-3d7f98b07b6e-urllib3-util-retry-py-retry-08",
-            "repo": "urllib3",
-            "symbol": "Retry",
-            "query": "Retry total connect read redirect",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-004",
-            "case_id": "urllib3-33a29c5e34ee-8c7a43b4a4ca-src-urllib3-poolmanager-py-proxymanager-05",
-            "repo": "urllib3",
-            "symbol": "ProxyManager",
-            "query": "ProxyManager proxy_url num_pools headers proxy_headers",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-007",
-            "case_id": "flask-d625d411047f-7c40aa9e50d9-flask-cli-py-locate-app-04",
-            "repo": "flask",
-            "symbol": "locate_app",
-            "query": "locate_app script_info app_id raise_if_not_found",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-035",
-            "case_id": "click-948d7a707a0a-0e0c00324a5a-src-click-testing-py-clirunner-04",
-            "repo": "click",
-            "symbol": "CliRunner",
-            "query": "CliRunner charset env echo_stdin",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-042",
-            "case_id": "urllib3-494213c96915-c67c0949e9c9-src-urllib3-util-retry-py-retry-02",
-            "repo": "urllib3",
-            "symbol": "Retry",
-            "query": "Retry total connect read redirect",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-044",
-            "case_id": "urllib3-f28041449069-54d26d62547a-urllib3-response-py-httpresponse-04",
-            "repo": "urllib3",
-            "symbol": "HTTPResponse",
-            "query": "HTTPResponse body headers status version",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-061",
-            "case_id": "werkzeug-6c11af5ab0b0-b01ff62f2867-src-werkzeug-utils-py-send-file-02",
-            "repo": "werkzeug",
-            "symbol": "send_file",
-            "query": "send_file path_or_file environ mimetype as_attachment",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-063",
-            "case_id": "werkzeug-7842df853bed-4f0fe2944342-werkzeug-urls-py-url-quote-03",
-            "repo": "werkzeug",
-            "symbol": "url_quote",
-            "query": "url_quote string encoding safe errors",
-            "human_label": "incompatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-064",
-            "case_id": "jinja-f76c3edf2b2b-2319cd540991-jinja2-filters-py-make-attrgetter-05",
-            "repo": "jinja",
-            "symbol": "make_attrgetter",
-            "query": "make_attrgetter environment attribute default postprocess",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-068",
-            "case_id": "urllib3-b34619f94ece-52392654b301-src-urllib3-response-py-httpresponse-07",
-            "repo": "urllib3",
-            "symbol": "HTTPResponse",
-            "query": "HTTPResponse body headers status version",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-069",
-            "case_id": "werkzeug-8f19cc210a68-b658dca43640-werkzeug-serving-py-run-simple-06",
-            "repo": "werkzeug",
-            "symbol": "run_simple",
-            "query": "run_simple hostname port application use_reloader",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-073",
-            "case_id": "jinja-5236d8cc7ef9-68f7767541fc-jinja2-exceptions-py-templatesyntaxerror-02",
-            "repo": "jinja",
-            "symbol": "TemplateSyntaxError",
-            "query": "TemplateSyntaxError message lineno name",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-074",
-            "case_id": "urllib3-70628ce8ebb2-bedc00c44cc6-urllib3-connectionpool-py-httpsconnectionpool-08",
-            "repo": "urllib3",
-            "symbol": "HTTPSConnectionPool",
-            "query": "HTTPSConnectionPool host port strict timeout",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-075",
-            "case_id": "urllib3-d0fde3672e4a-6ea85ca539bf-urllib3-response-py-httpresponse-02",
-            "repo": "urllib3",
-            "symbol": "HTTPResponse",
-            "query": "HTTPResponse body headers status version",
-            "human_label": "incompatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-078",
-            "case_id": "werkzeug-a78a378ea13a-e91b36da9bca-src-werkzeug-utils-py-send-file-02",
-            "repo": "werkzeug",
-            "symbol": "send_file",
-            "query": "send_file path_or_file environ mimetype as_attachment",
-            "human_label": "incompatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-084",
-            "case_id": "flask-81c2440a054a-ae41df9a77ce-flask-cli-py-find-best-app-04",
-            "repo": "flask",
-            "symbol": "find_best_app",
-            "query": "find_best_app script_info module",
-            "human_label": "incompatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-086",
-            "case_id": "flask-81c2440a054a-ae41df9a77ce-flask-cli-py-locate-app-03",
-            "repo": "flask",
-            "symbol": "locate_app",
-            "query": "locate_app script_info app_id",
-            "human_label": "incompatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-088",
-            "case_id": "urllib3-13b0ab1c1bbd-e1416c471482-urllib3-util-py-timeout-06",
-            "repo": "urllib3",
-            "symbol": "Timeout",
-            "query": "Timeout connect read total",
-            "human_label": "incompatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-094",
-            "case_id": "click-77ce48f8d7d3-0103c9570650-src-click-testing-py-namedtextiowrapper-02",
-            "repo": "click",
-            "symbol": "_NamedTextIOWrapper",
-            "query": "_NamedTextIOWrapper buffer name mode",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-095",
-            "case_id": "urllib3-8640a3131be2-f6217168638e-urllib3-response-py-httpresponse-03",
-            "repo": "urllib3",
-            "symbol": "HTTPResponse",
-            "query": "HTTPResponse body headers status version",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-097",
-            "case_id": "werkzeug-cd0cc09fc31b-aee68cfa9a76-werkzeug-compat-py-to-bytes-02",
-            "repo": "werkzeug",
-            "symbol": "to_bytes",
-            "query": "to_bytes x charset",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          }
-        ],
-        "filtering_false_positives": [
-          {
-            "audit_id": "V2-HA-067",
-            "case_id": "werkzeug-8f19cc210a68-b658dca43640-werkzeug-reloader-py-find-observable-paths-01",
-            "repo": "werkzeug",
-            "symbol": "_find_observable_paths",
-            "query": "_find_observable_paths reloader_modules extra_files",
-            "rank": 3,
-            "human_label": "incompatible",
-            "filtering_decision": "KEEP",
-            "failure_category": "positional_semantic_drift",
-            "explanation": "Positional semantic drift: Arguments passed positionally matched parameter count, but mapped to different parameters in the new signature.",
-            "human_reason": "positional semantic drift / changed positional binding"
-          },
-          {
-            "audit_id": "V2-HA-071",
-            "case_id": "werkzeug-14400a6d442e-cc23b3550d12-werkzeug-serving-py-run-simple-02",
-            "repo": "werkzeug",
-            "symbol": "run_simple",
-            "query": "run_simple hostname port application use_reloader",
-            "rank": 3,
-            "human_label": "incompatible",
-            "filtering_decision": "KEEP",
-            "failure_category": "positional_semantic_drift",
-            "explanation": "Positional semantic drift: Arguments passed positionally matched parameter count, but mapped to different parameters in the new signature.",
-            "human_reason": "positional semantic drift / changed positional binding"
-          }
-        ],
-        "filtering_false_negatives": [
-          {
-            "audit_id": "V2-HA-016",
-            "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-release-versions-08",
-            "repo": "packaging",
-            "symbol": "release_versions",
-            "query": "release_versions draw min_segments allow_epoch",
-            "rank": 8,
-            "human_label": "compatible",
-            "filtering_decision": "DROP",
-            "failure_category": "framework_mediated_invocation",
-            "explanation": "Framework-mediated invocation: Decorated function (e.g. hypothesis @composite) receives arguments via runtime injection, which static analysis treated as missing.",
-            "human_reason": "framework-mediated invocation semantics"
-          },
-          {
-            "audit_id": "V2-HA-018",
-            "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-specifier-sets-06",
-            "repo": "packaging",
-            "symbol": "specifier_sets",
-            "query": "specifier_sets draw vary_prereleases",
-            "rank": 6,
-            "human_label": "compatible",
-            "filtering_decision": "DROP",
-            "failure_category": "framework_mediated_invocation",
-            "explanation": "Framework-mediated invocation: Decorated function (e.g. hypothesis @composite) receives arguments via runtime injection, which static analysis treated as missing.",
-            "human_reason": "framework-mediated invocation semantics"
-          }
-        ]
-      }
-    },
-    "dense": {
-      "k5": {
-        "summary": {
-          "retrieval_misses_count": 46,
-          "filtering_false_positives_count": 1,
-          "filtering_false_negatives_count": 0,
-          "known_v1_limitations_observed": {
-            "positional_semantic_drift": 1,
-            "framework_mediated_invocation": 0
-          }
-        },
-        "retrieval_misses": [
-          {
-            "audit_id": "V2-HA-003",
-            "case_id": "urllib3-69f16a0c5553-3d7f98b07b6e-urllib3-util-retry-py-retry-08",
-            "repo": "urllib3",
-            "symbol": "Retry",
-            "query": "Retry total connect read redirect",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-004",
-            "case_id": "urllib3-33a29c5e34ee-8c7a43b4a4ca-src-urllib3-poolmanager-py-proxymanager-05",
-            "repo": "urllib3",
-            "symbol": "ProxyManager",
-            "query": "ProxyManager proxy_url num_pools headers proxy_headers",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-007",
-            "case_id": "flask-d625d411047f-7c40aa9e50d9-flask-cli-py-locate-app-04",
-            "repo": "flask",
-            "symbol": "locate_app",
-            "query": "locate_app script_info app_id raise_if_not_found",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-008",
-            "case_id": "werkzeug-3c9cb504b63f-c342c4310759-werkzeug-test-py-client-01",
-            "repo": "werkzeug",
-            "symbol": "Client",
-            "query": "Client application response_wrapper use_cookies",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-010",
-            "case_id": "werkzeug-daad95172be6-33c50d2a6324-werkzeug-compat-py-to-unicode-02",
-            "repo": "werkzeug",
-            "symbol": "to_unicode",
-            "query": "to_unicode x charset errors allow_none_charset",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-011",
-            "case_id": "urllib3-da106d802a21-d48061505e72-src-urllib3-util-ssl-py-create-urllib3-context-08",
-            "repo": "urllib3",
-            "symbol": "create_urllib3_context",
-            "query": "create_urllib3_context ssl_version cert_reqs options ciphers",
-            "human_label": "compatible",
-            "reason": "Target historical chunk not retrieved in top-k"
-          },
-          {
-            "audit_id": "V2-HA-013",
-            "case_id": "click-fde47b4b4f97-5961d31fb566-src-click-core-py-option-03",
-            "repo": "click",
-            "symbol": "Option",
-            "query": "Option param_decls show_default prompt confirmation_prompt",
-            "human_label": "compatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-015",
             "case_id": "requests-d22eaf96e2a1-012f0334ce43-requests-cookies-py-cookiejar-from-dict-04",
-            "repo": "requests",
-            "symbol": "cookiejar_from_dict",
-            "query": "cookiejar_from_dict cookie_dict cookiejar overwrite",
-            "human_label": "compatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-016",
             "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-release-versions-08",
-            "repo": "packaging",
-            "symbol": "release_versions",
-            "query": "release_versions draw min_segments allow_epoch",
-            "human_label": "compatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-017",
             "case_id": "click-537e51eb7812-52f9d9b68893-click-termui-impl-py-nullpager-02",
-            "repo": "click",
-            "symbol": "_nullpager",
-            "query": "_nullpager stream text color",
-            "human_label": "incompatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-018",
             "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-specifier-sets-06",
-            "repo": "packaging",
-            "symbol": "specifier_sets",
-            "query": "specifier_sets draw vary_prereleases",
-            "human_label": "compatible",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-021",
+            "case_id": "click-66a681f3cdb8-3363233c1032-click-bashcomplete-py-get-choices-02",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-022",
             "case_id": "requests-ad65b0cb1912-85400d8d6751-requests-utils-py-get-environ-proxies-02",
-            "repo": "requests",
-            "symbol": "get_environ_proxies",
-            "query": "get_environ_proxies url no_proxy",
-            "human_label": "incompatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-023",
             "case_id": "click-537e51eb7812-52f9d9b68893-click-termui-impl-py-pipepager-02",
-            "repo": "click",
-            "symbol": "_pipepager",
-            "query": "_pipepager text cmd color",
-            "human_label": "incompatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
-            "audit_id": "V2-HA-027",
-            "case_id": "werkzeug-c741436a0684-5a7c0dec029d-src-werkzeug-routing-matcher-py-tablematcher-01",
-            "repo": "werkzeug",
-            "symbol": "TableMatcher",
-            "query": "TableMatcher merge_slashes",
-            "human_label": "incompatible",
+            "audit_id": "V2-HA-024",
+            "case_id": "packaging-cb2b89f5ac9f-93852765222b-packaging-manylinux-py-is-linux-armhf-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-025",
+            "case_id": "requests-ad65b0cb1912-85400d8d6751-requests-utils-py-should-bypass-proxies-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-029",
+            "case_id": "urllib3-80f724b194f0-d61b5253eff0-urllib3-util-ssl-py-resolve-ssl-version-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-032",
+            "case_id": "flask-60eecb547d8a-2433522d2967-flask-helpers-py-get-debug-flag-05",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-033",
+            "case_id": "click-77ce48f8d7d3-0103c9570650-tests-test-termui-py-create-progress-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-034",
+            "case_id": "urllib3-17aacb60ea36-c6629d4612b5-dummyserver-server-py-tornadoserverthread-03",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-035",
             "case_id": "click-948d7a707a0a-0e0c00324a5a-src-click-testing-py-clirunner-04",
-            "repo": "click",
-            "symbol": "CliRunner",
-            "query": "CliRunner charset env echo_stdin",
-            "human_label": "compatible",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-036",
+            "case_id": "werkzeug-7fff62feaaa5-2289ea0076aa-src-werkzeug-urls-py-url-decode-01",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-038",
             "case_id": "werkzeug-11cf4006304e-9c2be3c7d6a1-werkzeug-datastructures-py-headers-08",
-            "repo": "werkzeug",
-            "symbol": "Headers",
-            "query": "Headers defaults",
-            "human_label": "compatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-039",
             "case_id": "flask-92f63a1c1d48-523e27118359-flask-cli-py-flaskgroup-01",
-            "repo": "flask",
-            "symbol": "FlaskGroup",
-            "query": "FlaskGroup add_default_commands create_app",
-            "human_label": "compatible",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-040",
+            "case_id": "werkzeug-a0e15e6c43c5-9dee4cdeef73-src-werkzeug-local-py-localmanager-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-041",
+            "case_id": "werkzeug-1058daa00a71-5ff0a573f4b7-src-werkzeug-internal-py-wsgi-decoding-dance-05",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-042",
             "case_id": "urllib3-494213c96915-c67c0949e9c9-src-urllib3-util-retry-py-retry-02",
-            "repo": "urllib3",
-            "symbol": "Retry",
-            "query": "Retry total connect read redirect",
-            "human_label": "compatible",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-043",
+            "case_id": "urllib3-83ddac162242-5a1562cc5e70-src-urllib3-util-url-py-encode-invalid-chars-02",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-044",
             "case_id": "urllib3-f28041449069-54d26d62547a-urllib3-response-py-httpresponse-04",
-            "repo": "urllib3",
-            "symbol": "HTTPResponse",
-            "query": "HTTPResponse body headers status version",
-            "human_label": "compatible",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-046",
+            "case_id": "werkzeug-d05ee59d18b8-9faf5e9deb3e-tests-conftest-py-dev-server-01",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-049",
             "case_id": "urllib3-fc76bcb911ef-6568c5950208-src-urllib3-util-ssl-py-is-has-never-check-common-name-reliable-01",
-            "repo": "urllib3",
-            "symbol": "_is_has_never_check_common_name_reliable",
-            "query": "_is_has_never_check_common_name_reliable openssl_version",
-            "human_label": "incompatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
-            "audit_id": "V2-HA-057",
-            "case_id": "click-c5cced7b3096-c69643b60cf9-src-click-termui-impl-py-nullpager-01",
-            "repo": "click",
-            "symbol": "_nullpager",
-            "query": "_nullpager stream color",
-            "human_label": "incompatible",
+            "audit_id": "V2-HA-052",
+            "case_id": "werkzeug-1058daa00a71-5ff0a573f4b7-src-werkzeug-test-py-stream-encode-multipart-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-054",
+            "case_id": "urllib3-b5d20d9a11e2-c2d37391b96e-dummyserver-server-py-run-loop-in-thread-04",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-056",
+            "case_id": "jinja-148a19138c19-60293416db69-src-jinja2-utils-py-pformat-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-058",
+            "case_id": "packaging-2b389f3a1ae8-538cd15c7d73-src-packaging-manylinux-py-is-compatible-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-059",
+            "case_id": "werkzeug-9d783cdefe87-3ed73015106f-src-werkzeug-urls-py-url-decode-impl-02",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-061",
             "case_id": "werkzeug-6c11af5ab0b0-b01ff62f2867-src-werkzeug-utils-py-send-file-02",
-            "repo": "werkzeug",
-            "symbol": "send_file",
-            "query": "send_file path_or_file environ mimetype as_attachment",
-            "human_label": "compatible",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-062",
+            "case_id": "urllib3-4a72e5375c49-9f48d26cd608-urllib3-util-retry-py-retry-05",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-063",
             "case_id": "werkzeug-7842df853bed-4f0fe2944342-werkzeug-urls-py-url-quote-03",
-            "repo": "werkzeug",
-            "symbol": "url_quote",
-            "query": "url_quote string encoding safe errors",
-            "human_label": "incompatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-064",
             "case_id": "jinja-f76c3edf2b2b-2319cd540991-jinja2-filters-py-make-attrgetter-05",
-            "repo": "jinja",
-            "symbol": "make_attrgetter",
-            "query": "make_attrgetter environment attribute default postprocess",
-            "human_label": "compatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-066",
             "case_id": "urllib3-74800125d9a3-1346f1073635-urllib3-util-ssl-py-ssl-wrap-socket-03",
-            "repo": "urllib3",
-            "symbol": "ssl_wrap_socket",
-            "query": "ssl_wrap_socket sock keyfile certfile cert_reqs",
-            "human_label": "compatible",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-067",
+            "case_id": "werkzeug-8f19cc210a68-b658dca43640-werkzeug-reloader-py-find-observable-paths-01",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-068",
             "case_id": "urllib3-b34619f94ece-52392654b301-src-urllib3-response-py-httpresponse-07",
-            "repo": "urllib3",
-            "symbol": "HTTPResponse",
-            "query": "HTTPResponse body headers status version",
-            "human_label": "compatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-069",
             "case_id": "werkzeug-8f19cc210a68-b658dca43640-werkzeug-serving-py-run-simple-06",
-            "repo": "werkzeug",
-            "symbol": "run_simple",
-            "query": "run_simple hostname port application use_reloader",
-            "human_label": "compatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-070",
             "case_id": "urllib3-382ab32f2379-691679f738ae-src-urllib3-poolmanager-py-proxymanager-02",
-            "repo": "urllib3",
-            "symbol": "ProxyManager",
-            "query": "ProxyManager proxy_url num_pools headers proxy_headers",
-            "human_label": "compatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-071",
             "case_id": "werkzeug-14400a6d442e-cc23b3550d12-werkzeug-serving-py-run-simple-02",
-            "repo": "werkzeug",
-            "symbol": "run_simple",
-            "query": "run_simple hostname port application use_reloader",
-            "human_label": "incompatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-072",
             "case_id": "requests-823519d45c0b-d49f3e258ca6-requests-packages-urllib3-util-retry-py-retry-02",
-            "repo": "requests",
-            "symbol": "Retry",
-            "query": "Retry total connect read redirect",
-            "human_label": "compatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-073",
             "case_id": "jinja-5236d8cc7ef9-68f7767541fc-jinja2-exceptions-py-templatesyntaxerror-02",
-            "repo": "jinja",
-            "symbol": "TemplateSyntaxError",
-            "query": "TemplateSyntaxError message lineno name",
-            "human_label": "compatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-074",
             "case_id": "urllib3-70628ce8ebb2-bedc00c44cc6-urllib3-connectionpool-py-httpsconnectionpool-08",
-            "repo": "urllib3",
-            "symbol": "HTTPSConnectionPool",
-            "query": "HTTPSConnectionPool host port strict timeout",
-            "human_label": "compatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-075",
             "case_id": "urllib3-d0fde3672e4a-6ea85ca539bf-urllib3-response-py-httpresponse-02",
-            "repo": "urllib3",
-            "symbol": "HTTPResponse",
-            "query": "HTTPResponse body headers status version",
-            "human_label": "incompatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-076",
             "case_id": "urllib3-e67f13c44fa4-7e3884d973c5-src-urllib3-util-ssl-py-is-has-never-check-common-name-reliable-01",
-            "repo": "urllib3",
-            "symbol": "_is_has_never_check_common_name_reliable",
-            "query": "_is_has_never_check_common_name_reliable openssl_version openssl_version_number implementation_name version_info",
-            "human_label": "incompatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-077",
             "case_id": "urllib3-d494c47cbd6a-5487206c70d3-dummyserver-hypercornserver-py-run-hypercorn-in-thread-06",
-            "repo": "urllib3",
-            "symbol": "run_hypercorn_in_thread",
-            "query": "run_hypercorn_in_thread host certs app",
-            "human_label": "incompatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-078",
             "case_id": "werkzeug-a78a378ea13a-e91b36da9bca-src-werkzeug-utils-py-send-file-02",
-            "repo": "werkzeug",
-            "symbol": "send_file",
-            "query": "send_file path_or_file environ mimetype as_attachment",
-            "human_label": "incompatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-079",
             "case_id": "werkzeug-9fd03aa9679f-5bd20c3121b0-werkzeug-urls-py-url-quote-08",
-            "repo": "werkzeug",
-            "symbol": "url_quote",
-            "query": "url_quote string safe charset errors",
-            "human_label": "incompatible",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-081",
+            "case_id": "urllib3-84abc7f897cc-d44f0e53d9b6-test-conftest-py-run-server-in-thread-03",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-083",
             "case_id": "click-607f015ad5b4-f41b71ccd765-click-exceptions-py-badoptionusage-03",
-            "repo": "click",
-            "symbol": "BadOptionUsage",
-            "query": "BadOptionUsage option_name message ctx",
-            "human_label": "incompatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-084",
             "case_id": "flask-81c2440a054a-ae41df9a77ce-flask-cli-py-find-best-app-04",
-            "repo": "flask",
-            "symbol": "find_best_app",
-            "query": "find_best_app script_info module",
-            "human_label": "incompatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-086",
             "case_id": "flask-81c2440a054a-ae41df9a77ce-flask-cli-py-locate-app-03",
-            "repo": "flask",
-            "symbol": "locate_app",
-            "query": "locate_app script_info app_id",
-            "human_label": "incompatible",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-087",
+            "case_id": "click-b1b4449cda67-fdceb39d3446-click-testing-py-result-01",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-088",
             "case_id": "urllib3-13b0ab1c1bbd-e1416c471482-urllib3-util-py-timeout-06",
-            "repo": "urllib3",
-            "symbol": "Timeout",
-            "query": "Timeout connect read total",
-            "human_label": "incompatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-091",
             "case_id": "werkzeug-ba43808a2fea-97d6d2cf0d56-werkzeug-routing-py-map-02",
-            "repo": "werkzeug",
-            "symbol": "Map",
-            "query": "Map rules default_subdomain charset strict_slashes",
-            "human_label": "compatible",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-093",
+            "case_id": "urllib3-819bc462b636-efd656598857-urllib3-exceptions-py-maxretryerror-04",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-094",
+            "case_id": "click-77ce48f8d7d3-0103c9570650-src-click-testing-py-namedtextiowrapper-02",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-095",
             "case_id": "urllib3-8640a3131be2-f6217168638e-urllib3-response-py-httpresponse-03",
-            "repo": "urllib3",
-            "symbol": "HTTPResponse",
-            "query": "HTTPResponse body headers status version",
-            "human_label": "compatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-097",
             "case_id": "werkzeug-cd0cc09fc31b-aee68cfa9a76-werkzeug-compat-py-to-bytes-02",
-            "repo": "werkzeug",
-            "symbol": "to_bytes",
-            "query": "to_bytes x charset",
-            "human_label": "compatible",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-098",
+            "case_id": "werkzeug-c5dd4a0e9149-081c3de5dc92-werkzeug-compat-py-to-bytes-02",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-099",
             "case_id": "werkzeug-fe899d0cdf76-09449ee77934-src-werkzeug-sansio-multipart-py-multipartdecoder-01",
-            "repo": "werkzeug",
-            "symbol": "MultipartDecoder",
-            "query": "MultipartDecoder boundary max_form_memory_size max_parts",
-            "human_label": "incompatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-100",
             "case_id": "werkzeug-c5dd4a0e9149-081c3de5dc92-werkzeug-compat-py-to-native-01",
-            "repo": "werkzeug",
-            "symbol": "to_native",
-            "query": "to_native x charset",
-            "human_label": "incompatible",
             "reason": "Target historical chunk not retrieved in top-k"
           }
         ],
-        "filtering_false_positives": [
-          {
-            "audit_id": "V2-HA-067",
-            "case_id": "werkzeug-8f19cc210a68-b658dca43640-werkzeug-reloader-py-find-observable-paths-01",
-            "repo": "werkzeug",
-            "symbol": "_find_observable_paths",
-            "query": "_find_observable_paths reloader_modules extra_files",
-            "rank": 1,
-            "human_label": "incompatible",
-            "filtering_decision": "KEEP",
-            "failure_category": "positional_semantic_drift",
-            "explanation": "Positional semantic drift: Arguments passed positionally matched parameter count, but mapped to different parameters in the new signature.",
-            "human_reason": "positional semantic drift / changed positional binding"
-          }
-        ],
-        "filtering_false_negatives": []
+        "filtering_false_positives": [],
+        "filtering_false_negatives": [],
+        "analysis_failures": []
       },
-      "k10": {
+      "k3": {
         "summary": {
-          "retrieval_misses_count": 21,
+          "retrieval_misses_count": 46,
           "filtering_false_positives_count": 2,
-          "filtering_false_negatives_count": 2,
-          "known_v1_limitations_observed": {
-            "positional_semantic_drift": 2,
-            "framework_mediated_invocation": 2
-          }
+          "filtering_false_negatives_count": 0,
+          "analysis_failures_count": 0
         },
         "retrieval_misses": [
           {
+            "audit_id": "V2-HA-001",
+            "case_id": "click-9dd12077eed3-9e0d0b26d9c2-src-click-core-py-group-07",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
             "audit_id": "V2-HA-003",
             "case_id": "urllib3-69f16a0c5553-3d7f98b07b6e-urllib3-util-retry-py-retry-08",
-            "repo": "urllib3",
-            "symbol": "Retry",
-            "query": "Retry total connect read redirect",
-            "human_label": "compatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-004",
             "case_id": "urllib3-33a29c5e34ee-8c7a43b4a4ca-src-urllib3-poolmanager-py-proxymanager-05",
-            "repo": "urllib3",
-            "symbol": "ProxyManager",
-            "query": "ProxyManager proxy_url num_pools headers proxy_headers",
-            "human_label": "compatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
-            "audit_id": "V2-HA-008",
-            "case_id": "werkzeug-3c9cb504b63f-c342c4310759-werkzeug-test-py-client-01",
-            "repo": "werkzeug",
-            "symbol": "Client",
-            "query": "Client application response_wrapper use_cookies",
-            "human_label": "compatible",
+            "audit_id": "V2-HA-007",
+            "case_id": "flask-d625d411047f-7c40aa9e50d9-flask-cli-py-locate-app-04",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
-            "audit_id": "V2-HA-027",
-            "case_id": "werkzeug-c741436a0684-5a7c0dec029d-src-werkzeug-routing-matcher-py-tablematcher-01",
-            "repo": "werkzeug",
-            "symbol": "TableMatcher",
-            "query": "TableMatcher merge_slashes",
-            "human_label": "incompatible",
+            "audit_id": "V2-HA-010",
+            "case_id": "werkzeug-daad95172be6-33c50d2a6324-werkzeug-compat-py-to-unicode-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-011",
+            "case_id": "urllib3-da106d802a21-d48061505e72-src-urllib3-util-ssl-py-create-urllib3-context-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-012",
+            "case_id": "dateutil-04d9c2ea3e03-1b678d4bf598-dateutil-parser-parser-py-timelex-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-013",
+            "case_id": "click-fde47b4b4f97-5961d31fb566-src-click-core-py-option-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-015",
+            "case_id": "requests-d22eaf96e2a1-012f0334ce43-requests-cookies-py-cookiejar-from-dict-04",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-016",
+            "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-release-versions-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-017",
+            "case_id": "click-537e51eb7812-52f9d9b68893-click-termui-impl-py-nullpager-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-018",
+            "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-specifier-sets-06",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-022",
+            "case_id": "requests-ad65b0cb1912-85400d8d6751-requests-utils-py-get-environ-proxies-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-023",
+            "case_id": "click-537e51eb7812-52f9d9b68893-click-termui-impl-py-pipepager-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-033",
+            "case_id": "click-77ce48f8d7d3-0103c9570650-tests-test-termui-py-create-progress-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-034",
+            "case_id": "urllib3-17aacb60ea36-c6629d4612b5-dummyserver-server-py-tornadoserverthread-03",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-035",
             "case_id": "click-948d7a707a0a-0e0c00324a5a-src-click-testing-py-clirunner-04",
-            "repo": "click",
-            "symbol": "CliRunner",
-            "query": "CliRunner charset env echo_stdin",
-            "human_label": "compatible",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-038",
+            "case_id": "werkzeug-11cf4006304e-9c2be3c7d6a1-werkzeug-datastructures-py-headers-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-039",
+            "case_id": "flask-92f63a1c1d48-523e27118359-flask-cli-py-flaskgroup-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-041",
+            "case_id": "werkzeug-1058daa00a71-5ff0a573f4b7-src-werkzeug-internal-py-wsgi-decoding-dance-05",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-042",
             "case_id": "urllib3-494213c96915-c67c0949e9c9-src-urllib3-util-retry-py-retry-02",
-            "repo": "urllib3",
-            "symbol": "Retry",
-            "query": "Retry total connect read redirect",
-            "human_label": "compatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-044",
             "case_id": "urllib3-f28041449069-54d26d62547a-urllib3-response-py-httpresponse-04",
-            "repo": "urllib3",
-            "symbol": "HTTPResponse",
-            "query": "HTTPResponse body headers status version",
-            "human_label": "compatible",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-049",
+            "case_id": "urllib3-fc76bcb911ef-6568c5950208-src-urllib3-util-ssl-py-is-has-never-check-common-name-reliable-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-052",
+            "case_id": "werkzeug-1058daa00a71-5ff0a573f4b7-src-werkzeug-test-py-stream-encode-multipart-01",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-061",
             "case_id": "werkzeug-6c11af5ab0b0-b01ff62f2867-src-werkzeug-utils-py-send-file-02",
-            "repo": "werkzeug",
-            "symbol": "send_file",
-            "query": "send_file path_or_file environ mimetype as_attachment",
-            "human_label": "compatible",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-062",
+            "case_id": "urllib3-4a72e5375c49-9f48d26cd608-urllib3-util-retry-py-retry-05",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-063",
             "case_id": "werkzeug-7842df853bed-4f0fe2944342-werkzeug-urls-py-url-quote-03",
-            "repo": "werkzeug",
-            "symbol": "url_quote",
-            "query": "url_quote string encoding safe errors",
-            "human_label": "incompatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-064",
             "case_id": "jinja-f76c3edf2b2b-2319cd540991-jinja2-filters-py-make-attrgetter-05",
-            "repo": "jinja",
-            "symbol": "make_attrgetter",
-            "query": "make_attrgetter environment attribute default postprocess",
-            "human_label": "compatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-068",
             "case_id": "urllib3-b34619f94ece-52392654b301-src-urllib3-response-py-httpresponse-07",
-            "repo": "urllib3",
-            "symbol": "HTTPResponse",
-            "query": "HTTPResponse body headers status version",
-            "human_label": "compatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-069",
             "case_id": "werkzeug-8f19cc210a68-b658dca43640-werkzeug-serving-py-run-simple-06",
-            "repo": "werkzeug",
-            "symbol": "run_simple",
-            "query": "run_simple hostname port application use_reloader",
-            "human_label": "compatible",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-072",
+            "case_id": "requests-823519d45c0b-d49f3e258ca6-requests-packages-urllib3-util-retry-py-retry-02",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-073",
             "case_id": "jinja-5236d8cc7ef9-68f7767541fc-jinja2-exceptions-py-templatesyntaxerror-02",
-            "repo": "jinja",
-            "symbol": "TemplateSyntaxError",
-            "query": "TemplateSyntaxError message lineno name",
-            "human_label": "compatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-074",
             "case_id": "urllib3-70628ce8ebb2-bedc00c44cc6-urllib3-connectionpool-py-httpsconnectionpool-08",
-            "repo": "urllib3",
-            "symbol": "HTTPSConnectionPool",
-            "query": "HTTPSConnectionPool host port strict timeout",
-            "human_label": "compatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-075",
             "case_id": "urllib3-d0fde3672e4a-6ea85ca539bf-urllib3-response-py-httpresponse-02",
-            "repo": "urllib3",
-            "symbol": "HTTPResponse",
-            "query": "HTTPResponse body headers status version",
-            "human_label": "incompatible",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-076",
+            "case_id": "urllib3-e67f13c44fa4-7e3884d973c5-src-urllib3-util-ssl-py-is-has-never-check-common-name-reliable-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-077",
+            "case_id": "urllib3-d494c47cbd6a-5487206c70d3-dummyserver-hypercornserver-py-run-hypercorn-in-thread-06",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-078",
             "case_id": "werkzeug-a78a378ea13a-e91b36da9bca-src-werkzeug-utils-py-send-file-02",
-            "repo": "werkzeug",
-            "symbol": "send_file",
-            "query": "send_file path_or_file environ mimetype as_attachment",
-            "human_label": "incompatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-079",
             "case_id": "werkzeug-9fd03aa9679f-5bd20c3121b0-werkzeug-urls-py-url-quote-08",
-            "repo": "werkzeug",
-            "symbol": "url_quote",
-            "query": "url_quote string safe charset errors",
-            "human_label": "incompatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
-            "audit_id": "V2-HA-084",
-            "case_id": "flask-81c2440a054a-ae41df9a77ce-flask-cli-py-find-best-app-04",
-            "repo": "flask",
-            "symbol": "find_best_app",
-            "query": "find_best_app script_info module",
-            "human_label": "incompatible",
+            "audit_id": "V2-HA-083",
+            "case_id": "click-607f015ad5b4-f41b71ccd765-click-exceptions-py-badoptionusage-03",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-086",
             "case_id": "flask-81c2440a054a-ae41df9a77ce-flask-cli-py-locate-app-03",
-            "repo": "flask",
-            "symbol": "locate_app",
-            "query": "locate_app script_info app_id",
-            "human_label": "incompatible",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-088",
             "case_id": "urllib3-13b0ab1c1bbd-e1416c471482-urllib3-util-py-timeout-06",
-            "repo": "urllib3",
-            "symbol": "Timeout",
-            "query": "Timeout connect read total",
-            "human_label": "incompatible",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-094",
+            "case_id": "click-77ce48f8d7d3-0103c9570650-src-click-testing-py-namedtextiowrapper-02",
             "reason": "Target historical chunk not retrieved in top-k"
           },
           {
             "audit_id": "V2-HA-095",
             "case_id": "urllib3-8640a3131be2-f6217168638e-urllib3-response-py-httpresponse-03",
-            "repo": "urllib3",
-            "symbol": "HTTPResponse",
-            "query": "HTTPResponse body headers status version",
-            "human_label": "compatible",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-097",
+            "case_id": "werkzeug-cd0cc09fc31b-aee68cfa9a76-werkzeug-compat-py-to-bytes-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-098",
+            "case_id": "werkzeug-c5dd4a0e9149-081c3de5dc92-werkzeug-compat-py-to-bytes-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-100",
+            "case_id": "werkzeug-c5dd4a0e9149-081c3de5dc92-werkzeug-compat-py-to-native-01",
             "reason": "Target historical chunk not retrieved in top-k"
           }
         ],
@@ -1307,58 +631,1338 @@
           {
             "audit_id": "V2-HA-067",
             "case_id": "werkzeug-8f19cc210a68-b658dca43640-werkzeug-reloader-py-find-observable-paths-01",
-            "repo": "werkzeug",
-            "symbol": "_find_observable_paths",
-            "query": "_find_observable_paths reloader_modules extra_files",
-            "rank": 1,
-            "human_label": "incompatible",
-            "filtering_decision": "KEEP",
-            "failure_category": "positional_semantic_drift",
-            "explanation": "Positional semantic drift: Arguments passed positionally matched parameter count, but mapped to different parameters in the new signature.",
-            "human_reason": "positional semantic drift / changed positional binding"
+            "reason": "positional semantic drift / changed positional binding"
           },
           {
             "audit_id": "V2-HA-071",
             "case_id": "werkzeug-14400a6d442e-cc23b3550d12-werkzeug-serving-py-run-simple-02",
-            "repo": "werkzeug",
-            "symbol": "run_simple",
-            "query": "run_simple hostname port application use_reloader",
-            "rank": 9,
-            "human_label": "incompatible",
-            "filtering_decision": "KEEP",
-            "failure_category": "positional_semantic_drift",
-            "explanation": "Positional semantic drift: Arguments passed positionally matched parameter count, but mapped to different parameters in the new signature.",
-            "human_reason": "positional semantic drift / changed positional binding"
+            "reason": "positional semantic drift / changed positional binding"
+          }
+        ],
+        "filtering_false_negatives": [],
+        "analysis_failures": []
+      },
+      "k5": {
+        "summary": {
+          "retrieval_misses_count": 36,
+          "filtering_false_positives_count": 2,
+          "filtering_false_negatives_count": 0,
+          "analysis_failures_count": 0
+        },
+        "retrieval_misses": [
+          {
+            "audit_id": "V2-HA-003",
+            "case_id": "urllib3-69f16a0c5553-3d7f98b07b6e-urllib3-util-retry-py-retry-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-004",
+            "case_id": "urllib3-33a29c5e34ee-8c7a43b4a4ca-src-urllib3-poolmanager-py-proxymanager-05",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-007",
+            "case_id": "flask-d625d411047f-7c40aa9e50d9-flask-cli-py-locate-app-04",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-010",
+            "case_id": "werkzeug-daad95172be6-33c50d2a6324-werkzeug-compat-py-to-unicode-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-011",
+            "case_id": "urllib3-da106d802a21-d48061505e72-src-urllib3-util-ssl-py-create-urllib3-context-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-016",
+            "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-release-versions-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-017",
+            "case_id": "click-537e51eb7812-52f9d9b68893-click-termui-impl-py-nullpager-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-018",
+            "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-specifier-sets-06",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-022",
+            "case_id": "requests-ad65b0cb1912-85400d8d6751-requests-utils-py-get-environ-proxies-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-023",
+            "case_id": "click-537e51eb7812-52f9d9b68893-click-termui-impl-py-pipepager-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-033",
+            "case_id": "click-77ce48f8d7d3-0103c9570650-tests-test-termui-py-create-progress-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-034",
+            "case_id": "urllib3-17aacb60ea36-c6629d4612b5-dummyserver-server-py-tornadoserverthread-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-038",
+            "case_id": "werkzeug-11cf4006304e-9c2be3c7d6a1-werkzeug-datastructures-py-headers-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-042",
+            "case_id": "urllib3-494213c96915-c67c0949e9c9-src-urllib3-util-retry-py-retry-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-044",
+            "case_id": "urllib3-f28041449069-54d26d62547a-urllib3-response-py-httpresponse-04",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-049",
+            "case_id": "urllib3-fc76bcb911ef-6568c5950208-src-urllib3-util-ssl-py-is-has-never-check-common-name-reliable-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-061",
+            "case_id": "werkzeug-6c11af5ab0b0-b01ff62f2867-src-werkzeug-utils-py-send-file-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-062",
+            "case_id": "urllib3-4a72e5375c49-9f48d26cd608-urllib3-util-retry-py-retry-05",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-063",
+            "case_id": "werkzeug-7842df853bed-4f0fe2944342-werkzeug-urls-py-url-quote-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-064",
+            "case_id": "jinja-f76c3edf2b2b-2319cd540991-jinja2-filters-py-make-attrgetter-05",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-068",
+            "case_id": "urllib3-b34619f94ece-52392654b301-src-urllib3-response-py-httpresponse-07",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-069",
+            "case_id": "werkzeug-8f19cc210a68-b658dca43640-werkzeug-serving-py-run-simple-06",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-072",
+            "case_id": "requests-823519d45c0b-d49f3e258ca6-requests-packages-urllib3-util-retry-py-retry-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-073",
+            "case_id": "jinja-5236d8cc7ef9-68f7767541fc-jinja2-exceptions-py-templatesyntaxerror-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-074",
+            "case_id": "urllib3-70628ce8ebb2-bedc00c44cc6-urllib3-connectionpool-py-httpsconnectionpool-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-075",
+            "case_id": "urllib3-d0fde3672e4a-6ea85ca539bf-urllib3-response-py-httpresponse-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-076",
+            "case_id": "urllib3-e67f13c44fa4-7e3884d973c5-src-urllib3-util-ssl-py-is-has-never-check-common-name-reliable-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-078",
+            "case_id": "werkzeug-a78a378ea13a-e91b36da9bca-src-werkzeug-utils-py-send-file-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-079",
+            "case_id": "werkzeug-9fd03aa9679f-5bd20c3121b0-werkzeug-urls-py-url-quote-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-083",
+            "case_id": "click-607f015ad5b4-f41b71ccd765-click-exceptions-py-badoptionusage-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-086",
+            "case_id": "flask-81c2440a054a-ae41df9a77ce-flask-cli-py-locate-app-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-088",
+            "case_id": "urllib3-13b0ab1c1bbd-e1416c471482-urllib3-util-py-timeout-06",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-094",
+            "case_id": "click-77ce48f8d7d3-0103c9570650-src-click-testing-py-namedtextiowrapper-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-095",
+            "case_id": "urllib3-8640a3131be2-f6217168638e-urllib3-response-py-httpresponse-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-097",
+            "case_id": "werkzeug-cd0cc09fc31b-aee68cfa9a76-werkzeug-compat-py-to-bytes-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-098",
+            "case_id": "werkzeug-c5dd4a0e9149-081c3de5dc92-werkzeug-compat-py-to-bytes-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          }
+        ],
+        "filtering_false_positives": [
+          {
+            "audit_id": "V2-HA-067",
+            "case_id": "werkzeug-8f19cc210a68-b658dca43640-werkzeug-reloader-py-find-observable-paths-01",
+            "reason": "positional semantic drift / changed positional binding"
+          },
+          {
+            "audit_id": "V2-HA-071",
+            "case_id": "werkzeug-14400a6d442e-cc23b3550d12-werkzeug-serving-py-run-simple-02",
+            "reason": "positional semantic drift / changed positional binding"
+          }
+        ],
+        "filtering_false_negatives": [],
+        "analysis_failures": []
+      },
+      "k10": {
+        "summary": {
+          "retrieval_misses_count": 18,
+          "filtering_false_positives_count": 2,
+          "filtering_false_negatives_count": 2,
+          "analysis_failures_count": 0
+        },
+        "retrieval_misses": [
+          {
+            "audit_id": "V2-HA-003",
+            "case_id": "urllib3-69f16a0c5553-3d7f98b07b6e-urllib3-util-retry-py-retry-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-004",
+            "case_id": "urllib3-33a29c5e34ee-8c7a43b4a4ca-src-urllib3-poolmanager-py-proxymanager-05",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-011",
+            "case_id": "urllib3-da106d802a21-d48061505e72-src-urllib3-util-ssl-py-create-urllib3-context-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-042",
+            "case_id": "urllib3-494213c96915-c67c0949e9c9-src-urllib3-util-retry-py-retry-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-044",
+            "case_id": "urllib3-f28041449069-54d26d62547a-urllib3-response-py-httpresponse-04",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-062",
+            "case_id": "urllib3-4a72e5375c49-9f48d26cd608-urllib3-util-retry-py-retry-05",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-063",
+            "case_id": "werkzeug-7842df853bed-4f0fe2944342-werkzeug-urls-py-url-quote-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-064",
+            "case_id": "jinja-f76c3edf2b2b-2319cd540991-jinja2-filters-py-make-attrgetter-05",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-068",
+            "case_id": "urllib3-b34619f94ece-52392654b301-src-urllib3-response-py-httpresponse-07",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-069",
+            "case_id": "werkzeug-8f19cc210a68-b658dca43640-werkzeug-serving-py-run-simple-06",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-073",
+            "case_id": "jinja-5236d8cc7ef9-68f7767541fc-jinja2-exceptions-py-templatesyntaxerror-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-074",
+            "case_id": "urllib3-70628ce8ebb2-bedc00c44cc6-urllib3-connectionpool-py-httpsconnectionpool-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-075",
+            "case_id": "urllib3-d0fde3672e4a-6ea85ca539bf-urllib3-response-py-httpresponse-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-079",
+            "case_id": "werkzeug-9fd03aa9679f-5bd20c3121b0-werkzeug-urls-py-url-quote-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-086",
+            "case_id": "flask-81c2440a054a-ae41df9a77ce-flask-cli-py-locate-app-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-088",
+            "case_id": "urllib3-13b0ab1c1bbd-e1416c471482-urllib3-util-py-timeout-06",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-094",
+            "case_id": "click-77ce48f8d7d3-0103c9570650-src-click-testing-py-namedtextiowrapper-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-095",
+            "case_id": "urllib3-8640a3131be2-f6217168638e-urllib3-response-py-httpresponse-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          }
+        ],
+        "filtering_false_positives": [
+          {
+            "audit_id": "V2-HA-067",
+            "case_id": "werkzeug-8f19cc210a68-b658dca43640-werkzeug-reloader-py-find-observable-paths-01",
+            "reason": "positional semantic drift / changed positional binding"
+          },
+          {
+            "audit_id": "V2-HA-071",
+            "case_id": "werkzeug-14400a6d442e-cc23b3550d12-werkzeug-serving-py-run-simple-02",
+            "reason": "positional semantic drift / changed positional binding"
           }
         ],
         "filtering_false_negatives": [
           {
             "audit_id": "V2-HA-016",
             "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-release-versions-08",
-            "repo": "packaging",
-            "symbol": "release_versions",
-            "query": "release_versions draw min_segments allow_epoch",
-            "rank": 8,
-            "human_label": "compatible",
-            "filtering_decision": "DROP",
-            "failure_category": "framework_mediated_invocation",
-            "explanation": "Framework-mediated invocation: Decorated function (e.g. hypothesis @composite) receives arguments via runtime injection, which static analysis treated as missing.",
-            "human_reason": "framework-mediated invocation semantics"
+            "reason": "framework-mediated invocation semantics"
           },
           {
             "audit_id": "V2-HA-018",
             "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-specifier-sets-06",
-            "repo": "packaging",
-            "symbol": "specifier_sets",
-            "query": "specifier_sets draw vary_prereleases",
-            "rank": 6,
-            "human_label": "compatible",
-            "filtering_decision": "DROP",
-            "failure_category": "framework_mediated_invocation",
-            "explanation": "Framework-mediated invocation: Decorated function (e.g. hypothesis @composite) receives arguments via runtime injection, which static analysis treated as missing.",
-            "human_reason": "framework-mediated invocation semantics"
+            "reason": "framework-mediated invocation semantics"
           }
-        ]
+        ],
+        "analysis_failures": []
+      }
+    },
+    "dense": {
+      "k1": {
+        "summary": {
+          "retrieval_misses_count": 72,
+          "filtering_false_positives_count": 0,
+          "filtering_false_negatives_count": 0,
+          "analysis_failures_count": 0
+        },
+        "retrieval_misses": [
+          {
+            "audit_id": "V2-HA-001",
+            "case_id": "click-9dd12077eed3-9e0d0b26d9c2-src-click-core-py-group-07",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-003",
+            "case_id": "urllib3-69f16a0c5553-3d7f98b07b6e-urllib3-util-retry-py-retry-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-004",
+            "case_id": "urllib3-33a29c5e34ee-8c7a43b4a4ca-src-urllib3-poolmanager-py-proxymanager-05",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-005",
+            "case_id": "jinja-95632c4dae69-31bbd9e34d2c-jinja2-exceptions-py-templatenotfound-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-007",
+            "case_id": "flask-d625d411047f-7c40aa9e50d9-flask-cli-py-locate-app-04",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-010",
+            "case_id": "werkzeug-daad95172be6-33c50d2a6324-werkzeug-compat-py-to-unicode-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-011",
+            "case_id": "urllib3-da106d802a21-d48061505e72-src-urllib3-util-ssl-py-create-urllib3-context-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-012",
+            "case_id": "dateutil-04d9c2ea3e03-1b678d4bf598-dateutil-parser-parser-py-timelex-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-013",
+            "case_id": "click-fde47b4b4f97-5961d31fb566-src-click-core-py-option-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-015",
+            "case_id": "requests-d22eaf96e2a1-012f0334ce43-requests-cookies-py-cookiejar-from-dict-04",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-016",
+            "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-release-versions-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-017",
+            "case_id": "click-537e51eb7812-52f9d9b68893-click-termui-impl-py-nullpager-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-018",
+            "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-specifier-sets-06",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-021",
+            "case_id": "click-66a681f3cdb8-3363233c1032-click-bashcomplete-py-get-choices-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-022",
+            "case_id": "requests-ad65b0cb1912-85400d8d6751-requests-utils-py-get-environ-proxies-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-023",
+            "case_id": "click-537e51eb7812-52f9d9b68893-click-termui-impl-py-pipepager-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-024",
+            "case_id": "packaging-cb2b89f5ac9f-93852765222b-packaging-manylinux-py-is-linux-armhf-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-025",
+            "case_id": "requests-ad65b0cb1912-85400d8d6751-requests-utils-py-should-bypass-proxies-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-029",
+            "case_id": "urllib3-80f724b194f0-d61b5253eff0-urllib3-util-ssl-py-resolve-ssl-version-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-032",
+            "case_id": "flask-60eecb547d8a-2433522d2967-flask-helpers-py-get-debug-flag-05",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-033",
+            "case_id": "click-77ce48f8d7d3-0103c9570650-tests-test-termui-py-create-progress-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-034",
+            "case_id": "urllib3-17aacb60ea36-c6629d4612b5-dummyserver-server-py-tornadoserverthread-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-035",
+            "case_id": "click-948d7a707a0a-0e0c00324a5a-src-click-testing-py-clirunner-04",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-036",
+            "case_id": "werkzeug-7fff62feaaa5-2289ea0076aa-src-werkzeug-urls-py-url-decode-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-037",
+            "case_id": "werkzeug-940baabf298f-2497866d7eaf-werkzeug-security-py-safe-join-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-038",
+            "case_id": "werkzeug-11cf4006304e-9c2be3c7d6a1-werkzeug-datastructures-py-headers-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-039",
+            "case_id": "flask-92f63a1c1d48-523e27118359-flask-cli-py-flaskgroup-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-040",
+            "case_id": "werkzeug-a0e15e6c43c5-9dee4cdeef73-src-werkzeug-local-py-localmanager-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-041",
+            "case_id": "werkzeug-1058daa00a71-5ff0a573f4b7-src-werkzeug-internal-py-wsgi-decoding-dance-05",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-042",
+            "case_id": "urllib3-494213c96915-c67c0949e9c9-src-urllib3-util-retry-py-retry-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-043",
+            "case_id": "urllib3-83ddac162242-5a1562cc5e70-src-urllib3-util-url-py-encode-invalid-chars-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-044",
+            "case_id": "urllib3-f28041449069-54d26d62547a-urllib3-response-py-httpresponse-04",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-046",
+            "case_id": "werkzeug-d05ee59d18b8-9faf5e9deb3e-tests-conftest-py-dev-server-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-049",
+            "case_id": "urllib3-fc76bcb911ef-6568c5950208-src-urllib3-util-ssl-py-is-has-never-check-common-name-reliable-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-052",
+            "case_id": "werkzeug-1058daa00a71-5ff0a573f4b7-src-werkzeug-test-py-stream-encode-multipart-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-054",
+            "case_id": "urllib3-b5d20d9a11e2-c2d37391b96e-dummyserver-server-py-run-loop-in-thread-04",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-056",
+            "case_id": "jinja-148a19138c19-60293416db69-src-jinja2-utils-py-pformat-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-058",
+            "case_id": "packaging-2b389f3a1ae8-538cd15c7d73-src-packaging-manylinux-py-is-compatible-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-059",
+            "case_id": "werkzeug-9d783cdefe87-3ed73015106f-src-werkzeug-urls-py-url-decode-impl-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-061",
+            "case_id": "werkzeug-6c11af5ab0b0-b01ff62f2867-src-werkzeug-utils-py-send-file-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-062",
+            "case_id": "urllib3-4a72e5375c49-9f48d26cd608-urllib3-util-retry-py-retry-05",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-063",
+            "case_id": "werkzeug-7842df853bed-4f0fe2944342-werkzeug-urls-py-url-quote-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-064",
+            "case_id": "jinja-f76c3edf2b2b-2319cd540991-jinja2-filters-py-make-attrgetter-05",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-066",
+            "case_id": "urllib3-74800125d9a3-1346f1073635-urllib3-util-ssl-py-ssl-wrap-socket-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-067",
+            "case_id": "werkzeug-8f19cc210a68-b658dca43640-werkzeug-reloader-py-find-observable-paths-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-068",
+            "case_id": "urllib3-b34619f94ece-52392654b301-src-urllib3-response-py-httpresponse-07",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-069",
+            "case_id": "werkzeug-8f19cc210a68-b658dca43640-werkzeug-serving-py-run-simple-06",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-070",
+            "case_id": "urllib3-382ab32f2379-691679f738ae-src-urllib3-poolmanager-py-proxymanager-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-071",
+            "case_id": "werkzeug-14400a6d442e-cc23b3550d12-werkzeug-serving-py-run-simple-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-072",
+            "case_id": "requests-823519d45c0b-d49f3e258ca6-requests-packages-urllib3-util-retry-py-retry-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-073",
+            "case_id": "jinja-5236d8cc7ef9-68f7767541fc-jinja2-exceptions-py-templatesyntaxerror-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-074",
+            "case_id": "urllib3-70628ce8ebb2-bedc00c44cc6-urllib3-connectionpool-py-httpsconnectionpool-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-075",
+            "case_id": "urllib3-d0fde3672e4a-6ea85ca539bf-urllib3-response-py-httpresponse-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-076",
+            "case_id": "urllib3-e67f13c44fa4-7e3884d973c5-src-urllib3-util-ssl-py-is-has-never-check-common-name-reliable-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-077",
+            "case_id": "urllib3-d494c47cbd6a-5487206c70d3-dummyserver-hypercornserver-py-run-hypercorn-in-thread-06",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-078",
+            "case_id": "werkzeug-a78a378ea13a-e91b36da9bca-src-werkzeug-utils-py-send-file-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-079",
+            "case_id": "werkzeug-9fd03aa9679f-5bd20c3121b0-werkzeug-urls-py-url-quote-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-081",
+            "case_id": "urllib3-84abc7f897cc-d44f0e53d9b6-test-conftest-py-run-server-in-thread-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-082",
+            "case_id": "jinja-43d422893065-f0a9f319b7c2-src-jinja2-asyncfilters-py-async-select-or-reject-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-083",
+            "case_id": "click-607f015ad5b4-f41b71ccd765-click-exceptions-py-badoptionusage-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-084",
+            "case_id": "flask-81c2440a054a-ae41df9a77ce-flask-cli-py-find-best-app-04",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-086",
+            "case_id": "flask-81c2440a054a-ae41df9a77ce-flask-cli-py-locate-app-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-087",
+            "case_id": "click-b1b4449cda67-fdceb39d3446-click-testing-py-result-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-088",
+            "case_id": "urllib3-13b0ab1c1bbd-e1416c471482-urllib3-util-py-timeout-06",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-091",
+            "case_id": "werkzeug-ba43808a2fea-97d6d2cf0d56-werkzeug-routing-py-map-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-092",
+            "case_id": "urllib3-2ef05adfcf00-287052a16a59-src-urllib3-util-proxy-py-create-proxy-ssl-context-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-093",
+            "case_id": "urllib3-819bc462b636-efd656598857-urllib3-exceptions-py-maxretryerror-04",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-094",
+            "case_id": "click-77ce48f8d7d3-0103c9570650-src-click-testing-py-namedtextiowrapper-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-095",
+            "case_id": "urllib3-8640a3131be2-f6217168638e-urllib3-response-py-httpresponse-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-097",
+            "case_id": "werkzeug-cd0cc09fc31b-aee68cfa9a76-werkzeug-compat-py-to-bytes-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-098",
+            "case_id": "werkzeug-c5dd4a0e9149-081c3de5dc92-werkzeug-compat-py-to-bytes-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-100",
+            "case_id": "werkzeug-c5dd4a0e9149-081c3de5dc92-werkzeug-compat-py-to-native-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          }
+        ],
+        "filtering_false_positives": [],
+        "filtering_false_negatives": [],
+        "analysis_failures": []
+      },
+      "k3": {
+        "summary": {
+          "retrieval_misses_count": 52,
+          "filtering_false_positives_count": 1,
+          "filtering_false_negatives_count": 0,
+          "analysis_failures_count": 0
+        },
+        "retrieval_misses": [
+          {
+            "audit_id": "V2-HA-001",
+            "case_id": "click-9dd12077eed3-9e0d0b26d9c2-src-click-core-py-group-07",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-003",
+            "case_id": "urllib3-69f16a0c5553-3d7f98b07b6e-urllib3-util-retry-py-retry-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-004",
+            "case_id": "urllib3-33a29c5e34ee-8c7a43b4a4ca-src-urllib3-poolmanager-py-proxymanager-05",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-007",
+            "case_id": "flask-d625d411047f-7c40aa9e50d9-flask-cli-py-locate-app-04",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-010",
+            "case_id": "werkzeug-daad95172be6-33c50d2a6324-werkzeug-compat-py-to-unicode-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-011",
+            "case_id": "urllib3-da106d802a21-d48061505e72-src-urllib3-util-ssl-py-create-urllib3-context-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-012",
+            "case_id": "dateutil-04d9c2ea3e03-1b678d4bf598-dateutil-parser-parser-py-timelex-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-013",
+            "case_id": "click-fde47b4b4f97-5961d31fb566-src-click-core-py-option-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-015",
+            "case_id": "requests-d22eaf96e2a1-012f0334ce43-requests-cookies-py-cookiejar-from-dict-04",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-016",
+            "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-release-versions-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-017",
+            "case_id": "click-537e51eb7812-52f9d9b68893-click-termui-impl-py-nullpager-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-018",
+            "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-specifier-sets-06",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-021",
+            "case_id": "click-66a681f3cdb8-3363233c1032-click-bashcomplete-py-get-choices-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-022",
+            "case_id": "requests-ad65b0cb1912-85400d8d6751-requests-utils-py-get-environ-proxies-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-023",
+            "case_id": "click-537e51eb7812-52f9d9b68893-click-termui-impl-py-pipepager-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-033",
+            "case_id": "click-77ce48f8d7d3-0103c9570650-tests-test-termui-py-create-progress-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-034",
+            "case_id": "urllib3-17aacb60ea36-c6629d4612b5-dummyserver-server-py-tornadoserverthread-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-035",
+            "case_id": "click-948d7a707a0a-0e0c00324a5a-src-click-testing-py-clirunner-04",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-038",
+            "case_id": "werkzeug-11cf4006304e-9c2be3c7d6a1-werkzeug-datastructures-py-headers-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-039",
+            "case_id": "flask-92f63a1c1d48-523e27118359-flask-cli-py-flaskgroup-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-041",
+            "case_id": "werkzeug-1058daa00a71-5ff0a573f4b7-src-werkzeug-internal-py-wsgi-decoding-dance-05",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-042",
+            "case_id": "urllib3-494213c96915-c67c0949e9c9-src-urllib3-util-retry-py-retry-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-043",
+            "case_id": "urllib3-83ddac162242-5a1562cc5e70-src-urllib3-util-url-py-encode-invalid-chars-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-044",
+            "case_id": "urllib3-f28041449069-54d26d62547a-urllib3-response-py-httpresponse-04",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-049",
+            "case_id": "urllib3-fc76bcb911ef-6568c5950208-src-urllib3-util-ssl-py-is-has-never-check-common-name-reliable-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-052",
+            "case_id": "werkzeug-1058daa00a71-5ff0a573f4b7-src-werkzeug-test-py-stream-encode-multipart-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-061",
+            "case_id": "werkzeug-6c11af5ab0b0-b01ff62f2867-src-werkzeug-utils-py-send-file-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-063",
+            "case_id": "werkzeug-7842df853bed-4f0fe2944342-werkzeug-urls-py-url-quote-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-064",
+            "case_id": "jinja-f76c3edf2b2b-2319cd540991-jinja2-filters-py-make-attrgetter-05",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-068",
+            "case_id": "urllib3-b34619f94ece-52392654b301-src-urllib3-response-py-httpresponse-07",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-069",
+            "case_id": "werkzeug-8f19cc210a68-b658dca43640-werkzeug-serving-py-run-simple-06",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-070",
+            "case_id": "urllib3-382ab32f2379-691679f738ae-src-urllib3-poolmanager-py-proxymanager-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-071",
+            "case_id": "werkzeug-14400a6d442e-cc23b3550d12-werkzeug-serving-py-run-simple-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-072",
+            "case_id": "requests-823519d45c0b-d49f3e258ca6-requests-packages-urllib3-util-retry-py-retry-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-073",
+            "case_id": "jinja-5236d8cc7ef9-68f7767541fc-jinja2-exceptions-py-templatesyntaxerror-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-074",
+            "case_id": "urllib3-70628ce8ebb2-bedc00c44cc6-urllib3-connectionpool-py-httpsconnectionpool-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-075",
+            "case_id": "urllib3-d0fde3672e4a-6ea85ca539bf-urllib3-response-py-httpresponse-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-076",
+            "case_id": "urllib3-e67f13c44fa4-7e3884d973c5-src-urllib3-util-ssl-py-is-has-never-check-common-name-reliable-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-077",
+            "case_id": "urllib3-d494c47cbd6a-5487206c70d3-dummyserver-hypercornserver-py-run-hypercorn-in-thread-06",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-078",
+            "case_id": "werkzeug-a78a378ea13a-e91b36da9bca-src-werkzeug-utils-py-send-file-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-079",
+            "case_id": "werkzeug-9fd03aa9679f-5bd20c3121b0-werkzeug-urls-py-url-quote-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-082",
+            "case_id": "jinja-43d422893065-f0a9f319b7c2-src-jinja2-asyncfilters-py-async-select-or-reject-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-083",
+            "case_id": "click-607f015ad5b4-f41b71ccd765-click-exceptions-py-badoptionusage-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-086",
+            "case_id": "flask-81c2440a054a-ae41df9a77ce-flask-cli-py-locate-app-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-088",
+            "case_id": "urllib3-13b0ab1c1bbd-e1416c471482-urllib3-util-py-timeout-06",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-091",
+            "case_id": "werkzeug-ba43808a2fea-97d6d2cf0d56-werkzeug-routing-py-map-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-093",
+            "case_id": "urllib3-819bc462b636-efd656598857-urllib3-exceptions-py-maxretryerror-04",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-094",
+            "case_id": "click-77ce48f8d7d3-0103c9570650-src-click-testing-py-namedtextiowrapper-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-095",
+            "case_id": "urllib3-8640a3131be2-f6217168638e-urllib3-response-py-httpresponse-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-097",
+            "case_id": "werkzeug-cd0cc09fc31b-aee68cfa9a76-werkzeug-compat-py-to-bytes-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-098",
+            "case_id": "werkzeug-c5dd4a0e9149-081c3de5dc92-werkzeug-compat-py-to-bytes-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-100",
+            "case_id": "werkzeug-c5dd4a0e9149-081c3de5dc92-werkzeug-compat-py-to-native-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          }
+        ],
+        "filtering_false_positives": [
+          {
+            "audit_id": "V2-HA-067",
+            "case_id": "werkzeug-8f19cc210a68-b658dca43640-werkzeug-reloader-py-find-observable-paths-01",
+            "reason": "positional semantic drift / changed positional binding"
+          }
+        ],
+        "filtering_false_negatives": [],
+        "analysis_failures": []
+      },
+      "k5": {
+        "summary": {
+          "retrieval_misses_count": 39,
+          "filtering_false_positives_count": 1,
+          "filtering_false_negatives_count": 0,
+          "analysis_failures_count": 0
+        },
+        "retrieval_misses": [
+          {
+            "audit_id": "V2-HA-003",
+            "case_id": "urllib3-69f16a0c5553-3d7f98b07b6e-urllib3-util-retry-py-retry-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-004",
+            "case_id": "urllib3-33a29c5e34ee-8c7a43b4a4ca-src-urllib3-poolmanager-py-proxymanager-05",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-007",
+            "case_id": "flask-d625d411047f-7c40aa9e50d9-flask-cli-py-locate-app-04",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-010",
+            "case_id": "werkzeug-daad95172be6-33c50d2a6324-werkzeug-compat-py-to-unicode-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-011",
+            "case_id": "urllib3-da106d802a21-d48061505e72-src-urllib3-util-ssl-py-create-urllib3-context-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-016",
+            "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-release-versions-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-017",
+            "case_id": "click-537e51eb7812-52f9d9b68893-click-termui-impl-py-nullpager-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-018",
+            "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-specifier-sets-06",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-021",
+            "case_id": "click-66a681f3cdb8-3363233c1032-click-bashcomplete-py-get-choices-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-022",
+            "case_id": "requests-ad65b0cb1912-85400d8d6751-requests-utils-py-get-environ-proxies-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-023",
+            "case_id": "click-537e51eb7812-52f9d9b68893-click-termui-impl-py-pipepager-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-033",
+            "case_id": "click-77ce48f8d7d3-0103c9570650-tests-test-termui-py-create-progress-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-034",
+            "case_id": "urllib3-17aacb60ea36-c6629d4612b5-dummyserver-server-py-tornadoserverthread-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-038",
+            "case_id": "werkzeug-11cf4006304e-9c2be3c7d6a1-werkzeug-datastructures-py-headers-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-039",
+            "case_id": "flask-92f63a1c1d48-523e27118359-flask-cli-py-flaskgroup-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-042",
+            "case_id": "urllib3-494213c96915-c67c0949e9c9-src-urllib3-util-retry-py-retry-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-044",
+            "case_id": "urllib3-f28041449069-54d26d62547a-urllib3-response-py-httpresponse-04",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-049",
+            "case_id": "urllib3-fc76bcb911ef-6568c5950208-src-urllib3-util-ssl-py-is-has-never-check-common-name-reliable-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-061",
+            "case_id": "werkzeug-6c11af5ab0b0-b01ff62f2867-src-werkzeug-utils-py-send-file-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-063",
+            "case_id": "werkzeug-7842df853bed-4f0fe2944342-werkzeug-urls-py-url-quote-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-064",
+            "case_id": "jinja-f76c3edf2b2b-2319cd540991-jinja2-filters-py-make-attrgetter-05",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-068",
+            "case_id": "urllib3-b34619f94ece-52392654b301-src-urllib3-response-py-httpresponse-07",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-069",
+            "case_id": "werkzeug-8f19cc210a68-b658dca43640-werkzeug-serving-py-run-simple-06",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-070",
+            "case_id": "urllib3-382ab32f2379-691679f738ae-src-urllib3-poolmanager-py-proxymanager-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-071",
+            "case_id": "werkzeug-14400a6d442e-cc23b3550d12-werkzeug-serving-py-run-simple-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-072",
+            "case_id": "requests-823519d45c0b-d49f3e258ca6-requests-packages-urllib3-util-retry-py-retry-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-073",
+            "case_id": "jinja-5236d8cc7ef9-68f7767541fc-jinja2-exceptions-py-templatesyntaxerror-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-074",
+            "case_id": "urllib3-70628ce8ebb2-bedc00c44cc6-urllib3-connectionpool-py-httpsconnectionpool-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-075",
+            "case_id": "urllib3-d0fde3672e4a-6ea85ca539bf-urllib3-response-py-httpresponse-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-076",
+            "case_id": "urllib3-e67f13c44fa4-7e3884d973c5-src-urllib3-util-ssl-py-is-has-never-check-common-name-reliable-01",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-077",
+            "case_id": "urllib3-d494c47cbd6a-5487206c70d3-dummyserver-hypercornserver-py-run-hypercorn-in-thread-06",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-078",
+            "case_id": "werkzeug-a78a378ea13a-e91b36da9bca-src-werkzeug-utils-py-send-file-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-079",
+            "case_id": "werkzeug-9fd03aa9679f-5bd20c3121b0-werkzeug-urls-py-url-quote-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-083",
+            "case_id": "click-607f015ad5b4-f41b71ccd765-click-exceptions-py-badoptionusage-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-086",
+            "case_id": "flask-81c2440a054a-ae41df9a77ce-flask-cli-py-locate-app-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-088",
+            "case_id": "urllib3-13b0ab1c1bbd-e1416c471482-urllib3-util-py-timeout-06",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-095",
+            "case_id": "urllib3-8640a3131be2-f6217168638e-urllib3-response-py-httpresponse-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-097",
+            "case_id": "werkzeug-cd0cc09fc31b-aee68cfa9a76-werkzeug-compat-py-to-bytes-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-098",
+            "case_id": "werkzeug-c5dd4a0e9149-081c3de5dc92-werkzeug-compat-py-to-bytes-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          }
+        ],
+        "filtering_false_positives": [
+          {
+            "audit_id": "V2-HA-067",
+            "case_id": "werkzeug-8f19cc210a68-b658dca43640-werkzeug-reloader-py-find-observable-paths-01",
+            "reason": "positional semantic drift / changed positional binding"
+          }
+        ],
+        "filtering_false_negatives": [],
+        "analysis_failures": []
+      },
+      "k10": {
+        "summary": {
+          "retrieval_misses_count": 18,
+          "filtering_false_positives_count": 2,
+          "filtering_false_negatives_count": 2,
+          "analysis_failures_count": 0
+        },
+        "retrieval_misses": [
+          {
+            "audit_id": "V2-HA-003",
+            "case_id": "urllib3-69f16a0c5553-3d7f98b07b6e-urllib3-util-retry-py-retry-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-004",
+            "case_id": "urllib3-33a29c5e34ee-8c7a43b4a4ca-src-urllib3-poolmanager-py-proxymanager-05",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-007",
+            "case_id": "flask-d625d411047f-7c40aa9e50d9-flask-cli-py-locate-app-04",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-010",
+            "case_id": "werkzeug-daad95172be6-33c50d2a6324-werkzeug-compat-py-to-unicode-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-042",
+            "case_id": "urllib3-494213c96915-c67c0949e9c9-src-urllib3-util-retry-py-retry-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-044",
+            "case_id": "urllib3-f28041449069-54d26d62547a-urllib3-response-py-httpresponse-04",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-061",
+            "case_id": "werkzeug-6c11af5ab0b0-b01ff62f2867-src-werkzeug-utils-py-send-file-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-063",
+            "case_id": "werkzeug-7842df853bed-4f0fe2944342-werkzeug-urls-py-url-quote-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-064",
+            "case_id": "jinja-f76c3edf2b2b-2319cd540991-jinja2-filters-py-make-attrgetter-05",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-069",
+            "case_id": "werkzeug-8f19cc210a68-b658dca43640-werkzeug-serving-py-run-simple-06",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-073",
+            "case_id": "jinja-5236d8cc7ef9-68f7767541fc-jinja2-exceptions-py-templatesyntaxerror-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-074",
+            "case_id": "urllib3-70628ce8ebb2-bedc00c44cc6-urllib3-connectionpool-py-httpsconnectionpool-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-075",
+            "case_id": "urllib3-d0fde3672e4a-6ea85ca539bf-urllib3-response-py-httpresponse-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-078",
+            "case_id": "werkzeug-a78a378ea13a-e91b36da9bca-src-werkzeug-utils-py-send-file-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-079",
+            "case_id": "werkzeug-9fd03aa9679f-5bd20c3121b0-werkzeug-urls-py-url-quote-08",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-086",
+            "case_id": "flask-81c2440a054a-ae41df9a77ce-flask-cli-py-locate-app-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-095",
+            "case_id": "urllib3-8640a3131be2-f6217168638e-urllib3-response-py-httpresponse-03",
+            "reason": "Target historical chunk not retrieved in top-k"
+          },
+          {
+            "audit_id": "V2-HA-097",
+            "case_id": "werkzeug-cd0cc09fc31b-aee68cfa9a76-werkzeug-compat-py-to-bytes-02",
+            "reason": "Target historical chunk not retrieved in top-k"
+          }
+        ],
+        "filtering_false_positives": [
+          {
+            "audit_id": "V2-HA-067",
+            "case_id": "werkzeug-8f19cc210a68-b658dca43640-werkzeug-reloader-py-find-observable-paths-01",
+            "reason": "positional semantic drift / changed positional binding"
+          },
+          {
+            "audit_id": "V2-HA-071",
+            "case_id": "werkzeug-14400a6d442e-cc23b3550d12-werkzeug-serving-py-run-simple-02",
+            "reason": "positional semantic drift / changed positional binding"
+          }
+        ],
+        "filtering_false_negatives": [
+          {
+            "audit_id": "V2-HA-016",
+            "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-release-versions-08",
+            "reason": "framework-mediated invocation semantics"
+          },
+          {
+            "audit_id": "V2-HA-018",
+            "case_id": "packaging-0cc1cc8eea11-0d799f1ae4ae-tests-property-strategies-py-specifier-sets-06",
+            "reason": "framework-mediated invocation semantics"
+          }
+        ],
+        "analysis_failures": []
       }
     }
   }

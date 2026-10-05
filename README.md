@@ -8,7 +8,7 @@ current repository; compatibility is not equivalent to recency or change.
 
 - V1: Core evolution signatures, static call compatibility, controlled/real benchmarks, and a minimal BM25 retrieval gate.
 - V2: Git-history mining and mined compatibility cases.
-- V3: Sparse and dense retrieval with compatibility-aware ranking.
+- V3: Sparse and deterministic dense retrieval evaluated with V1 static-signature filtering.
 - V4: Generation evaluation using compatible retrieval evidence.
 - V5: Structural evolution analysis for imports, moves, and compound changes.
 
@@ -45,6 +45,21 @@ only statically resolvable in-repo Python call sites. `**kwargs`/`*args` call
 expansions are scored conservatively, event prevalence is capped at 8 usages per
 event, and harness files such as `noxfile.py` and `conftest.py` are included as
 call sites.
+
+## V3 Retrieval Evaluation
+
+V3 evaluates retrieval only within the exact `(repository, file path, symbol)`
+target API identified by each frozen audit case. It uses the existing V1 static
+signature validator; it does not provide a distinct full compatibility decision
+mode. Target-only human-label metrics, candidate provenance, compatibility
+status, and SHA-256 hashes of frozen inputs are recorded in
+`results/retrieval/`. Regenerate them with:
+
+```powershell
+python experiments/retrieval/evaluate_repository_retrieval.py
+```
+
+See `docs/contributions/JYOTHIKA.md` for the evaluation and artifact contract.
 
 ## Validated V1
 
