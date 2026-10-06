@@ -219,3 +219,4 @@ __marimo__/
 
 # JANUS V2 git mining clones (recreated on demand)
 .janus_mine/
+.env
