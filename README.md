@@ -23,7 +23,7 @@ documented, and verified.
 python -m pytest
 ```
 
-## Validated V2 Mining And Audit
+## V2 Mining And Preliminary Audit
 
 V2 mines real Python API evolution and historical call sites across nine mature
 repositories. The committed run covers 15,387 commits, 700 usable evolution
@@ -31,12 +31,11 @@ events, and 2,269 mined historical usages. Of these, 172 are unsupported
 variadic cases; the remaining mined labels are JANUS V1 STATIC-ONLY
 pseudo-labels, not independent ground truth.
 
-The frozen independent human audit contains 100 cases from 100 unique evolution
-events and has 95/100 agreement with JANUS V1. It is a stratified validation
-sample, not a random prevalence sample: it does not establish expected
-GitHub-wide accuracy. The audit does not show that evolution information beats
-STATIC-ONLY. See `results/mining/human_audit_results.json` and
-`docs/contributions/SHIVHA.md` for protocol and limitations.
+The historical 100-case audit is preliminary, not independent human ground
+truth: its finalization code derived most labels from JANUS predictions and
+asserted expected totals. It cannot support accuracy or prevalence claims. A
+new prediction-blinded package is in `results/validation/`; see
+`docs/ANNOTATION_PROTOCOL.md` and `docs/PUBLICATION_VALIDATION_PROTOCOL.md`.
 
 ## Known Limitations
 

@@ -482,6 +482,13 @@ def clone_repository(url: str, destination: Path) -> None:
         raise GitError(f"git clone {url} failed: {message}")
 
 
+def update_repository(url: str, destination: Path) -> None:
+    """Fetch a cached clone without changing its worktree or checked-out HEAD."""
+    if not url or not (destination / ".git").exists():
+        return
+    run_git(destination, "fetch", "--prune", "--tags", "origin")
+
+
 @dataclass
 class GitRepository:
     """Read-only git access used by the miner."""
@@ -512,8 +519,8 @@ class GitRepository:
         except ValueError:
             return 0
 
-    def changed_python_versions(self, max_commits: int = 0) -> list[Commit]:
-        """List every Python file version transition in the history, newest first."""
+    def changed_python_versions(self, revision: str = "HEAD", max_commits: int = 0) -> list[Commit]:
+        """List Python transitions reachable from the resolved revision, newest first."""
         output = str(
             run_git(
                 self.path,
@@ -523,6 +530,7 @@ class GitRepository:
                 "--abbrev=40",
                 "--no-renames",
                 "--format=%x1e%H %P",
+                revision,
                 "--",
                 "*.py",
             )
@@ -708,6 +716,7 @@ class RepositoryScan:
     url: str
     revision: str
     head: str
+    resolved_revision: str = ""
     commits_examined: int = 0
     file_versions_examined: int = 0
     candidate_events: int = 0
@@ -901,11 +910,13 @@ def mine_repository(
         url=url,
         revision=revision,
         head=head,
+        resolved_revision=resolved or "",
     )
     if resolved is None:
         scan.exclusions["revision_unavailable"] += 1
         return scan
-    commits = repository.changed_python_versions(max_commits=max_commits)
+    # The resolved object, rather than repository HEAD, is the history boundary.
+    commits = repository.changed_python_versions(resolved, max_commits=max_commits)
     scan.commits_examined = len({commit[0] for commit in commits})
     scan.file_versions_examined = len(commits)
     candidates = detect_candidate_events(repository, commits, label, scan.exclusions)
@@ -991,8 +1002,15 @@ def build_records(
                     "compatibility_reasons": list(usage.reasons),
                     "call_shape": usage.call_shape,
                     "compatibility_source": "janus.scoring.engine.assess_compatibility",
+                    "label_provenance": {
+                        "janus_pseudo_label": "compatible" if usage.compatible else "incompatible",
+                        "human_label": None,
+                        "runtime_label": None,
+                        "status": "pseudo_label",
+                    },
                     "repository_url": scan.url,
                     "mined_revision": scan.revision,
+                    "resolved_revision": scan.resolved_revision,
                     "provenance": (
                         f"{scan.repository}@{event.event.historical_commit[:12]}"
                         f"..{event.event.commit[:12]}"
@@ -1180,6 +1198,7 @@ def build_report(
                 "repository": scan.repository,
                 "url": scan.url,
                 "pinned_revision": scan.revision,
+                "resolved_revision": scan.resolved_revision,
                 "fetched_head": scan.head,
                 "commits_examined": scan.commits_examined,
                 "file_versions_examined": scan.file_versions_examined,
@@ -1282,6 +1301,7 @@ def mine(
     for label, url in urls.items():
         destination = cache_path / label
         clone_repository(url, destination)
+        update_repository(url, destination)
         scan = mine_repository(
             label=label,
             url=url,

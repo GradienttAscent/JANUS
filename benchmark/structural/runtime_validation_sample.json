@@ -1,0 +1,1102 @@
+{
+  "study": "RQ3 independent executable runtime validation",
+  "selection_timestamp_utc": "2026-10-07T13:23:01.322173+00:00",
+  "selection_before_execution": true,
+  "fixed_seed": 20261007,
+  "requested_sample_size": 50,
+  "eligible_population_size": 1247,
+  "selection_method": "All rare structural-type/decision strata, then deterministic repository-spread sampling from MOVE-compatible cases.",
+  "population_composition": {
+    "structural_type": {
+      "MOVE": 1242,
+      "RE_EXPORT": 1,
+      "WRAPPER": 4
+    },
+    "decision": {
+      "compatible": 1246,
+      "incompatible": 1
+    }
+  },
+  "raw_sample_composition": {
+    "structural_type": {
+      "MOVE": 45,
+      "RE_EXPORT": 1,
+      "WRAPPER": 4
+    },
+    "decision": {
+      "compatible": 49,
+      "incompatible": 1
+    },
+    "repository": {
+      "click": 4,
+      "dateutil": 2,
+      "flask": 4,
+      "itsdangerous": 1,
+      "jinja": 14,
+      "packaging": 5,
+      "requests": 4,
+      "urllib3": 7,
+      "werkzeug": 9
+    }
+  },
+  "protected_artifact_hashes_before_execution": {
+    "benchmark/structural/real_cases.json": "57034a430ecdc708b412580dfbbde9b5990161276a0e54a0b288bd0c7f67ddc5",
+    "results/structural/lineage_static_composition.json": "7395398f962773fa08f72ed1ec55454d42dc337023c8a8c0b55410dcd0ca69ab",
+    "results/structural/lineage_static_report.md": "7a5327316250f3607db2bd6e3b44393f36f482f4f570bf19ab48bc51edff5d6e",
+    "results/core/metrics.json": "89a479ed81fb049e63eef1b1cc67155c14a27ed0adae15ac49abbecb2e3aae24",
+    "results/core/real_metrics.json": "0cef367a1b3963c926fabeec5c97ffb74a21dfc375a595e9b06bdbad2a3c70a2",
+    "results/retrieval/metrics.json": "c79f05c9c7dde3249100acac1d2f506eac481e3556292b5aeda50e2626122b99"
+  },
+  "cases": [
+    {
+      "case_id": "rv-0648c3feb81b38d8",
+      "repository": "werkzeug",
+      "repository_url": "https://github.com/werkzeug.git",
+      "historical_sha": "0f341ea8e5dfb00a6866cf4cbc798c126e063d84",
+      "target_sha": "adb0edd6bf25453f5239072682907c3053d4ef98",
+      "historical_path": "tests/test_debug.py",
+      "historical_line": 31,
+      "historical_symbol": "debug_repr",
+      "mapped_target_path": "src/werkzeug/debug/repr.py",
+      "mapped_target_symbol": "debug_repr",
+      "structural_type": "MOVE",
+      "historical_usage": "debug_repr([])",
+      "historical_callee": "debug_repr",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-0bc35f3af24319d9",
+      "repository": "requests",
+      "repository_url": "https://github.com/requests.git",
+      "historical_sha": "1832e33753d5bd865eb1f9b240d478566edc1908",
+      "target_sha": "0bfbacd8b15ddb6e0c3bc86eb81d969ff4bcc0ae",
+      "historical_path": "requests/packages/charade/chardistribution.py",
+      "historical_line": 123,
+      "historical_symbol": "wrap_ord",
+      "mapped_target_path": "requests/packages/chardet/compat.py",
+      "mapped_target_symbol": "wrap_ord",
+      "structural_type": "MOVE",
+      "historical_usage": "wrap_ord(aBuf[0])",
+      "historical_callee": "wrap_ord",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-0d6529449eca0bbc",
+      "repository": "dateutil",
+      "repository_url": "https://github.com/dateutil.git",
+      "historical_sha": "b21555f3b6afd2a0c660293b21e19b32f1d4f50e",
+      "target_sha": "da9ecd07a257cb5d1c7bfa08459b1ccfcabe6d23",
+      "historical_path": "dateutil/test/test_internals.py",
+      "historical_line": 60,
+      "historical_symbol": "_parsetz",
+      "mapped_target_path": "src/dateutil/parser/_parser.py",
+      "mapped_target_symbol": "DEFAULTTZPARSER.parse",
+      "structural_type": "WRAPPER",
+      "historical_usage": "_parsetz('+05:00')",
+      "historical_callee": "_parsetz",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "target_forwarder",
+        "provenance": "DEFAULTTZPARSER.parse"
+      }
+    },
+    {
+      "case_id": "rv-0e0ebec681394c04",
+      "repository": "jinja",
+      "repository_url": "https://github.com/jinja.git",
+      "historical_sha": "a9b06f4bd271de7f56347f602dd90b41c3db8327",
+      "target_sha": "1932ce3dc44e16394888cf04666d9b7a1795da76",
+      "historical_path": "tests/test_asyncfilters.py",
+      "historical_line": 29,
+      "historical_symbol": "mark_dualiter",
+      "mapped_target_path": "tests/test_async_filters.py",
+      "mapped_target_symbol": "mark_dualiter",
+      "structural_type": "MOVE",
+      "historical_usage": "mark_dualiter(\"foo\", lambda: range(10))",
+      "historical_callee": "mark_dualiter",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R099"
+      }
+    },
+    {
+      "case_id": "rv-24d82ff9d6718e21",
+      "repository": "requests",
+      "repository_url": "https://github.com/requests.git",
+      "historical_sha": "e9fa2e2da3076e4f55f18b3f4a169c7b3916b272",
+      "target_sha": "d63e94f552ebf77ccf45d97e5863ac46500fa2c7",
+      "historical_path": "requests/sessions.py",
+      "historical_line": 760,
+      "historical_symbol": "get_environ_proxies",
+      "mapped_target_path": "src/requests/utils.py",
+      "mapped_target_symbol": "get_environ_proxies",
+      "structural_type": "MOVE",
+      "historical_usage": "get_environ_proxies(url, no_proxy=no_proxy)",
+      "historical_callee": "get_environ_proxies",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-27c25bb9eb0558cc",
+      "repository": "jinja",
+      "repository_url": "https://github.com/jinja.git",
+      "historical_sha": "4a59ac9514d2ec3cfd8a38780ce81a250e31b692",
+      "target_sha": "86f1432cf8dc7d81cf792e8e3f7ef6394e2231cf",
+      "historical_path": "src/jinja/asyncsupport.py",
+      "historical_line": 168,
+      "historical_symbol": "patch_filters",
+      "mapped_target_path": "src/jinja2/asyncsupport.py",
+      "mapped_target_symbol": "patch_filters",
+      "structural_type": "MOVE",
+      "historical_usage": "patch_filters()",
+      "historical_callee": "patch_filters",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-2e78c1cb06b0f9b5",
+      "repository": "flask",
+      "repository_url": "https://github.com/flask.git",
+      "historical_sha": "ea2e9609bcefffe000cc5a184ab78239cd65d95b",
+      "target_sha": "5e1ced3c055f7eb567bf7266c98de3d44ceea1b4",
+      "historical_path": "flask/sessions.py",
+      "historical_line": 178,
+      "historical_symbol": "TaggedJSONSerializer",
+      "mapped_target_path": "flask/json/tag.py",
+      "mapped_target_symbol": "TaggedJSONSerializer",
+      "structural_type": "RE_EXPORT",
+      "historical_usage": "TaggedJSONSerializer()",
+      "historical_callee": "TaggedJSONSerializer",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "target_import",
+        "provenance": "flask.json.tag.TaggedJSONSerializer"
+      }
+    },
+    {
+      "case_id": "rv-2fc01c7fec7ec933",
+      "repository": "flask",
+      "repository_url": "https://github.com/flask.git",
+      "historical_sha": "1e5746bb2b0ca82d2bd77edf1f153fdcca70503f",
+      "target_sha": "5f009374fd28aba381f375391b70ac131926bd9d",
+      "historical_path": "examples/minitwit/test_minitwit.py",
+      "historical_line": 93,
+      "historical_symbol": "register_and_login",
+      "mapped_target_path": "examples/minitwit/tests/test_minitwit.py",
+      "mapped_target_symbol": "register_and_login",
+      "structural_type": "MOVE",
+      "historical_usage": "register_and_login(client, 'user1', 'default')",
+      "historical_callee": "register_and_login",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R099"
+      }
+    },
+    {
+      "case_id": "rv-3f71b84a87db3466",
+      "repository": "jinja",
+      "repository_url": "https://github.com/jinja.git",
+      "historical_sha": "8342180f3913daea28fcd6644a0ba4c69391b189",
+      "target_sha": "e1e1e7d18b0badcd982b0bbde4ed1ee8d8c19eb3",
+      "historical_path": "jinja2/lexer.py",
+      "historical_line": 187,
+      "historical_symbol": "_describe_token_type",
+      "mapped_target_path": "src/jinja2/lexer.py",
+      "mapped_target_symbol": "_describe_token_type",
+      "structural_type": "MOVE",
+      "historical_usage": "_describe_token_type(token.type)",
+      "historical_callee": "_describe_token_type",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-428ec7b41365f0f2",
+      "repository": "werkzeug",
+      "repository_url": "https://github.com/werkzeug.git",
+      "historical_sha": "b6732ce8c71913bf69770b139feab1cf16164bb2",
+      "target_sha": "3b10a77ad980f30aba615602788ac16ecd2a5b42",
+      "historical_path": "werkzeug/wrappers/__init__.py",
+      "historical_line": 1076,
+      "historical_symbol": "_warn_if_string",
+      "mapped_target_path": "werkzeug/wrappers/request.py",
+      "mapped_target_symbol": "_warn_if_string",
+      "structural_type": "MOVE",
+      "historical_usage": "_warn_if_string(self.response)",
+      "historical_callee": "_warn_if_string",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-4dc93e4362b8111e",
+      "repository": "requests",
+      "repository_url": "https://github.com/requests.git",
+      "historical_sha": "826425fdfde06b0aab6fcee8a31d3407306246dc",
+      "target_sha": "36b0481f24aa45a0229791630b467971dd58c92f",
+      "historical_path": "requests/adapters.py",
+      "historical_line": 384,
+      "historical_symbol": "Timeout",
+      "mapped_target_path": "requests/packages/urllib3/util/timeout.py",
+      "mapped_target_symbol": "Timeout",
+      "structural_type": "MOVE",
+      "historical_usage": "Timeout(e, request=request)",
+      "historical_callee": "Timeout",
+      "lineage_static_decision": "incompatible",
+      "lineage_static_reason": "Keyword 'request' is not accepted by target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R042"
+      }
+    },
+    {
+      "case_id": "rv-55458f6f9f4c1aed",
+      "repository": "click",
+      "repository_url": "https://github.com/click.git",
+      "historical_sha": "700798252a509ca57bc7a12f7aa7fd67f9f8fd25",
+      "target_sha": "47cc96fb1fcaca88f55c1937afc50ba518d0ca8a",
+      "historical_path": "tests/test_utils_2/test_echo_via_pager.py",
+      "historical_line": 139,
+      "historical_symbol": "_test_gen_func_echo",
+      "mapped_target_path": "tests/test_utils/test_echo_via_pager.py",
+      "mapped_target_symbol": "_test_gen_func_echo",
+      "structural_type": "MOVE",
+      "historical_usage": "_test_gen_func_echo()",
+      "historical_callee": "_test_gen_func_echo",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-5c914279c71d8ca9",
+      "repository": "packaging",
+      "repository_url": "https://github.com/packaging.git",
+      "historical_sha": "09026d3ede51145cb767d611933c420a433f7731",
+      "target_sha": "df5f9dcbbfe797bbf23691c370348b18531ad7bd",
+      "historical_path": "packaging/tags.py",
+      "historical_line": 295,
+      "historical_symbol": "_py_interpreter_range",
+      "mapped_target_path": "src/packaging/tags.py",
+      "mapped_target_symbol": "_py_interpreter_range",
+      "structural_type": "MOVE",
+      "historical_usage": "_py_interpreter_range(python_version)",
+      "historical_callee": "_py_interpreter_range",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-636c5bdc90578847",
+      "repository": "urllib3",
+      "repository_url": "https://github.com/urllib3.git",
+      "historical_sha": "9e83eb9ca61d787aa87af0192242de70595b7cdc",
+      "target_sha": "3ed13276437eab7ddd534a3fb0048db7d73ab6d1",
+      "historical_path": "test/test_util.py",
+      "historical_line": 424,
+      "historical_symbol": "resolve_ssl_version",
+      "mapped_target_path": "src/urllib3/util/ssl_.py",
+      "mapped_target_symbol": "resolve_ssl_version",
+      "structural_type": "MOVE",
+      "historical_usage": "resolve_ssl_version(candidate)",
+      "historical_callee": "resolve_ssl_version",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-64d0ba3ce793e8af",
+      "repository": "urllib3",
+      "repository_url": "https://github.com/urllib3.git",
+      "historical_sha": "9e83eb9ca61d787aa87af0192242de70595b7cdc",
+      "target_sha": "3ed13276437eab7ddd534a3fb0048db7d73ab6d1",
+      "historical_path": "urllib3/contrib/appengine.py",
+      "historical_line": 223,
+      "historical_symbol": "is_prod_appengine",
+      "mapped_target_path": "src/urllib3/contrib/appengine.py",
+      "mapped_target_symbol": "is_prod_appengine",
+      "structural_type": "MOVE",
+      "historical_usage": "is_prod_appengine()",
+      "historical_callee": "is_prod_appengine",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-66340bb20ac3d2d5",
+      "repository": "dateutil",
+      "repository_url": "https://github.com/dateutil.git",
+      "historical_sha": "b21555f3b6afd2a0c660293b21e19b32f1d4f50e",
+      "target_sha": "da9ecd07a257cb5d1c7bfa08459b1ccfcabe6d23",
+      "historical_path": "dateutil/test/test_easter.py",
+      "historical_line": 78,
+      "historical_symbol": "easter",
+      "mapped_target_path": "src/dateutil/easter.py",
+      "mapped_target_symbol": "easter",
+      "structural_type": "MOVE",
+      "historical_usage": "easter(easter_date.year, EASTER_WESTERN)",
+      "historical_callee": "easter",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-6b35962182e65c84",
+      "repository": "jinja",
+      "repository_url": "https://github.com/jinja.git",
+      "historical_sha": "4a59ac9514d2ec3cfd8a38780ce81a250e31b692",
+      "target_sha": "86f1432cf8dc7d81cf792e8e3f7ef6394e2231cf",
+      "historical_path": "src/jinja/asyncsupport.py",
+      "historical_line": 62,
+      "historical_symbol": "concat_async",
+      "mapped_target_path": "src/jinja2/asyncsupport.py",
+      "mapped_target_symbol": "concat_async",
+      "structural_type": "MOVE",
+      "historical_usage": "concat_async(self.root_render_func(ctx))",
+      "historical_callee": "concat_async",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-6c86f2b87f338739",
+      "repository": "urllib3",
+      "repository_url": "https://github.com/urllib3.git",
+      "historical_sha": "b923534e67cc9e786b6a5962314d54af88386ea0",
+      "target_sha": "9316764e90aea8d193cd8f03b0caccdf02af3ba0",
+      "historical_path": "src/urllib3/http2.py",
+      "historical_line": 247,
+      "historical_symbol": "HTTP2Response",
+      "mapped_target_path": "src/urllib3/http2/connection.py",
+      "mapped_target_symbol": "HTTP2Response",
+      "structural_type": "MOVE",
+      "historical_usage": "HTTP2Response(\n            status=status,\n            headers=headers,\n            request_url=self._request_url,\n            data=bytes(data),\n        )",
+      "historical_callee": "HTTP2Response",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R093"
+      }
+    },
+    {
+      "case_id": "rv-70d7043181a8e1b1",
+      "repository": "werkzeug",
+      "repository_url": "https://github.com/werkzeug.git",
+      "historical_sha": "0f341ea8e5dfb00a6866cf4cbc798c126e063d84",
+      "target_sha": "adb0edd6bf25453f5239072682907c3053d4ef98",
+      "historical_path": "werkzeug/formparser.py",
+      "historical_line": 372,
+      "historical_symbol": "is_valid_multipart_boundary",
+      "mapped_target_path": "src/werkzeug/formparser.py",
+      "mapped_target_symbol": "is_valid_multipart_boundary",
+      "structural_type": "MOVE",
+      "historical_usage": "is_valid_multipart_boundary(boundary)",
+      "historical_callee": "is_valid_multipart_boundary",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-71fd0029f0964806",
+      "repository": "jinja",
+      "repository_url": "https://github.com/jinja.git",
+      "historical_sha": "42d4a4e38083e40a57d2b0d806ab69bdfc77e400",
+      "target_sha": "eac9acb7aeabf6f3e0ed4cb876e200e5e72d0d0e",
+      "historical_path": "src/jinja2/filters.py",
+      "historical_line": 1321,
+      "historical_symbol": "prepare_select_or_reject",
+      "mapped_target_path": "src/jinja/filters.py",
+      "mapped_target_symbol": "prepare_select_or_reject",
+      "structural_type": "MOVE",
+      "historical_usage": "prepare_select_or_reject(args, kwargs, modfunc, lookup_attr)",
+      "historical_callee": "prepare_select_or_reject",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-78f1ee6c92ef5fe4",
+      "repository": "packaging",
+      "repository_url": "https://github.com/packaging.git",
+      "historical_sha": "09026d3ede51145cb767d611933c420a433f7731",
+      "target_sha": "df5f9dcbbfe797bbf23691c370348b18531ad7bd",
+      "historical_path": "packaging/markers.py",
+      "historical_line": 169,
+      "historical_symbol": "format_full_version",
+      "mapped_target_path": "src/packaging/markers.py",
+      "mapped_target_symbol": "format_full_version",
+      "structural_type": "MOVE",
+      "historical_usage": "format_full_version(sys.implementation.version)",
+      "historical_callee": "format_full_version",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-7b806c3f91f63ed4",
+      "repository": "urllib3",
+      "repository_url": "https://github.com/urllib3.git",
+      "historical_sha": "59c122730badac2426dfbdecfe6be8afe0cd21c2",
+      "target_sha": "11a92fa416556c4a4d40306ecc7b67f83b20bac0",
+      "historical_path": "dummyserver/tornadoserver.py",
+      "historical_line": 82,
+      "historical_symbol": "_resolves_to_ipv6",
+      "mapped_target_path": "dummyserver/socketserver.py",
+      "mapped_target_symbol": "_resolves_to_ipv6",
+      "structural_type": "MOVE",
+      "historical_usage": "_resolves_to_ipv6(\"localhost\")",
+      "historical_callee": "_resolves_to_ipv6",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R056"
+      }
+    },
+    {
+      "case_id": "rv-86d29559df075e6d",
+      "repository": "jinja",
+      "repository_url": "https://github.com/jinja.git",
+      "historical_sha": "4a59ac9514d2ec3cfd8a38780ce81a250e31b692",
+      "target_sha": "86f1432cf8dc7d81cf792e8e3f7ef6394e2231cf",
+      "historical_path": "src/jinja/asyncsupport.py",
+      "historical_line": 263,
+      "historical_symbol": "patch_all",
+      "mapped_target_path": "src/jinja2/asyncsupport.py",
+      "mapped_target_symbol": "patch_all",
+      "structural_type": "MOVE",
+      "historical_usage": "patch_all()",
+      "historical_callee": "patch_all",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-9548579612669dcc",
+      "repository": "click",
+      "repository_url": "https://github.com/click.git",
+      "historical_sha": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+      "target_sha": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+      "historical_path": "click/termui.py",
+      "historical_line": 121,
+      "historical_symbol": "_build_prompt",
+      "mapped_target_path": "src/click/termui.py",
+      "mapped_target_symbol": "_build_prompt",
+      "structural_type": "MOVE",
+      "historical_usage": "_build_prompt(text, prompt_suffix, show_default, default, show_choices, type)",
+      "historical_callee": "_build_prompt",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-985acd333d602ad4",
+      "repository": "jinja",
+      "repository_url": "https://github.com/jinja.git",
+      "historical_sha": "8342180f3913daea28fcd6644a0ba4c69391b189",
+      "target_sha": "e1e1e7d18b0badcd982b0bbde4ed1ee8d8c19eb3",
+      "historical_path": "jinja2/lexer.py",
+      "historical_line": 422,
+      "historical_symbol": "Lexer",
+      "mapped_target_path": "src/jinja2/lexer.py",
+      "mapped_target_symbol": "Lexer",
+      "structural_type": "MOVE",
+      "historical_usage": "Lexer(environment)",
+      "historical_callee": "Lexer",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-9957f1b9c9cef385",
+      "repository": "flask",
+      "repository_url": "https://github.com/flask.git",
+      "historical_sha": "09392e0348e22dcac63973dd25ac10afc90230dd",
+      "target_sha": "ca278a8694f42e569a6d9f7d71c669465019bf06",
+      "historical_path": "flask/helpers.py",
+      "historical_line": 756,
+      "historical_symbol": "safe_join",
+      "mapped_target_path": "src/flask/helpers.py",
+      "mapped_target_symbol": "safe_join",
+      "structural_type": "MOVE",
+      "historical_usage": "safe_join(directory, filename)",
+      "historical_callee": "safe_join",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-9a18d3283aeb53a4",
+      "repository": "flask",
+      "repository_url": "https://github.com/flask.git",
+      "historical_sha": "077d06df5498d51c98983562cff876aff4ab862b",
+      "target_sha": "3550b26071e0f392ad67ece2ea5057a292bdc528",
+      "historical_path": "flask/testsuite/__init__.py",
+      "historical_line": 243,
+      "historical_symbol": "iter_suites",
+      "mapped_target_path": "tests/__init__.py",
+      "mapped_target_symbol": "iter_suites",
+      "structural_type": "MOVE",
+      "historical_usage": "iter_suites()",
+      "historical_callee": "iter_suites",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-9c30ecc64a2d044b",
+      "repository": "werkzeug",
+      "repository_url": "https://github.com/werkzeug.git",
+      "historical_sha": "0f341ea8e5dfb00a6866cf4cbc798c126e063d84",
+      "target_sha": "adb0edd6bf25453f5239072682907c3053d4ef98",
+      "historical_path": "werkzeug/exceptions.py",
+      "historical_line": 723,
+      "historical_symbol": "_find_exceptions",
+      "mapped_target_path": "src/werkzeug/exceptions.py",
+      "mapped_target_symbol": "_find_exceptions",
+      "structural_type": "MOVE",
+      "historical_usage": "_find_exceptions()",
+      "historical_callee": "_find_exceptions",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-a5973e0dbcfcc822",
+      "repository": "jinja",
+      "repository_url": "https://github.com/jinja.git",
+      "historical_sha": "8342180f3913daea28fcd6644a0ba4c69391b189",
+      "target_sha": "e1e1e7d18b0badcd982b0bbde4ed1ee8d8c19eb3",
+      "historical_path": "jinja2/environment.py",
+      "historical_line": 527,
+      "historical_symbol": "TokenStream",
+      "mapped_target_path": "src/jinja2/lexer.py",
+      "mapped_target_symbol": "TokenStream",
+      "structural_type": "MOVE",
+      "historical_usage": "TokenStream(stream, name, filename)",
+      "historical_callee": "TokenStream",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-ac9efe5c3e29e395",
+      "repository": "werkzeug",
+      "repository_url": "https://github.com/werkzeug.git",
+      "historical_sha": "0f341ea8e5dfb00a6866cf4cbc798c126e063d84",
+      "target_sha": "adb0edd6bf25453f5239072682907c3053d4ef98",
+      "historical_path": "werkzeug/serving.py",
+      "historical_line": 553,
+      "historical_symbol": "_SSLContext",
+      "mapped_target_path": "src/werkzeug/serving.py",
+      "mapped_target_symbol": "_SSLContext",
+      "structural_type": "MOVE",
+      "historical_usage": "_SSLContext(protocol)",
+      "historical_callee": "_SSLContext",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-b27dd0538d85fa6d",
+      "repository": "urllib3",
+      "repository_url": "https://github.com/urllib3.git",
+      "historical_sha": "9e83eb9ca61d787aa87af0192242de70595b7cdc",
+      "target_sha": "3ed13276437eab7ddd534a3fb0048db7d73ab6d1",
+      "historical_path": "test/with_dummyserver/test_proxy_poolmanager.py",
+      "historical_line": 31,
+      "historical_symbol": "proxy_from_url",
+      "mapped_target_path": "src/urllib3/poolmanager.py",
+      "mapped_target_symbol": "ProxyManager",
+      "structural_type": "WRAPPER",
+      "historical_usage": "proxy_from_url(self.proxy_url)",
+      "historical_callee": "proxy_from_url",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "target_forwarder",
+        "provenance": "ProxyManager"
+      }
+    },
+    {
+      "case_id": "rv-b86739bd0f1c50e1",
+      "repository": "werkzeug",
+      "repository_url": "https://github.com/werkzeug.git",
+      "historical_sha": "b6732ce8c71913bf69770b139feab1cf16164bb2",
+      "target_sha": "7c2d6780f70515ab346a8999e0b9b5b580d896cf",
+      "historical_path": "werkzeug/wrappers/__init__.py",
+      "historical_line": 1080,
+      "historical_symbol": "_iter_encoded",
+      "mapped_target_path": "werkzeug/wrappers/common_descriptors.py",
+      "mapped_target_symbol": "_iter_encoded",
+      "structural_type": "MOVE",
+      "historical_usage": "_iter_encoded(self.response, self.charset)",
+      "historical_callee": "_iter_encoded",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-bd4fa44ac40f3c5c",
+      "repository": "werkzeug",
+      "repository_url": "https://github.com/werkzeug.git",
+      "historical_sha": "a00fad4c43eba0fb1acf4b769d8798a60fb1ca8c",
+      "target_sha": "ccab93b71f0da03069416f82f736caef0e5bc14f",
+      "historical_path": "werkzeug/wrappers.py",
+      "historical_line": 1608,
+      "historical_symbol": "_clean_accept_ranges",
+      "mapped_target_path": "werkzeug/wrappers/__init__.py",
+      "mapped_target_symbol": "_clean_accept_ranges",
+      "structural_type": "MOVE",
+      "historical_usage": "_clean_accept_ranges(accept_ranges)",
+      "historical_callee": "_clean_accept_ranges",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-c1a864438361b535",
+      "repository": "jinja",
+      "repository_url": "https://github.com/jinja.git",
+      "historical_sha": "8342180f3913daea28fcd6644a0ba4c69391b189",
+      "target_sha": "e1e1e7d18b0badcd982b0bbde4ed1ee8d8c19eb3",
+      "historical_path": "jinja2/nodes.py",
+      "historical_line": 651,
+      "historical_symbol": "args_as_const",
+      "mapped_target_path": "src/jinja2/nodes.py",
+      "mapped_target_symbol": "args_as_const",
+      "structural_type": "MOVE",
+      "historical_usage": "args_as_const(self, eval_ctx)",
+      "historical_callee": "args_as_const",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-c1b9cce94c556f6e",
+      "repository": "jinja",
+      "repository_url": "https://github.com/jinja.git",
+      "historical_sha": "42d4a4e38083e40a57d2b0d806ab69bdfc77e400",
+      "target_sha": "eac9acb7aeabf6f3e0ed4cb876e200e5e72d0d0e",
+      "historical_path": "src/jinja2/filters.py",
+      "historical_line": 70,
+      "historical_symbol": "_prepare_attribute_parts",
+      "mapped_target_path": "src/jinja/filters.py",
+      "mapped_target_symbol": "_prepare_attribute_parts",
+      "structural_type": "MOVE",
+      "historical_usage": "_prepare_attribute_parts(attribute)",
+      "historical_callee": "_prepare_attribute_parts",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-c7017dc99aa9258e",
+      "repository": "packaging",
+      "repository_url": "https://github.com/packaging.git",
+      "historical_sha": "09026d3ede51145cb767d611933c420a433f7731",
+      "target_sha": "df5f9dcbbfe797bbf23691c370348b18531ad7bd",
+      "historical_path": "packaging/requirements.py",
+      "historical_line": 35,
+      "historical_symbol": "parse_requirement",
+      "mapped_target_path": "src/packaging/_parser.py",
+      "mapped_target_symbol": "_parse_requirement",
+      "structural_type": "WRAPPER",
+      "historical_usage": "parse_requirement(requirement_string)",
+      "historical_callee": "parse_requirement",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "target_forwarder",
+        "provenance": "_parse_requirement"
+      }
+    },
+    {
+      "case_id": "rv-c7a79b86cffc806d",
+      "repository": "werkzeug",
+      "repository_url": "https://github.com/werkzeug.git",
+      "historical_sha": "0f341ea8e5dfb00a6866cf4cbc798c126e063d84",
+      "target_sha": "adb0edd6bf25453f5239072682907c3053d4ef98",
+      "historical_path": "werkzeug/serving.py",
+      "historical_line": 324,
+      "historical_symbol": "is_ssl_error",
+      "mapped_target_path": "src/werkzeug/serving.py",
+      "mapped_target_symbol": "is_ssl_error",
+      "structural_type": "MOVE",
+      "historical_usage": "is_ssl_error(e)",
+      "historical_callee": "is_ssl_error",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-cff3ffd948e9beb2",
+      "repository": "werkzeug",
+      "repository_url": "https://github.com/werkzeug.git",
+      "historical_sha": "0f341ea8e5dfb00a6866cf4cbc798c126e063d84",
+      "target_sha": "adb0edd6bf25453f5239072682907c3053d4ef98",
+      "historical_path": "werkzeug/wrappers/base_response.py",
+      "historical_line": 412,
+      "historical_symbol": "_warn_if_string",
+      "mapped_target_path": "src/werkzeug/wrappers/base_response.py",
+      "mapped_target_symbol": "_warn_if_string",
+      "structural_type": "MOVE",
+      "historical_usage": "_warn_if_string(self.response)",
+      "historical_callee": "_warn_if_string",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-d18f8c01df3c5fcd",
+      "repository": "packaging",
+      "repository_url": "https://github.com/packaging.git",
+      "historical_sha": "09026d3ede51145cb767d611933c420a433f7731",
+      "target_sha": "df5f9dcbbfe797bbf23691c370348b18531ad7bd",
+      "historical_path": "packaging/markers.py",
+      "historical_line": 77,
+      "historical_symbol": "_format_marker",
+      "mapped_target_path": "src/packaging/markers.py",
+      "mapped_target_symbol": "_format_marker",
+      "structural_type": "MOVE",
+      "historical_usage": "_format_marker(marker[0])",
+      "historical_callee": "_format_marker",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-d3916055296d83d1",
+      "repository": "jinja",
+      "repository_url": "https://github.com/jinja.git",
+      "historical_sha": "4a59ac9514d2ec3cfd8a38780ce81a250e31b692",
+      "target_sha": "86f1432cf8dc7d81cf792e8e3f7ef6394e2231cf",
+      "historical_path": "src/jinja/environment.py",
+      "historical_line": 492,
+      "historical_symbol": "fail_for_missing_callable",
+      "mapped_target_path": "src/jinja2/environment.py",
+      "mapped_target_symbol": "fail_for_missing_callable",
+      "structural_type": "MOVE",
+      "historical_usage": "fail_for_missing_callable(\"no filter named %r\", name)",
+      "historical_callee": "fail_for_missing_callable",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-d6fca70e56b16566",
+      "repository": "click",
+      "repository_url": "https://github.com/click.git",
+      "historical_sha": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+      "target_sha": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+      "historical_path": "click/_bashcomplete.py",
+      "historical_line": 293,
+      "historical_symbol": "get_choices",
+      "mapped_target_path": "src/click/_bashcomplete.py",
+      "mapped_target_symbol": "get_choices",
+      "structural_type": "MOVE",
+      "historical_usage": "get_choices(cli, prog_name, args, incomplete)",
+      "historical_callee": "get_choices",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-e9eba113074300c9",
+      "repository": "jinja",
+      "repository_url": "https://github.com/jinja.git",
+      "historical_sha": "4a59ac9514d2ec3cfd8a38780ce81a250e31b692",
+      "target_sha": "86f1432cf8dc7d81cf792e8e3f7ef6394e2231cf",
+      "historical_path": "src/jinja/runtime.py",
+      "historical_line": 113,
+      "historical_symbol": "BlockReference",
+      "mapped_target_path": "src/jinja2/runtime.py",
+      "mapped_target_symbol": "BlockReference",
+      "structural_type": "MOVE",
+      "historical_usage": "BlockReference(name, self.__context, blocks, 0)",
+      "historical_callee": "BlockReference",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-ec50fb7b5d086510",
+      "repository": "click",
+      "repository_url": "https://github.com/click.git",
+      "historical_sha": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+      "target_sha": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+      "historical_path": "click/_bashcomplete.py",
+      "historical_line": 330,
+      "historical_symbol": "do_complete_fish",
+      "mapped_target_path": "src/click/_bashcomplete.py",
+      "mapped_target_symbol": "do_complete_fish",
+      "structural_type": "MOVE",
+      "historical_usage": "do_complete_fish(cli, prog_name)",
+      "historical_callee": "do_complete_fish",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-eff2dc33edcf333c",
+      "repository": "urllib3",
+      "repository_url": "https://github.com/urllib3.git",
+      "historical_sha": "51f4c679e5e6f4e3121c21b768517e92a9deb87d",
+      "target_sha": "c321319a7804d7c8567b0beb43fddf6ade5a5200",
+      "historical_path": "test/test_connection.py",
+      "historical_line": 57,
+      "historical_symbol": "match_hostname",
+      "mapped_target_path": "src/urllib3/util/ssl_match_hostname.py",
+      "mapped_target_symbol": "match_hostname",
+      "structural_type": "MOVE",
+      "historical_usage": "match_hostname(cert, asserted_hostname)",
+      "historical_callee": "match_hostname",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R088"
+      }
+    },
+    {
+      "case_id": "rv-f145ec2a2cb44cd2",
+      "repository": "jinja",
+      "repository_url": "https://github.com/jinja.git",
+      "historical_sha": "42d4a4e38083e40a57d2b0d806ab69bdfc77e400",
+      "target_sha": "eac9acb7aeabf6f3e0ed4cb876e200e5e72d0d0e",
+      "historical_path": "examples/basic/debugger.py",
+      "historical_line": 6,
+      "historical_symbol": "FileSystemLoader",
+      "mapped_target_path": "src/jinja/loaders.py",
+      "mapped_target_symbol": "FileSystemLoader",
+      "structural_type": "MOVE",
+      "historical_usage": "FileSystemLoader(\"templates\")",
+      "historical_callee": "FileSystemLoader",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-f69618e63eaf334d",
+      "repository": "urllib3",
+      "repository_url": "https://github.com/urllib3.git",
+      "historical_sha": "9e83eb9ca61d787aa87af0192242de70595b7cdc",
+      "target_sha": "3ed13276437eab7ddd534a3fb0048db7d73ab6d1",
+      "historical_path": "test/contrib/test_pyopenssl.py",
+      "historical_line": 21,
+      "historical_symbol": "inject_into_urllib3",
+      "mapped_target_path": "src/urllib3/contrib/pyopenssl.py",
+      "mapped_target_symbol": "inject_into_urllib3",
+      "structural_type": "MOVE",
+      "historical_usage": "inject_into_urllib3()",
+      "historical_callee": "inject_into_urllib3",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-f84efe386843a499",
+      "repository": "itsdangerous",
+      "repository_url": "https://github.com/itsdangerous.git",
+      "historical_sha": "75bbbda0c7df241636a9157cf08ad850e0ffe020",
+      "target_sha": "d4950c0913f7f5695b5af299c55ba40a79195b98",
+      "historical_path": "tests.py",
+      "historical_line": 274,
+      "historical_symbol": "JSONWebSignatureSerializer",
+      "mapped_target_path": "src/itsdangerous/__init__.py",
+      "mapped_target_symbol": "JSONWebSignatureSerializer",
+      "structural_type": "MOVE",
+      "historical_usage": "idmod.JSONWebSignatureSerializer('secret')",
+      "historical_callee": "idmod.JSONWebSignatureSerializer",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-f9f0b751cf847e7b",
+      "repository": "requests",
+      "repository_url": "https://github.com/requests.git",
+      "historical_sha": "1832e33753d5bd865eb1f9b240d478566edc1908",
+      "target_sha": "0bfbacd8b15ddb6e0c3bc86eb81d969ff4bcc0ae",
+      "historical_path": "requests/packages/charade/sbcsgroupprober.py",
+      "historical_line": 61,
+      "historical_symbol": "SingleByteCharSetProber",
+      "mapped_target_path": "requests/packages/chardet/sbcharsetprober.py",
+      "mapped_target_symbol": "SingleByteCharSetProber",
+      "structural_type": "MOVE",
+      "historical_usage": "SingleByteCharSetProber(Win1255HebrewModel,\r\n                                                      False, hebrewProber)",
+      "historical_callee": "SingleByteCharSetProber",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R097"
+      }
+    },
+    {
+      "case_id": "rv-fc8ef85577b38a1c",
+      "repository": "jinja",
+      "repository_url": "https://github.com/jinja.git",
+      "historical_sha": "8342180f3913daea28fcd6644a0ba4c69391b189",
+      "target_sha": "e1e1e7d18b0badcd982b0bbde4ed1ee8d8c19eb3",
+      "historical_path": "jinja2/compiler.py",
+      "historical_line": 112,
+      "historical_symbol": "UndeclaredNameVisitor",
+      "mapped_target_path": "src/jinja2/compiler.py",
+      "mapped_target_symbol": "UndeclaredNameVisitor",
+      "structural_type": "MOVE",
+      "historical_usage": "UndeclaredNameVisitor(names)",
+      "historical_callee": "UndeclaredNameVisitor",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "git_rename",
+        "provenance": "R100"
+      }
+    },
+    {
+      "case_id": "rv-fdda0830939307f6",
+      "repository": "packaging",
+      "repository_url": "https://github.com/packaging.git",
+      "historical_sha": "09026d3ede51145cb767d611933c420a433f7731",
+      "target_sha": "df5f9dcbbfe797bbf23691c370348b18531ad7bd",
+      "historical_path": "packaging/markers.py",
+      "historical_line": 192,
+      "historical_symbol": "parse_marker",
+      "mapped_target_path": "src/packaging/_parser.py",
+      "mapped_target_symbol": "_parse_marker",
+      "structural_type": "WRAPPER",
+      "historical_usage": "parse_marker(marker)",
+      "historical_callee": "parse_marker",
+      "lineage_static_decision": "compatible",
+      "lineage_static_reason": "Historical call binds to mapped target signature.",
+      "git_provenance": {
+        "evidence_source": "target_forwarder",
+        "provenance": "_parse_marker"
+      }
+    }
+  ]
+}

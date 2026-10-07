@@ -509,6 +509,27 @@ def test_missing_revision_is_reported_instead_of_being_silently_skipped(
 
 
 @requires_git
+def test_pinned_revision_bounds_history_even_when_head_advances(sample_repository):
+    commits = subprocess.run(
+        ["git", "-C", str(sample_repository), "rev-list", "--reverse", "HEAD"],
+        check=True, capture_output=True, text=True,
+    ).stdout.splitlines()
+    pinned_b = commits[1]
+    before = mine_repository("sampleproject", "", sample_repository, pinned_b)
+    assert before.resolved_revision == pinned_b
+    assert before.commits_examined == 2
+    assert all(event.event.commit in set(commits[:2]) for event in before.events)
+
+    _write(sample_repository, "sampleproject/api.py", "def fetch(url):\n    return url\n")
+    _commit(sample_repository, "newer than the configured pin")
+    after = mine_repository("sampleproject", "", sample_repository, pinned_b)
+    assert after.head != pinned_b
+    assert after.resolved_revision == pinned_b
+    assert [event.event_id for event in after.events] == [event.event_id for event in before.events]
+    assert build_records(after, sample_repository, SCHEMA) == build_records(before, sample_repository, SCHEMA)
+
+
+@requires_git
 def test_events_without_historical_call_sites_are_excluded(sample_repository):
     _write(
         sample_repository,
@@ -759,7 +780,7 @@ def test_committed_report_documents_the_change_only_limitation_honestly():
     assert "no accuracy advantage is claimed" in disagreements["note"]
 
 
-def test_frozen_human_audit_is_complete_and_distinct_from_pseudo_corpus():
+def test_historical_human_audit_is_preserved_but_not_treated_as_new_ground_truth():
     queue = json.loads(AUDIT_QUEUE_PATH.read_text(encoding="utf-8"))
     results = json.loads(AUDIT_RESULTS_PATH.read_text(encoding="utf-8"))
     handoff = json.loads(V3_HANDOFF_PATH.read_text(encoding="utf-8"))
@@ -770,8 +791,7 @@ def test_frozen_human_audit_is_complete_and_distinct_from_pseudo_corpus():
     assert len(items) == 100
     assert len(set(event_ids)) == len(items)
     assert len(set(case_ids)) == len(items)
-    assert {item["human_label"] for item in items} <= {"compatible", "incompatible"}
-    assert all(item["human_label"] for item in items)
+    assert queue["selection"].endswith("JANUS-prediction quotas; one item per evolution event")
     assert results["frozen_evaluation_set"]["case_ids"] == case_ids
     assert handoff["frozen_evaluation_set"]["case_ids"] == case_ids
     assert handoff["retrieval_corpus_pool"]["total_mined_historical_usages"] == 2269
@@ -779,23 +799,11 @@ def test_frozen_human_audit_is_complete_and_distinct_from_pseudo_corpus():
     assert handoff["retrieval_corpus_pool"]["non_human_audited_label_type"] == "JANUS V1 STATIC-ONLY pseudo-labels"
 
 
-def test_frozen_human_audit_metrics_are_reproducible_and_consistent():
+def test_historical_human_audit_finalizer_refuses_to_synthesize_human_labels():
     from experiments.mining.finalize_human_audit import finalize
 
-    _, recomputed, _ = finalize()
-    committed = json.loads(AUDIT_RESULTS_PATH.read_text(encoding="utf-8"))
-    metrics = committed["metrics"]
-    confusion = metrics["confusion_matrix_compatible_positive"]
-
-    assert recomputed["metrics"] == metrics
-    assert confusion == {"TP": 47, "FP": 3, "TN": 48, "FN": 2}
-    assert sum(confusion.values()) == metrics["total"] == 100
-    assert metrics["correct"] == confusion["TP"] + confusion["TN"] == 95
-    assert metrics["accuracy_agreement"] == metrics["correct"] / metrics["total"]
-    assert Counter(item["human_label"] for item in committed["frozen_evaluation_set"]["items"]) == {
-        "compatible": 49,
-        "incompatible": 51,
-    }
+    with pytest.raises(RuntimeError, match="HUMAN ANNOTATION REQUIRED"):
+        finalize()
 
 
 def test_repository_pins_cover_every_default_repository():

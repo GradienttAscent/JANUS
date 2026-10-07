@@ -32,8 +32,8 @@
     "historical_snippet": {"type": "string"},
     "evolution_type": {"type": "string"},
     "api_changed": {"type": "boolean"},
-    "ground_truth_compatible": {"type": "boolean", "description": "Primary label."},
-    "ground_truth_reason": {"type": "string"},
+    "ground_truth_compatible": {"type": "boolean", "description": "Legacy frozen field. For source=mined it is a JANUS STATIC-ONLY pseudo-label, not independent human or runtime ground truth."},
+    "ground_truth_reason": {"type": "string", "description": "Legacy pseudo-label rationale when source=mined."},
     "source": {"enum": ["controlled", "real", "mined"]},
     "commit_distance": {"type": "integer", "minimum": 0},
     "metadata": {"type": "object"}

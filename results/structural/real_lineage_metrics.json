@@ -1,0 +1,94 @@
+{
+  "repositories_examined": {
+    "click": "06b2a678741131fd577ce170e23e5ca0aeba0309",
+    "dateutil": "2642afacc33fb839c404b75b230fff58b79793f2",
+    "flask": "d73fa1cdcbd8b1465c151db8924ba58b1dd14e35",
+    "itsdangerous": "672971d66a2ef9f85151e53283113f33d642dabd",
+    "jinja": "5ef70112a1ff19c05324ff889dd30405b1002044",
+    "packaging": "4a920d632a0e81ef2b06dc94d9048eee9e569c8d",
+    "requests": "611c6162cbc4ac2020a2f91c7cfa4f3abf9bbb60",
+    "urllib3": "3ce7096bf5c72e3081a9b176d49a064e9ef0cdcb",
+    "werkzeug": "594452f6a4fe4de38a544962fbf04bfc9d37fbc2"
+  },
+  "structural_rename_commits_examined": {
+    "click": 8,
+    "dateutil": 6,
+    "flask": 17,
+    "itsdangerous": 2,
+    "jinja": 15,
+    "packaging": 1,
+    "requests": 15,
+    "urllib3": 21,
+    "werkzeug": 25
+  },
+  "candidate_structural_events": 1325,
+  "cases_by_type": {
+    "ALIAS": 2,
+    "MOVE": 1288,
+    "RE_EXPORT": 1,
+    "WRAPPER": 34
+  },
+  "static_only_outcomes": {
+    "abstain": 1312,
+    "compatible": 13
+  },
+  "janus_lineage_outcomes": {
+    "compatible": 13,
+    "compatible_by_explicit_reexport": 1,
+    "mapped_abstain": 1311
+  },
+  "static_abstain_to_lineage_compatible": 1,
+  "lineage_harms": 0,
+  "exact_disagreements": [
+    {
+      "repository": "flask",
+      "historical_sha": "ea2e9609bcefffe000cc5a184ab78239cd65d95b",
+      "target_sha": "5e1ced3c055f7eb567bf7266c98de3d44ceea1b4",
+      "old_path": "flask/sessions.py",
+      "old_symbol": "TaggedJSONSerializer",
+      "event_type": "RE_EXPORT"
+    }
+  ],
+  "runtime_confirmed_cases": 0,
+  "reference_label_note": "Compatibility is not labeled by JANUS. A Git MOVE maps identity but remains an abstention unless the target preserves the old path through an explicit re-export or forwarder. Runtime and blinded human compatibility labels remain pending.",
+  "exclusions": {
+    "click": {
+      "missing_blob": 21,
+      "no_historical_usage": 87
+    },
+    "dateutil": {
+      "missing_blob": 10,
+      "no_historical_usage": 273
+    },
+    "flask": {
+      "missing_blob": 51,
+      "no_historical_usage": 174
+    },
+    "itsdangerous": {
+      "no_historical_usage": 8
+    },
+    "jinja": {
+      "missing_blob": 41,
+      "no_historical_usage": 565
+    },
+    "packaging": {
+      "no_historical_usage": 3
+    },
+    "requests": {
+      "missing_blob": 54,
+      "no_historical_usage": 35
+    },
+    "urllib3": {
+      "missing_blob": 22,
+      "no_historical_usage": 48
+    },
+    "werkzeug": {
+      "missing_blob": 34,
+      "no_historical_usage": 120
+    }
+  },
+  "runtime_outcomes": {
+    "dependency_failure": 1,
+    "not_run": 1324
+  }
+}
