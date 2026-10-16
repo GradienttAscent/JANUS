@@ -1,0 +1,5 @@
+method,total_cases,mapped_identities,ambiguous_cases,unresolved_cases,error_cases,compatible_count,incompatible_count,abstained_count,unsupported_count,decision_coverage,runtime_seconds
+B0,1325,13,0,1312,0,13,0,1312,0,0.009811,0.5326
+B1,1325,1231,94,0,0,1192,0,94,39,0.899623,11.5834
+B2,1325,1324,0,1,0,1277,1,1,46,0.964528,5.0202
+B3,1325,1324,0,1,0,1277,1,1,46,0.964528,4.7911
