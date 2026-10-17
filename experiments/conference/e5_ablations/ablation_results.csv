@@ -1,0 +1,7 @@
+configuration,total_cases,direct_static_resolved,direct_static_abstained,lineage_mappings,mapped_target_definitions,mapped_static_resolved,lineage_static_compatible,lineage_static_incompatible,lineage_static_abstained,lineage_static_unsupported,direct_resolution_coverage,lineage_static_resolution_coverage,absolute_coverage_increase
+Direct STATIC,1325,13,1312,0,0,0,13,0,1312,0,0.009811,0.009811,0.000000
+Full LINEAGE -> STATIC,1325,13,1312,1325,1295,1247,1259,1,19,46,0.009811,0.950943,0.941132
+MOVE-only,1325,13,1312,1288,1288,1242,1254,1,24,46,0.009811,0.947170,0.937358
+Disable ALIAS,1325,13,1312,1323,1295,1247,1259,1,19,46,0.009811,0.950943,0.941132
+Disable RE_EXPORT,1325,13,1312,1324,1294,1246,1258,1,20,46,0.009811,0.950189,0.940377
+Disable WRAPPER,1325,13,1312,1291,1289,1243,1255,1,23,46,0.009811,0.947925,0.938113

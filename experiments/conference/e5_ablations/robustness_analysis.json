@@ -1,0 +1,306 @@
+{
+  "repository_metrics": {
+    "click": {
+      "repository": "click",
+      "baseline_cases": 135,
+      "configurations": {
+        "Full LINEAGE -> STATIC": {
+          "case_count": 135,
+          "direct_static_resolved": 2,
+          "lineage_static_resolved": 123,
+          "coverage": 0.9111111111111111
+        }
+      }
+    },
+    "dateutil": {
+      "repository": "dateutil",
+      "baseline_cases": 67,
+      "configurations": {
+        "Full LINEAGE -> STATIC": {
+          "case_count": 67,
+          "direct_static_resolved": 1,
+          "lineage_static_resolved": 65,
+          "coverage": 0.9701492537313433
+        }
+      }
+    },
+    "flask": {
+      "repository": "flask",
+      "baseline_cases": 108,
+      "configurations": {
+        "Full LINEAGE -> STATIC": {
+          "case_count": 108,
+          "direct_static_resolved": 4,
+          "lineage_static_resolved": 102,
+          "coverage": 0.9444444444444444
+        }
+      }
+    },
+    "itsdangerous": {
+      "repository": "itsdangerous",
+      "baseline_cases": 18,
+      "configurations": {
+        "Full LINEAGE -> STATIC": {
+          "case_count": 18,
+          "direct_static_resolved": 0,
+          "lineage_static_resolved": 16,
+          "coverage": 0.8888888888888888
+        }
+      }
+    },
+    "jinja": {
+      "repository": "jinja",
+      "baseline_cases": 314,
+      "configurations": {
+        "Full LINEAGE -> STATIC": {
+          "case_count": 314,
+          "direct_static_resolved": 1,
+          "lineage_static_resolved": 306,
+          "coverage": 0.9745222929936306
+        }
+      }
+    },
+    "packaging": {
+      "repository": "packaging",
+      "baseline_cases": 80,
+      "configurations": {
+        "Full LINEAGE -> STATIC": {
+          "case_count": 80,
+          "direct_static_resolved": 0,
+          "lineage_static_resolved": 78,
+          "coverage": 0.975
+        }
+      }
+    },
+    "requests": {
+      "repository": "requests",
+      "baseline_cases": 108,
+      "configurations": {
+        "Full LINEAGE -> STATIC": {
+          "case_count": 108,
+          "direct_static_resolved": 0,
+          "lineage_static_resolved": 104,
+          "coverage": 0.9629629629629629
+        }
+      }
+    },
+    "urllib3": {
+      "repository": "urllib3",
+      "baseline_cases": 136,
+      "configurations": {
+        "Full LINEAGE -> STATIC": {
+          "case_count": 136,
+          "direct_static_resolved": 4,
+          "lineage_static_resolved": 130,
+          "coverage": 0.9558823529411765
+        }
+      }
+    },
+    "werkzeug": {
+      "repository": "werkzeug",
+      "baseline_cases": 359,
+      "configurations": {
+        "Full LINEAGE -> STATIC": {
+          "case_count": 359,
+          "direct_static_resolved": 1,
+          "lineage_static_resolved": 336,
+          "coverage": 0.935933147632312
+        }
+      }
+    }
+  },
+  "event_type_metrics": {
+    "ALIAS": {
+      "event_type": "ALIAS",
+      "baseline_cases": 2,
+      "configurations": {
+        "Full LINEAGE -> STATIC": {
+          "case_count": 2,
+          "direct_static_resolved": 1,
+          "lineage_static_resolved": 1,
+          "coverage": 0.5
+        }
+      }
+    },
+    "MOVE": {
+      "event_type": "MOVE",
+      "baseline_cases": 1288,
+      "configurations": {
+        "Full LINEAGE -> STATIC": {
+          "case_count": 1288,
+          "direct_static_resolved": 0,
+          "lineage_static_resolved": 1242,
+          "coverage": 0.9642857142857143
+        }
+      }
+    },
+    "RE_EXPORT": {
+      "event_type": "RE_EXPORT",
+      "baseline_cases": 1,
+      "configurations": {
+        "Full LINEAGE -> STATIC": {
+          "case_count": 1,
+          "direct_static_resolved": 0,
+          "lineage_static_resolved": 1,
+          "coverage": 1.0
+        }
+      }
+    },
+    "WRAPPER": {
+      "event_type": "WRAPPER",
+      "baseline_cases": 34,
+      "configurations": {
+        "Full LINEAGE -> STATIC": {
+          "case_count": 34,
+          "direct_static_resolved": 12,
+          "lineage_static_resolved": 16,
+          "coverage": 0.47058823529411764
+        }
+      }
+    }
+  },
+  "leave_one_out_results": {
+    "overall_lineage_coverage": 0.9509433962264151,
+    "overall_direct_coverage": 0.009811320754716982,
+    "folds": {
+      "click": {
+        "held_out_repository": "click",
+        "held_out_cases": 135,
+        "remaining_cases": 1190,
+        "lineage_resolved": 1137,
+        "direct_resolved": 11,
+        "resolution_coverage": 0.9554621848739496,
+        "coverage_delta_from_overall": 0.004518788647534522,
+        "wilson_95_ci": [
+          0.9422035926661546,
+          0.9657896688643804
+        ]
+      },
+      "dateutil": {
+        "held_out_repository": "dateutil",
+        "held_out_cases": 67,
+        "remaining_cases": 1258,
+        "lineage_resolved": 1195,
+        "direct_resolved": 12,
+        "resolution_coverage": 0.9499205087440381,
+        "coverage_delta_from_overall": -0.0010228874823769996,
+        "wilson_95_ci": [
+          0.9364388490126754,
+          0.9606627575580826
+        ]
+      },
+      "flask": {
+        "held_out_repository": "flask",
+        "held_out_cases": 108,
+        "remaining_cases": 1217,
+        "lineage_resolved": 1158,
+        "direct_resolved": 9,
+        "resolution_coverage": 0.9515201314708299,
+        "coverage_delta_from_overall": 0.0005767352444148166,
+        "wilson_95_ci": [
+          0.9379681007021188,
+          0.9622306859667547
+        ]
+      },
+      "itsdangerous": {
+        "held_out_repository": "itsdangerous",
+        "held_out_cases": 18,
+        "remaining_cases": 1307,
+        "lineage_resolved": 1244,
+        "direct_resolved": 13,
+        "resolution_coverage": 0.9517980107115531,
+        "coverage_delta_from_overall": 0.0008546144851380166,
+        "wilson_95_ci": [
+          0.9388034664036368,
+          0.9621445406939523
+        ]
+      },
+      "jinja": {
+        "held_out_repository": "jinja",
+        "held_out_cases": 314,
+        "remaining_cases": 1011,
+        "lineage_resolved": 954,
+        "direct_resolved": 12,
+        "resolution_coverage": 0.9436201780415431,
+        "coverage_delta_from_overall": -0.007323218184872027,
+        "wilson_95_ci": [
+          0.927651060230703,
+          0.9562308428488208
+        ]
+      },
+      "packaging": {
+        "held_out_repository": "packaging",
+        "held_out_cases": 80,
+        "remaining_cases": 1245,
+        "lineage_resolved": 1182,
+        "direct_resolved": 13,
+        "resolution_coverage": 0.9493975903614458,
+        "coverage_delta_from_overall": -0.0015458058649693296,
+        "wilson_95_ci": [
+          0.935780515488398,
+          0.9602499550265646
+        ]
+      },
+      "requests": {
+        "held_out_repository": "requests",
+        "held_out_cases": 108,
+        "remaining_cases": 1217,
+        "lineage_resolved": 1156,
+        "direct_resolved": 13,
+        "resolution_coverage": 0.9498767460969597,
+        "coverage_delta_from_overall": -0.0010666501294553932,
+        "wilson_95_ci": [
+          0.9361398666776287,
+          0.9607824912863533
+        ]
+      },
+      "urllib3": {
+        "held_out_repository": "urllib3",
+        "held_out_cases": 136,
+        "remaining_cases": 1189,
+        "lineage_resolved": 1130,
+        "direct_resolved": 9,
+        "resolution_coverage": 0.9503784693019344,
+        "coverage_delta_from_overall": -0.0005649269244807353,
+        "wilson_95_ci": [
+          0.9365193289013362,
+          0.9613367877065114
+        ]
+      },
+      "werkzeug": {
+        "held_out_repository": "werkzeug",
+        "held_out_cases": 359,
+        "remaining_cases": 966,
+        "lineage_resolved": 924,
+        "direct_resolved": 12,
+        "resolution_coverage": 0.9565217391304348,
+        "coverage_delta_from_overall": 0.005578342904019706,
+        "wilson_95_ci": [
+          0.9417521740382198,
+          0.9676748172737206
+        ]
+      }
+    },
+    "summary": {
+      "num_folds": 9,
+      "min_coverage": 0.9436201780415431,
+      "max_coverage": 0.9565217391304348,
+      "mean_coverage": 0.9509439509702988,
+      "std_coverage": 0.003726972148612946,
+      "range": 0.012901561088891733
+    }
+  },
+  "confidence_intervals": {
+    "Full LINEAGE -> STATIC": {
+      "total_cases": 1325,
+      "resolved_cases": 1260,
+      "resolution_coverage": 0.9509433962264151,
+      "wilson_95_ci": [
+        0.9379540379618311,
+        0.9613255502939625
+      ]
+    },
+    "cluster_aware_uncertainty": null,
+    "methodology_note": "Cluster-aware uncertainty is omitted because valid commit/event cluster identifiers do not exist in the benchmark schema. Binomial Wilson score intervals and leave-one-repository-out fold statistics are provided instead."
+  }
+}

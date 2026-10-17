@@ -1,0 +1,10 @@
+repository,baseline_case_count,Direct_STATIC_case_count,Direct_STATIC_direct_resolved,Direct_STATIC_lineage_resolved,Full_LINEAGE_to_STATIC_case_count,Full_LINEAGE_to_STATIC_direct_resolved,Full_LINEAGE_to_STATIC_lineage_resolved,MOVE-only_case_count,MOVE-only_direct_resolved,MOVE-only_lineage_resolved,Disable_ALIAS_case_count,Disable_ALIAS_direct_resolved,Disable_ALIAS_lineage_resolved,Disable_RE_EXPORT_case_count,Disable_RE_EXPORT_direct_resolved,Disable_RE_EXPORT_lineage_resolved,Disable_WRAPPER_case_count,Disable_WRAPPER_direct_resolved,Disable_WRAPPER_lineage_resolved
+click,135,135,2,2,135,2,123,135,2,123,135,2,123,135,2,123,135,2,123
+dateutil,67,67,1,1,67,1,65,67,1,64,67,1,65,67,1,65,67,1,64
+flask,108,108,4,4,108,4,102,108,4,101,108,4,102,108,4,101,108,4,102
+itsdangerous,18,18,0,0,18,0,16,18,0,16,18,0,16,18,0,16,18,0,16
+jinja,314,314,1,1,314,1,306,314,1,306,314,1,306,314,1,306,314,1,306
+packaging,80,80,0,0,80,0,78,80,0,76,80,0,78,80,0,78,80,0,76
+requests,108,108,0,0,108,0,104,108,0,104,108,0,104,108,0,104,108,0,104
+urllib3,136,136,4,4,136,4,130,136,4,129,136,4,130,136,4,130,136,4,129
+werkzeug,359,359,1,1,359,1,336,359,1,336,359,1,336,359,1,336,359,1,336

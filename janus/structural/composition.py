@@ -8,7 +8,7 @@ labels; this module reports only whether a static decision becomes possible.
 from __future__ import annotations
 
 from collections import Counter
-from typing import Any, Iterable
+from typing import Any, Iterable, Optional
 
 from janus.analysis.calls import extract_call
 from janus.analysis.compatibility import validate_call
@@ -18,14 +18,24 @@ from janus.evolution.signatures import signature_from_source
 RESOLVED = {"compatible", "incompatible"}
 
 
-def compose_case(case: dict[str, Any]) -> dict[str, Any]:
+def compose_case(
+    case: dict[str, Any],
+    *,
+    enabled_event_types: Optional[set[str]] = None
+) -> dict[str, Any]:
     """Resolve one recorded lineage edge, then bind its historical call."""
     evidence = case.get("git_evidence", {})
     target_source = evidence.get("target_source", "")
     target_symbol = case.get("target_symbol", "")
     usage = (case.get("historical_usages") or [{}])[0]
+    structural_event_type = case.get("structural_event_type")
+    event_enabled = (
+        enabled_event_types is None
+        or structural_event_type in enabled_event_types
+    )
     mapping_success = bool(
-        case.get("structural_event_type") != "AMBIGUOUS"
+        event_enabled
+        and structural_event_type != "AMBIGUOUS"
         and case.get("target_path")
         and target_symbol
         and target_source
@@ -38,7 +48,7 @@ def compose_case(case: dict[str, Any]) -> dict[str, Any]:
         "old_symbol": case.get("old_symbol"),
         "target_path": case.get("target_path"),
         "target_symbol": target_symbol,
-        "structural_event_type": case.get("structural_event_type"),
+        "structural_event_type": structural_event_type,
         "historical_usage": usage,
         "git_provenance": {
             "evidence_source": evidence.get("evidence_source"),
@@ -48,7 +58,7 @@ def compose_case(case: dict[str, Any]) -> dict[str, Any]:
         "lineage_mapping": "success" if mapping_success else "failure",
         "target_definition": "not_found",
         "static_after_lineage": "abstain",
-        "static_reason": "No provenance-backed target identity was available.",
+        "static_reason": "Lineage component disabled by ablation configuration." if not event_enabled else "No provenance-backed target identity was available.",
     }
     if not mapping_success:
         return result
@@ -107,9 +117,41 @@ def _bucket(records: list[dict[str, Any]]) -> dict[str, Any]:
     }
 
 
-def analyze_composition(cases: Iterable[dict[str, Any]]) -> dict[str, Any]:
-    """Produce coverage-only composition results and breakdowns."""
-    records = [compose_case(case) for case in cases]
+def _filter_cases_by_event_type(
+    cases: Iterable[dict[str, Any]],
+    enabled_event_types: Optional[set[str]] = None
+) -> list[dict[str, Any]]:
+    """Filter cases to only include specified event types.
+
+    Args:
+        cases: Iterable of case dictionaries
+        enabled_event_types: Set of event types to include. If None, all types included.
+
+    Returns:
+        Filtered list of cases
+    """
+    if enabled_event_types is None:
+        return list(cases)
+
+    return [case for case in cases if case.get("structural_event_type") in enabled_event_types]
+
+
+def analyze_composition(
+    cases: Iterable[dict[str, Any]],
+    *,
+    enabled_event_types: Optional[set[str]] = None
+) -> dict[str, Any]:
+    """Produce coverage-only composition results and breakdowns.
+
+    Args:
+        cases: Iterable of case dictionaries
+        enabled_event_types: Set of event types to include (ALIAS, MOVE, RE_EXPORT, WRAPPER).
+                            If None, all types included.
+
+    Returns:
+        Composition analysis with optional filtering
+    """
+    records = [compose_case(case, enabled_event_types=enabled_event_types) for case in cases]
     representatives = [
         record for record in records
         if record["static_direct"] == "abstain" and record["static_after_lineage"] in RESOLVED
