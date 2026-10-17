@@ -69,11 +69,3 @@ python -m pytest tests/test_structural.py
 
 * V5 structural lineage checks can resolve non-signature code evolution when target callable signature validation returns unresolved or fails.
 * Structural compatibility results (`KEEP`/`DROP`) adhere cleanly to frozen `janus/models.py` contracts and `benchmark/schema.json` requirements.
-
-## WHAT I IMPLEMENTED
-## FILES I ADDED/MODIFIED
-## HOW TO RUN IT
-## EXPERIMENT PERFORMED
-## RESULTS
-## KNOWN LIMITATIONS
-## NEXT VERSION CAN ASSUME
