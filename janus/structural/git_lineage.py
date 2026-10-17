@@ -12,7 +12,7 @@ import ast
 from collections import Counter
 from dataclasses import asdict, dataclass
 from pathlib import Path
-from typing import Iterable
+from typing import Iterable, Optional
 
 from janus.evolution.git_miner import (
     GitError,
@@ -153,17 +153,35 @@ def _usages(repository: GitRepository, edge: LineageEdge, limit: int) -> list[di
     return usages
 
 
-def mine_structural_edges(repository: GitRepository, revision: str, usage_limit: int = 1) -> tuple[list[dict], dict[str, int]]:
+def mine_structural_edges(
+    repository: GitRepository,
+    revision: str,
+    usage_limit: int = 1,
+    *,
+    enabled_event_types: Optional[set[str]] = None
+) -> tuple[list[dict], dict[str, int]]:
     """Mine all usage-backed, real structural candidates reachable from a pin.
 
     A Git file rename yields MOVE edges only for symbols present in both old and
     new files.  Target-source re-exports, aliases, and wrappers add a second
     explicit edge type.  Candidates lacking such proof are retained as
     ``AMBIGUOUS`` controls rather than promoted to lineage.
+
+    Args:
+        repository: Git repository to mine from
+        revision: Commit hash to mine from
+        usage_limit: Maximum number of usage sites per edge
+        enabled_event_types: Set of event types to include (ALIAS, MOVE, RE_EXPORT,
+                            WRAPPER, AMBIGUOUS). If None, all types are included.
     """
     records: list[dict] = []
     exclusions: Counter = Counter()
     seen: set[tuple[str, str, str, str, str]] = set()
+
+    # Default to all event types if not specified
+    if enabled_event_types is None:
+        enabled_event_types = {"ALIAS", "MOVE", "RE_EXPORT", "WRAPPER", "AMBIGUOUS"}
+
     for commit, parent in _commits(repository, revision):
         for status, old_path, new_path in _changed_paths(repository, parent, commit):
             old_source = _source_at(repository, parent, old_path)
@@ -191,6 +209,11 @@ def mine_structural_edges(repository: GitRepository, revision: str, usage_limit:
             if not candidates and status.startswith("R"):
                 for symbol in sorted(old_defs):
                     candidates.append(LineageEdge("AMBIGUOUS", parent, commit, old_path, symbol, new_path, "", status, "git_rename_without_symbol_continuity"))
+
+            # Filter candidates based on enabled event types
+            if enabled_event_types is not None:
+                candidates = [edge for edge in candidates if edge.event_type in enabled_event_types]
+
             for edge in candidates:
                 key = (edge.historical_commit, edge.target_commit, edge.old_path, edge.old_symbol, edge.event_type)
                 if key in seen:
