@@ -2,7 +2,8 @@
 
 > **Generated:** 2026-10-17
 > **Branch:** `research/e5-ablations`
-> **Base commit:** `1327803` (HEAD of `research/e5-ablations`)
+> **Frozen ablation commit:** `939f75b` — `Complete E5 lineage ablations and robustness analysis`
+> **Base commit:** `1327803` — `Merge PR #4 from research/e3-baselines`
 > **Frozen baseline commit:** `de5c7c5` — `feat: freeze structural lineage coverage and runtime validation evidence`
 > **Population:** N = 1,325 frozen structural cases from `benchmark/structural/real_cases.json`
 > **Repositories:** 9 pinned open-source Python projects (click, dateutil, flask, itsdangerous, jinja, packaging, requests, urllib3, werkzeug)
@@ -67,7 +68,7 @@ Computed as `Full_resolved − Ablated_resolved`:
 | MOVE (MOVE-only − Direct) | 1,242 | 93.74% of 1,325 |
 
 > [!NOTE]
-> MOVE dominates with 1,242/1,247 (99.6%) of the lineage-contributed resolutions. ALIAS, RE_EXPORT, and WRAPPER contribute 5 additional resolutions collectively. This concentration is expected given the benchmark's composition (1,288/1,325 = 97.2% MOVE cases).
+> **Sample-conditioned marginals:** MOVE dominates with 1,242/1,247 (99.6%) of the lineage-contributed resolutions. ALIAS, RE_EXPORT, and WRAPPER contribute 5 additional resolutions collectively. Crucially, these marginal contributions are conditional on the benchmark event-type distribution: ALIAS ($N=2$) and RE_EXPORT ($N=1$) contributions are constrained by sample representation in the benchmark, rather than algorithmic limitations. WRAPPER ($N=34$) contributes 4 lineage resolutions beyond the 12 already resolved directly by static analysis.
 
 ---
 
@@ -194,12 +195,12 @@ test_composition_reports_coverage_without_claiming_correctness   PASSED
 | Item | Value |
 |---|---|
 | Git branch | `research/e5-ablations` |
-| HEAD commit | `1327803` — Merge PR #4 from research/e3-baselines |
+| HEAD commit | `939f75b` — Complete E5 lineage ablations and robustness analysis |
+| Base commit | `1327803` — Merge PR #4 from research/e3-baselines |
 | Baseline frozen at | `de5c7c5` — feat: freeze structural lineage coverage and runtime validation evidence |
 | Benchmark input | `benchmark/structural/real_cases.json` (1,325 cases, **unmodified**) |
 | Frozen baseline output | `results/structural/lineage_static_composition.json` (**unmodified**) |
-| Modified files (uncommitted) | `janus/structural/composition.py` (added `enabled_event_types` param), `janus/structural/git_lineage.py` |
-| Untracked files | `experiments/conference/e5_ablations/` (all E5 outputs), `inspect_baseline.py`, `test_e5_architecture.py` |
+| Committed E5 artifacts | Committed at `939f75b` (code, JSON/CSV deliverables, figures, tests) |
 | Python version | 3.12.10 |
 | Platform | Windows (win32) |
 
@@ -217,7 +218,7 @@ test_composition_reports_coverage_without_claiming_correctness   PASSED
 
 5. **itsdangerous sample size.** With only 18 cases, per-repository metrics for itsdangerous have wide confidence intervals and limited statistical reliability.
 
-6. **Uncommitted state.** The E5 code and outputs exist as untracked/modified files and have not been committed to the repository. A commit on the `research/e5-ablations` branch is needed to finalize provenance.
+6. **Committed state.** The E5 implementation, outputs, and publication-ready figures are committed at `939f75b` on the `research/e5-ablations` branch, establishing reproducible provenance.
 
 7. **SyntaxWarnings.** 433 `SyntaxWarning` messages about invalid escape sequences appear during test execution. These originate from upstream dependency code, not E5 files, and do not affect results.
 
@@ -239,5 +240,5 @@ test_composition_reports_coverage_without_claiming_correctness   PASSED
 - All CSV schemas: header-row alignment verified ✅
 - Test suite: 8/8 tests pass (6 E5 + 2 composition) ✅
 
-### Remaining action (non-blocker for review)
-- [ ] **Commit E5 work** to `research/e5-ablations` branch to finalize provenance and make outputs reproducible from a clean checkout.
+### Action status
+- [x] **Commit E5 work** to `research/e5-ablations` branch (completed at `939f75b`).
