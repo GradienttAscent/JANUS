@@ -1,0 +1,6 @@
+case_id,taxonomy_category,evolution_type,reason_tag,requires_lineage
+struct_wrapper_click_01,WRAPPER,FORWARDING_WRAPPER,wrapper_deprecation,true
+struct_reexport_urllib3_01,RE_EXPORT,PACKAGE_REEXPORT,top_level_reexport,true
+struct_move_requests_incompatible_01,MOVE,HARD_IMPORT_BREAK,vendor_removal,false
+struct_alias_dataclass_01,ALIAS,ATTRIBUTE_ALIAS,legacy_alias,true
+struct_move_requests_01,MOVE,MODULE_MOVE,module_redirect,true

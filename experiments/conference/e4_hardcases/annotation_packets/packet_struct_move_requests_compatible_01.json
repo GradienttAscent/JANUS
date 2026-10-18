@@ -1,0 +1,14 @@
+{
+  "case_id": "struct_move_requests_compatible_01",
+  "repository": "psf/requests",
+  "old_commit": "v2.20.0",
+  "target_commit": "v2.28.0",
+  "historical_snippet": "import requests\n\nresponse = requests.get('https://api.github.com')",
+  "target_symbol": "requests.api.get",
+  "lineage_evidence": {
+    "source_dir": "requests/",
+    "target_dir": "src/requests/",
+    "mechanism": "package_restructure_reexported"
+  },
+  "description": "Requests moved internal modules under src/requests while keeping public top-level imports stable."
+}

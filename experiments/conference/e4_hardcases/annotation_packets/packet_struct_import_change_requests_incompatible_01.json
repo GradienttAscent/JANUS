@@ -1,0 +1,13 @@
+{
+  "case_id": "struct_import_change_requests_incompatible_01",
+  "repository": "psf/requests",
+  "old_commit": "v2.20.0",
+  "target_commit": "v2.28.0",
+  "historical_snippet": "from requests.packages.urllib3.poolmanager import PoolManager\n\npm = PoolManager()",
+  "target_symbol": "urllib3.poolmanager.PoolManager",
+  "lineage_evidence": {
+    "removed_path": "requests.packages.urllib3",
+    "mechanism": "hard_import_removal"
+  },
+  "description": "Internal vendor import path removed completely without fallback or re-export."
+}

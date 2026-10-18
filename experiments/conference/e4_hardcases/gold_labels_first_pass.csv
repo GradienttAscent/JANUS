@@ -1,0 +1,6 @@
+case_id,reviewer_id,identity_label,compatibility_label,evidence_reference,rationale,confidence,indeterminate_reason
+struct_wrapper_click_01,Nandana,MATCH,COMPATIBLE,commit_v8.0.0,Forwarding wrapper resultcallback delegates to result_callback retaining operational compatibility,1.0,
+struct_reexport_urllib3_01,Nandana,MATCH,COMPATIBLE,commit_v2.0.0,Symbol parse_url moved to subpackage but re-exported at package root,1.0,
+struct_move_requests_incompatible_01,Nandana,MATCH,INCOMPATIBLE,commit_v2.28.0,Hard vendor import path removed completely without re-export fallback,1.0,
+struct_alias_dataclass_01,Nandana,MATCH,COMPATIBLE,commit_v3.10.0,Renamed attribute retains legacy attribute alias,1.0,
+struct_move_requests_01,Nandana,MATCH,COMPATIBLE,commit_v2.25.0,Module restructured but top-level import maintained via __init__.py,1.0,

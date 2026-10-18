@@ -1,0 +1,14 @@
+{
+  "case_id": "struct_alias_dataclass_01",
+  "repository": "python/cpython",
+  "old_commit": "v3.9.0",
+  "target_commit": "v3.10.0",
+  "historical_snippet": "from dataclasses import dataclass\n\n@dataclass\nclass Config:\n    old_attr: int = 10\n    new_attr = old_attr",
+  "target_symbol": "dataclasses.Config.old_attr",
+  "lineage_evidence": {
+    "old_name": "old_attr",
+    "new_name": "new_attr",
+    "mechanism": "attribute_alias"
+  },
+  "description": "Attribute renamed but old attribute maintained as an alias."
+}

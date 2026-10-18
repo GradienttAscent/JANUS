@@ -1,0 +1,14 @@
+{
+  "case_id": "struct_reexport_urllib3_01",
+  "repository": "urllib3/urllib3",
+  "old_commit": "v1.25.0",
+  "target_commit": "v2.0.0",
+  "historical_snippet": "from urllib3.util import parse_url\n\nparsed = parse_url('https://example.com')",
+  "target_symbol": "urllib3.util.url.parse_url",
+  "lineage_evidence": {
+    "original_module": "urllib3.util",
+    "submodule": "urllib3.util.url",
+    "mechanism": "package_reexport"
+  },
+  "description": "urllib3 moved parse_url into submodules while re-exporting it at the package root/subpackage."
+}
