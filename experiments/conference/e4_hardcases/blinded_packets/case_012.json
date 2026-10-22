@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-3b8f62736e33921cf251",
+  "repository": "click",
+  "historical": {
+    "sha": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+    "path": "click/utils.py",
+    "symbol": "_posixify"
+  },
+  "target": {
+    "sha": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+    "path": "src/click/utils.py",
+    "symbol": "'-'.join(name.split()).lower"
+  },
+  "event_type": "WRAPPER",
+  "historical_usage": {
+    "path": "click/utils.py",
+    "line": 416,
+    "snippet": "_posixify(app_name)",
+    "callee": "_posixify"
+  },
+  "git_evidence": {
+    "evidence_source": "target_forwarder",
+    "provenance": "'-'.join(name.split()).lower",
+    "historical_commit": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+    "target_commit": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+    "old_path": "click/utils.py",
+    "target_path": "src/click/utils.py"
+  }
+}

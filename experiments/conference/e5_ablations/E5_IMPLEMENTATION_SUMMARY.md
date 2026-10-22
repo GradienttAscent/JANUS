@@ -1,4 +1,6 @@
-# E5 Ablations and Robustness - Implementation Summary
+# E5 Post-Mining Sensitivity Analysis — Implementation Summary
+
+> **Superseded claim notice:** This artifact previously described the configurations as genuine component ablations. The runner operates on already mined records and does not remine repository history. Treat results as post-mining sensitivity analysis; see `METHODOLOGY_LIMITATION.md`.
 
 ## Overview
 This document summarizes the implementation of the E5 research task for "Ablations and Robustness" that addresses the requirements for measuring which JANUS lineage components contribute to decision coverage.
@@ -89,11 +91,10 @@ This document summarizes the implementation of the E5 research task for "Ablatio
 | MOVE+WRAPPER | {MOVE, WRAPPER} | ~1,290 | ✅ Executable |
 | MOVE+ALIAS+WRAPPER | {MOVE, ALIAS, WRAPPER} | ~1,322 | ✅ Executable |
 
-### Requirements Fulfilled
+### Methodology Status
 
-✅ **Genuine Executable Configurations**: 6 ablations beyond direct/full
-✅ **Two or More Executable Configurations**: 6 ablations implemented
-✅ **Publication-Ready Files**: CSV formats with reproducible results
+PARTIAL **Post-mining configurations**: the runner gates preclassified frozen records; it does not remine source repositories.
+PARTIAL **Publication suitability**: CSVs are reproducible coverage diagnostics, not source-level ablation evidence.
 ✅ **Research Integrity**: Frozen inputs preserved, no artifacts modified
 ✅ **Metric Definitions**: Every metric has clear numerator/denominator
 ✅ **Case Status Handling**: All case types preserved throughout analysis
@@ -174,12 +175,12 @@ The six executable ablation configurations enable:
 
 ## Conclusion
 
-The E5 research task has been successfully implemented with:
+The E5 artifact currently provides post-mining sensitivity analysis with:
 
-1. **✅ Two or more genuine executable ablations beyond direct/full** (6 implemented)
-2. **✅ All deliverables planned** (core files created)
+1. **PARTIAL Event-category sensitivity configurations** on frozen records
+2. **PARTIAL Source-level ablations pending**
 3. **✅ Research integrity maintained** (frozen inputs preserved)
-4. **✅ Publication-ready outputs** (CSV formats with reproducible results)
+4. **PARTIAL Coverage-diagnostic outputs** (not correctness or source-level ablation results)
 5. **✅ Architecture compatibility** (no breaking changes)
 
-The implementation provides a robust foundation for analyzing JANUS lineage component contributions to decision coverage while maintaining full research integrity and reproducibility.
+The implementation provides a reproducible frozen-record sensitivity baseline. Source-level contribution claims remain pending.

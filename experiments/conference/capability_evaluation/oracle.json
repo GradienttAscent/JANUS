@@ -1,0 +1,52 @@
+{
+  "alias": {
+    "category": "alias",
+    "compatibility": "COMPATIBLE",
+    "identity": "MATCH"
+  },
+  "collision": {
+    "category": "same_name_collision",
+    "compatibility": "COMPATIBLE",
+    "identity": "MATCH"
+  },
+  "deleted": {
+    "category": "deleted_symbol",
+    "compatibility": "INDETERMINATE",
+    "identity": "NO_MATCH"
+  },
+  "incompatible_keyword_only": {
+    "category": "incompatible_signature",
+    "compatibility": "INCOMPATIBLE",
+    "identity": "MATCH"
+  },
+  "incompatible_removed": {
+    "category": "incompatible_signature",
+    "compatibility": "INCOMPATIBLE",
+    "identity": "MATCH"
+  },
+  "incompatible_required": {
+    "category": "incompatible_signature",
+    "compatibility": "INCOMPATIBLE",
+    "identity": "MATCH"
+  },
+  "move_ok": {
+    "category": "move",
+    "compatibility": "COMPATIBLE",
+    "identity": "MATCH"
+  },
+  "multi_hop": {
+    "category": "multi_hop_import",
+    "compatibility": "COMPATIBLE",
+    "identity": "MATCH"
+  },
+  "reexport": {
+    "category": "reexport",
+    "compatibility": "COMPATIBLE",
+    "identity": "MATCH"
+  },
+  "wrapper": {
+    "category": "wrapper",
+    "compatibility": "COMPATIBLE",
+    "identity": "MATCH"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-4a30fc1b097e26123a34",
+  "repository": "werkzeug",
+  "historical": {
+    "sha": "35d96367ec46aeb23235aab4e72f542ebd330ced",
+    "path": "src/werkzeug/datastructures.py",
+    "symbol": "_options_header_vkw"
+  },
+  "target": {
+    "sha": "cfebee06d2e0d1682e33d7f12cbf25e57650ffcd",
+    "path": "src/werkzeug/datastructures/structures.py",
+    "symbol": "http.dump_options_header"
+  },
+  "event_type": "WRAPPER",
+  "historical_usage": {
+    "path": "src/werkzeug/datastructures.py",
+    "line": 1107,
+    "snippet": "_options_header_vkw(_value, kw)",
+    "callee": "_options_header_vkw"
+  },
+  "git_evidence": {
+    "evidence_source": "target_forwarder",
+    "provenance": "http.dump_options_header",
+    "historical_commit": "35d96367ec46aeb23235aab4e72f542ebd330ced",
+    "target_commit": "cfebee06d2e0d1682e33d7f12cbf25e57650ffcd",
+    "old_path": "src/werkzeug/datastructures.py",
+    "target_path": "src/werkzeug/datastructures/structures.py"
+  }
+}

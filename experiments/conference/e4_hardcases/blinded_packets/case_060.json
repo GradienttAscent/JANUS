@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-dc88bb6217cc49e07d55",
+  "repository": "dateutil",
+  "historical": {
+    "sha": "b21555f3b6afd2a0c660293b21e19b32f1d4f50e",
+    "path": "dateutil/parser/_parser.py",
+    "symbol": "_parsetz"
+  },
+  "target": {
+    "sha": "da9ecd07a257cb5d1c7bfa08459b1ccfcabe6d23",
+    "path": "src/dateutil/parser/_parser.py",
+    "symbol": "DEFAULTTZPARSER.parse"
+  },
+  "event_type": "WRAPPER",
+  "historical_usage": {
+    "path": "dateutil/test/test_internals.py",
+    "line": 60,
+    "snippet": "_parsetz('+05:00')",
+    "callee": "_parsetz"
+  },
+  "git_evidence": {
+    "evidence_source": "target_forwarder",
+    "provenance": "DEFAULTTZPARSER.parse",
+    "historical_commit": "b21555f3b6afd2a0c660293b21e19b32f1d4f50e",
+    "target_commit": "da9ecd07a257cb5d1c7bfa08459b1ccfcabe6d23",
+    "old_path": "dateutil/parser/_parser.py",
+    "target_path": "src/dateutil/parser/_parser.py"
+  }
+}

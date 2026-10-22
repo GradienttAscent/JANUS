@@ -120,7 +120,9 @@ class GitBaselineContext:
             return None
 
         cmd = ["git", "-C", str(repo), "show", f"{revision}:{file_path}"]
-        proc = subprocess.run(cmd, capture_output=True, text=True, check=False)
+        proc = subprocess.run(
+            cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", check=False
+        )
         if proc.returncode == 0:
             content = proc.stdout
             self._source_cache[cache_key] = content
@@ -169,7 +171,9 @@ class GitBaselineContext:
             historical_sha,
             target_sha,
         ]
-        proc = subprocess.run(cmd, capture_output=True, text=True, check=False)
+        proc = subprocess.run(
+            cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", check=False
+        )
         if proc.returncode != 0:
             self._diff_tree_cache[cache_key] = []
             return []
@@ -209,7 +213,9 @@ class GitBaselineContext:
             "--",
             "*.py",
         ]
-        proc = subprocess.run(cmd, capture_output=True, text=True, check=False)
+        proc = subprocess.run(
+            cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", check=False
+        )
         if proc.returncode != 0:
             self._symbol_search_cache[cache_key] = []
             return []
@@ -244,9 +250,6 @@ def run_baseline_b0(case: NormalizedCase, context: GitBaselineContext) -> Predic
 
     if repo and context.file_exists(case.repository, case.target_sha, case.old_path):
         target_source = context.get_source(case.repository, case.target_sha, case.old_path)
-    elif not repo and case.old_path == case.target_path:
-        # Fallback if cache absent and case records path did not change
-        target_source = case.git_evidence.get("target_source")
 
     if target_source and source_defines_symbol(target_source, case.old_symbol):
         comp_status, reason, err = evaluate_call_compatibility(
@@ -302,17 +305,9 @@ def run_baseline_b1(case: NormalizedCase, context: GitBaselineContext) -> Predic
     """
     candidates = context.find_symbol_definitions(case.repository, case.target_sha, case.old_symbol)
 
-    if not context.repo_path(case.repository) and not candidates:
-        # Fallback if repo cache is absent: check embedded target_source
-        target_src = case.git_evidence.get("target_source", "")
-        if source_defines_symbol(target_src, case.old_symbol):
-            candidates = [case.target_path]
-
     if len(candidates) == 1:
         matched_path = candidates[0]
         target_source = context.get_source(case.repository, case.target_sha, matched_path)
-        if target_source is None and matched_path == case.target_path:
-            target_source = case.git_evidence.get("target_source", "")
 
         if target_source:
             comp_status, reason, err = evaluate_call_compatibility(
@@ -388,15 +383,10 @@ def run_baseline_b2(case: NormalizedCase, context: GitBaselineContext) -> Predic
     if repo:
         all_renames = context.get_renames(case.repository, case.historical_sha, case.target_sha)
         renames = [new_p for status, old_p, new_p in all_renames if old_p == case.old_path]
-    elif case.git_evidence.get("evidence_source") == "git_rename":
-        # Fallback to recorded git rename evidence if cache missing
-        renames = [case.git_evidence.get("target_path", case.target_path)]
 
     if len(renames) == 1:
         new_path = renames[0]
         target_source = context.get_source(case.repository, case.target_sha, new_path)
-        if target_source is None and new_path == case.target_path:
-            target_source = case.git_evidence.get("target_source", "")
 
         # Check if old_symbol exists in the renamed file for compatibility evaluation
         if target_source and source_defines_symbol(target_source, case.old_symbol):
@@ -515,14 +505,10 @@ def run_baseline_b3(case: NormalizedCase, context: GitBaselineContext) -> Predic
     if repo:
         all_renames = context.get_renames(case.repository, case.historical_sha, case.target_sha)
         renames = [new_p for status, old_p, new_p in all_renames if old_p == case.old_path]
-    elif case.git_evidence.get("evidence_source") == "git_rename":
-        renames = [case.git_evidence.get("target_path", case.target_path)]
 
     if len(renames) == 1:
         new_path = renames[0]
         target_source = context.get_source(case.repository, case.target_sha, new_path)
-        if target_source is None and new_path == case.target_path:
-            target_source = case.git_evidence.get("target_source", "")
 
         # Symbol continuity requirement
         if target_source and source_defines_symbol(target_source, case.old_symbol):

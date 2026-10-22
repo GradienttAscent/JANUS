@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-431520bcf2f2a5aec9b9",
+  "repository": "flask",
+  "historical": {
+    "sha": "0e0e8ddcdc2bd572cdecd371bc0f309ac62ee9c4",
+    "path": "src/flask/scaffold.py",
+    "symbol": "_path_is_relative_to"
+  },
+  "target": {
+    "sha": "a64588f87a2bd7ba557814ec039e3b2af2ce842d",
+    "path": "src/flask/sansio/scaffold.py",
+    "symbol": "_path_is_relative_to"
+  },
+  "event_type": "MOVE",
+  "historical_usage": {
+    "path": "src/flask/scaffold.py",
+    "line": 852,
+    "snippet": "_path_is_relative_to(pathlib.PurePath(package_path), py_prefix)",
+    "callee": "_path_is_relative_to"
+  },
+  "git_evidence": {
+    "evidence_source": "git_rename",
+    "provenance": "R100",
+    "historical_commit": "0e0e8ddcdc2bd572cdecd371bc0f309ac62ee9c4",
+    "target_commit": "a64588f87a2bd7ba557814ec039e3b2af2ce842d",
+    "old_path": "src/flask/scaffold.py",
+    "target_path": "src/flask/sansio/scaffold.py"
+  }
+}

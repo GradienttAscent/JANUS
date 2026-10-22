@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-6449a94ac024df13319e",
+  "repository": "urllib3",
+  "historical": {
+    "sha": "382ab32f23795c44faae83b4e8b18a16fb605a0a",
+    "path": "test/__init__.py",
+    "symbol": "onlyBrotlipy"
+  },
+  "target": {
+    "sha": "691679f738ae098ce024aeae90cfdd8013b8e1e7",
+    "path": "test/__init__.py",
+    "symbol": "pytest.mark.skipif"
+  },
+  "event_type": "WRAPPER",
+  "historical_usage": {
+    "path": "test/test_response.py",
+    "line": 232,
+    "snippet": "onlyBrotlipy()",
+    "callee": "onlyBrotlipy"
+  },
+  "git_evidence": {
+    "evidence_source": "target_forwarder",
+    "provenance": "pytest.mark.skipif",
+    "historical_commit": "382ab32f23795c44faae83b4e8b18a16fb605a0a",
+    "target_commit": "691679f738ae098ce024aeae90cfdd8013b8e1e7",
+    "old_path": "test/__init__.py",
+    "target_path": "test/__init__.py"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-cbe99cf239c2de62cea1",
+  "repository": "click",
+  "historical": {
+    "sha": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+    "path": "click/_bashcomplete.py",
+    "symbol": "get_user_autocompletions"
+  },
+  "target": {
+    "sha": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+    "path": "src/click/_bashcomplete.py",
+    "symbol": "get_user_autocompletions"
+  },
+  "event_type": "MOVE",
+  "historical_usage": {
+    "path": "click/_bashcomplete.py",
+    "line": 273,
+    "snippet": "get_user_autocompletions(ctx, all_args, incomplete, param)",
+    "callee": "get_user_autocompletions"
+  },
+  "git_evidence": {
+    "evidence_source": "git_rename",
+    "provenance": "R100",
+    "historical_commit": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+    "target_commit": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+    "old_path": "click/_bashcomplete.py",
+    "target_path": "src/click/_bashcomplete.py"
+  }
+}

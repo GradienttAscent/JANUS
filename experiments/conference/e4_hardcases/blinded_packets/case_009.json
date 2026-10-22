@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-360ccfeedd72ef13a231",
+  "repository": "dateutil",
+  "historical": {
+    "sha": "b21555f3b6afd2a0c660293b21e19b32f1d4f50e",
+    "path": "dateutil/relativedelta.py",
+    "symbol": "_sign"
+  },
+  "target": {
+    "sha": "da9ecd07a257cb5d1c7bfa08459b1ccfcabe6d23",
+    "path": "src/dateutil/relativedelta.py",
+    "symbol": "int"
+  },
+  "event_type": "WRAPPER",
+  "historical_usage": {
+    "path": "dateutil/relativedelta.py",
+    "line": 233,
+    "snippet": "_sign(self.microseconds)",
+    "callee": "_sign"
+  },
+  "git_evidence": {
+    "evidence_source": "target_forwarder",
+    "provenance": "int",
+    "historical_commit": "b21555f3b6afd2a0c660293b21e19b32f1d4f50e",
+    "target_commit": "da9ecd07a257cb5d1c7bfa08459b1ccfcabe6d23",
+    "old_path": "dateutil/relativedelta.py",
+    "target_path": "src/dateutil/relativedelta.py"
+  }
+}

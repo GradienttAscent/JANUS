@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-dfc54bc70be52cd08314",
+  "repository": "click",
+  "historical": {
+    "sha": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+    "path": "click/_compat.py",
+    "symbol": "term_len"
+  },
+  "target": {
+    "sha": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+    "path": "src/click/_compat.py",
+    "symbol": "len"
+  },
+  "event_type": "WRAPPER",
+  "historical_usage": {
+    "path": "click/_termui_impl.py",
+    "line": 232,
+    "snippet": "term_len(line)",
+    "callee": "term_len"
+  },
+  "git_evidence": {
+    "evidence_source": "target_forwarder",
+    "provenance": "len",
+    "historical_commit": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+    "target_commit": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+    "old_path": "click/_compat.py",
+    "target_path": "src/click/_compat.py"
+  }
+}

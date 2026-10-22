@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-5252d7fabd120f41aa03",
+  "repository": "werkzeug",
+  "historical": {
+    "sha": "b6732ce8c71913bf69770b139feab1cf16164bb2",
+    "path": "werkzeug/wrappers/__init__.py",
+    "symbol": "BaseRequest"
+  },
+  "target": {
+    "sha": "e14cce4e52a63f9e38926ccf16912b30c899b116",
+    "path": "werkzeug/wrappers/base_response.py",
+    "symbol": "BaseRequest"
+  },
+  "event_type": "MOVE",
+  "historical_usage": {
+    "path": "examples/upload.py",
+    "line": 35,
+    "snippet": "BaseRequest(environ)",
+    "callee": "BaseRequest"
+  },
+  "git_evidence": {
+    "evidence_source": "git_rename",
+    "provenance": "R100",
+    "historical_commit": "b6732ce8c71913bf69770b139feab1cf16164bb2",
+    "target_commit": "e14cce4e52a63f9e38926ccf16912b30c899b116",
+    "old_path": "werkzeug/wrappers/__init__.py",
+    "target_path": "werkzeug/wrappers/base_response.py"
+  }
+}

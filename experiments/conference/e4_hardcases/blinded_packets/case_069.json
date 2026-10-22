@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-f763823c332b4acd958d",
+  "repository": "dateutil",
+  "historical": {
+    "sha": "b21555f3b6afd2a0c660293b21e19b32f1d4f50e",
+    "path": "setup.py",
+    "symbol": "README"
+  },
+  "target": {
+    "sha": "da9ecd07a257cb5d1c7bfa08459b1ccfcabe6d23",
+    "path": "setup.py",
+    "symbol": "README()"
+  },
+  "event_type": "ALIAS",
+  "historical_usage": {
+    "path": "setup.py",
+    "line": 46,
+    "snippet": "README()",
+    "callee": "README"
+  },
+  "git_evidence": {
+    "evidence_source": "target_forwarder",
+    "provenance": "README()",
+    "historical_commit": "b21555f3b6afd2a0c660293b21e19b32f1d4f50e",
+    "target_commit": "da9ecd07a257cb5d1c7bfa08459b1ccfcabe6d23",
+    "old_path": "setup.py",
+    "target_path": "setup.py"
+  }
+}

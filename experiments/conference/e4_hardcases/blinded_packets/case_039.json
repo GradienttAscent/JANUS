@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-825b5ac803793f93356b",
+  "repository": "flask",
+  "historical": {
+    "sha": "ea2e9609bcefffe000cc5a184ab78239cd65d95b",
+    "path": "flask/sessions.py",
+    "symbol": "TaggedJSONSerializer"
+  },
+  "target": {
+    "sha": "5e1ced3c055f7eb567bf7266c98de3d44ceea1b4",
+    "path": "flask/json/tag.py",
+    "symbol": "TaggedJSONSerializer"
+  },
+  "event_type": "RE_EXPORT",
+  "historical_usage": {
+    "path": "flask/sessions.py",
+    "line": 178,
+    "snippet": "TaggedJSONSerializer()",
+    "callee": "TaggedJSONSerializer"
+  },
+  "git_evidence": {
+    "evidence_source": "target_import",
+    "provenance": "flask.json.tag.TaggedJSONSerializer",
+    "historical_commit": "ea2e9609bcefffe000cc5a184ab78239cd65d95b",
+    "target_commit": "5e1ced3c055f7eb567bf7266c98de3d44ceea1b4",
+    "old_path": "flask/sessions.py",
+    "target_path": "flask/json/tag.py"
+  }
+}

@@ -1,0 +1,13 @@
+case_id,ground_truth_identity,ground_truth_compatibility,method,predicted_identity,compatibility_decision,retrieval_action,correct_identity
+compatible,MATCH,compatible,A_RAW,UNRESOLVED,abstain,RETAIN,False
+compatible,MATCH,compatible,B_STATIC,UNRESOLVED,abstain,RETAIN,False
+compatible,MATCH,compatible,C_B2,UNRESOLVED,abstain,RETAIN,False
+compatible,MATCH,compatible,D_JANUS,MATCH,compatible,RETAIN,True
+incompatible,MATCH,incompatible,A_RAW,UNRESOLVED,abstain,RETAIN,False
+incompatible,MATCH,incompatible,B_STATIC,UNRESOLVED,abstain,RETAIN,False
+incompatible,MATCH,incompatible,C_B2,UNRESOLVED,abstain,RETAIN,False
+incompatible,MATCH,incompatible,D_JANUS,MATCH,incompatible,REMOVE,True
+unresolved,UNRESOLVED,abstain,A_RAW,UNRESOLVED,abstain,RETAIN,True
+unresolved,UNRESOLVED,abstain,B_STATIC,UNRESOLVED,abstain,RETAIN,True
+unresolved,UNRESOLVED,abstain,C_B2,MATCH,abstain,RETAIN,False
+unresolved,UNRESOLVED,abstain,D_JANUS,UNRESOLVED,abstain,RETAIN,True

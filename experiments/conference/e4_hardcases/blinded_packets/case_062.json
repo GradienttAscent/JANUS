@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-dd9571be851b23801387",
+  "repository": "jinja",
+  "historical": {
+    "sha": "a9b06f4bd271de7f56347f602dd90b41c3db8327",
+    "path": "src/jinja2/runtime.py",
+    "symbol": "_get_func"
+  },
+  "target": {
+    "sha": "1932ce3dc44e16394888cf04666d9b7a1795da76",
+    "path": "src/jinja2/runtime.py",
+    "symbol": "getattr"
+  },
+  "event_type": "WRAPPER",
+  "historical_usage": {
+    "path": "src/jinja2/runtime.py",
+    "line": 135,
+    "snippet": "_get_func(rv.resolve)",
+    "callee": "_get_func"
+  },
+  "git_evidence": {
+    "evidence_source": "target_forwarder",
+    "provenance": "getattr",
+    "historical_commit": "a9b06f4bd271de7f56347f602dd90b41c3db8327",
+    "target_commit": "1932ce3dc44e16394888cf04666d9b7a1795da76",
+    "old_path": "src/jinja2/runtime.py",
+    "target_path": "src/jinja2/runtime.py"
+  }
+}

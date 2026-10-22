@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-bfec061500df2bcee3e6",
+  "repository": "werkzeug",
+  "historical": {
+    "sha": "60d92ef25e0f613633447deb20914703a6a3c362",
+    "path": "src/werkzeug/datastructures/accept_headers.py",
+    "symbol": "_normalize_mime"
+  },
+  "target": {
+    "sha": "c336a7e33422e08bb7bb0c8b856402a84076382e",
+    "path": "src/werkzeug/datastructures/accept.py",
+    "symbol": "_mime_split_re.split"
+  },
+  "event_type": "WRAPPER",
+  "historical_usage": {
+    "path": "src/werkzeug/datastructures/accept_headers.py",
+    "line": 205,
+    "snippet": "_normalize_mime(value)",
+    "callee": "_normalize_mime"
+  },
+  "git_evidence": {
+    "evidence_source": "target_forwarder",
+    "provenance": "_mime_split_re.split",
+    "historical_commit": "60d92ef25e0f613633447deb20914703a6a3c362",
+    "target_commit": "c336a7e33422e08bb7bb0c8b856402a84076382e",
+    "old_path": "src/werkzeug/datastructures/accept_headers.py",
+    "target_path": "src/werkzeug/datastructures/accept.py"
+  }
+}

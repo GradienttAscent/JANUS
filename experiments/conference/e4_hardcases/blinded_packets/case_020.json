@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-4cc2385d2d8bfd1232c4",
+  "repository": "itsdangerous",
+  "historical": {
+    "sha": "75bbbda0c7df241636a9157cf08ad850e0ffe020",
+    "path": "itsdangerous.py",
+    "symbol": "int_to_bytes"
+  },
+  "target": {
+    "sha": "d4950c0913f7f5695b5af299c55ba40a79195b98",
+    "path": "src/itsdangerous/__init__.py",
+    "symbol": "int_to_bytes"
+  },
+  "event_type": "MOVE",
+  "historical_usage": {
+    "path": "itsdangerous.py",
+    "line": 427,
+    "snippet": "int_to_bytes(self.get_timestamp())",
+    "callee": "int_to_bytes"
+  },
+  "git_evidence": {
+    "evidence_source": "git_rename",
+    "provenance": "R100",
+    "historical_commit": "75bbbda0c7df241636a9157cf08ad850e0ffe020",
+    "target_commit": "d4950c0913f7f5695b5af299c55ba40a79195b98",
+    "old_path": "itsdangerous.py",
+    "target_path": "src/itsdangerous/__init__.py"
+  }
+}

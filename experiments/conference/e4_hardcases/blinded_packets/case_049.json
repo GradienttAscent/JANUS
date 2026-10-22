@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-abb515633675d5fe12a5",
+  "repository": "requests",
+  "historical": {
+    "sha": "e9fa2e2da3076e4f55f18b3f4a169c7b3916b272",
+    "path": "requests/utils.py",
+    "symbol": "unquote_header_value"
+  },
+  "target": {
+    "sha": "d63e94f552ebf77ccf45d97e5863ac46500fa2c7",
+    "path": "src/requests/utils.py",
+    "symbol": "unquote_header_value"
+  },
+  "event_type": "MOVE",
+  "historical_usage": {
+    "path": "requests/utils.py",
+    "line": 396,
+    "snippet": "unquote_header_value(item[1:-1])",
+    "callee": "unquote_header_value"
+  },
+  "git_evidence": {
+    "evidence_source": "git_rename",
+    "provenance": "R100",
+    "historical_commit": "e9fa2e2da3076e4f55f18b3f4a169c7b3916b272",
+    "target_commit": "d63e94f552ebf77ccf45d97e5863ac46500fa2c7",
+    "old_path": "requests/utils.py",
+    "target_path": "src/requests/utils.py"
+  }
+}

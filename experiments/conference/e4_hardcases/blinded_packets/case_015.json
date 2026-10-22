@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-3ec0df176d887836a54f",
+  "repository": "flask",
+  "historical": {
+    "sha": "09392e0348e22dcac63973dd25ac10afc90230dd",
+    "path": "flask/helpers.py",
+    "symbol": "find_package"
+  },
+  "target": {
+    "sha": "ca278a8694f42e569a6d9f7d71c669465019bf06",
+    "path": "src/flask/helpers.py",
+    "symbol": "find_package"
+  },
+  "event_type": "MOVE",
+  "historical_usage": {
+    "path": "flask/app.py",
+    "line": 714,
+    "snippet": "find_package(self.import_name)",
+    "callee": "find_package"
+  },
+  "git_evidence": {
+    "evidence_source": "git_rename",
+    "provenance": "R100",
+    "historical_commit": "09392e0348e22dcac63973dd25ac10afc90230dd",
+    "target_commit": "ca278a8694f42e569a6d9f7d71c669465019bf06",
+    "old_path": "flask/helpers.py",
+    "target_path": "src/flask/helpers.py"
+  }
+}

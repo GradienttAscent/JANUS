@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-62947638d919d94f7d4d",
+  "repository": "requests",
+  "historical": {
+    "sha": "e9fa2e2da3076e4f55f18b3f4a169c7b3916b272",
+    "path": "requests/cookies.py",
+    "symbol": "merge_cookies"
+  },
+  "target": {
+    "sha": "d63e94f552ebf77ccf45d97e5863ac46500fa2c7",
+    "path": "src/requests/cookies.py",
+    "symbol": "merge_cookies"
+  },
+  "event_type": "MOVE",
+  "historical_usage": {
+    "path": "requests/sessions.py",
+    "line": 474,
+    "snippet": "merge_cookies(\n            merge_cookies(RequestsCookieJar(), self.cookies), cookies\n        )",
+    "callee": "merge_cookies"
+  },
+  "git_evidence": {
+    "evidence_source": "git_rename",
+    "provenance": "R100",
+    "historical_commit": "e9fa2e2da3076e4f55f18b3f4a169c7b3916b272",
+    "target_commit": "d63e94f552ebf77ccf45d97e5863ac46500fa2c7",
+    "old_path": "requests/cookies.py",
+    "target_path": "src/requests/cookies.py"
+  }
+}

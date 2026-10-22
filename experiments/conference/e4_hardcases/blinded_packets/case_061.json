@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-dd87e8d21016dfb60def",
+  "repository": "urllib3",
+  "historical": {
+    "sha": "9e83eb9ca61d787aa87af0192242de70595b7cdc",
+    "path": "urllib3/poolmanager.py",
+    "symbol": "proxy_from_url"
+  },
+  "target": {
+    "sha": "3ed13276437eab7ddd534a3fb0048db7d73ab6d1",
+    "path": "src/urllib3/poolmanager.py",
+    "symbol": "ProxyManager"
+  },
+  "event_type": "WRAPPER",
+  "historical_usage": {
+    "path": "test/with_dummyserver/test_proxy_poolmanager.py",
+    "line": 31,
+    "snippet": "proxy_from_url(self.proxy_url)",
+    "callee": "proxy_from_url"
+  },
+  "git_evidence": {
+    "evidence_source": "target_forwarder",
+    "provenance": "ProxyManager",
+    "historical_commit": "9e83eb9ca61d787aa87af0192242de70595b7cdc",
+    "target_commit": "3ed13276437eab7ddd534a3fb0048db7d73ab6d1",
+    "old_path": "urllib3/poolmanager.py",
+    "target_path": "src/urllib3/poolmanager.py"
+  }
+}

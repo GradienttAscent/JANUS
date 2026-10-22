@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-728fbd9fb2dfdf8045f5",
+  "repository": "flask",
+  "historical": {
+    "sha": "1ffd07ff5a0cd87020d7c527a4c83050f6ae9c14",
+    "path": "examples/flaskr/flaskr.py",
+    "symbol": "connect_db"
+  },
+  "target": {
+    "sha": "17d4cb3828b9520be6c4e64e6b7548a561aa6e7a",
+    "path": "examples/flaskr/flaskr/flaskr.py",
+    "symbol": "connect_db"
+  },
+  "event_type": "MOVE",
+  "historical_usage": {
+    "path": "examples/flaskr/flaskr.py",
+    "line": 60,
+    "snippet": "connect_db()",
+    "callee": "connect_db"
+  },
+  "git_evidence": {
+    "evidence_source": "git_rename",
+    "provenance": "R100",
+    "historical_commit": "1ffd07ff5a0cd87020d7c527a4c83050f6ae9c14",
+    "target_commit": "17d4cb3828b9520be6c4e64e6b7548a561aa6e7a",
+    "old_path": "examples/flaskr/flaskr.py",
+    "target_path": "examples/flaskr/flaskr/flaskr.py"
+  }
+}

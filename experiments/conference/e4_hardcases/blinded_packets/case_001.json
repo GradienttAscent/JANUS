@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-0746e17d7e0bc02fef5b",
+  "repository": "werkzeug",
+  "historical": {
+    "sha": "e33ca3da67798aacc4910b29db6ea4e60335062a",
+    "path": "examples/upload.py",
+    "symbol": "upload_file"
+  },
+  "target": {
+    "sha": "0acf8cab6a8be33d8778973a162d956650dd0a03",
+    "path": "examples/upload.py",
+    "symbol": "BaseResponse"
+  },
+  "event_type": "WRAPPER",
+  "historical_usage": {
+    "path": "examples/upload.py",
+    "line": 34,
+    "snippet": "upload_file(req)",
+    "callee": "upload_file"
+  },
+  "git_evidence": {
+    "evidence_source": "target_forwarder",
+    "provenance": "BaseResponse",
+    "historical_commit": "e33ca3da67798aacc4910b29db6ea4e60335062a",
+    "target_commit": "0acf8cab6a8be33d8778973a162d956650dd0a03",
+    "old_path": "examples/upload.py",
+    "target_path": "examples/upload.py"
+  }
+}

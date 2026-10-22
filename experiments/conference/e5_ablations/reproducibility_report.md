@@ -1,5 +1,7 @@
 # E5 Ablations & Robustness — Reproducibility Report
 
+> **Scope correction:** These outputs are post-mining sensitivity analysis over frozen records, not source-level component ablations. `run_ablations.py` does not call `mine_structural_edges()` for each configuration; see `METHODOLOGY_LIMITATION.md`.
+
 > **Generated:** 2026-10-17
 > **Branch:** `research/e5-ablations`
 > **Frozen ablation commit:** `939f75b` — `Complete E5 lineage ablations and robustness analysis`
@@ -27,7 +29,7 @@ The E5 pipeline reproduces the frozen E0 baseline from `results/structural/linea
 
 ## 2. Component Ablation Results
 
-All 6 configurations evaluate on the **fixed N=1,325 population**. The ablation mechanism disables lineage event types via `enabled_event_types` in `compose_case()`, causing disabled-type cases to receive `mapping_success=False` and fall through to abstain. This is genuine component disabling, not dataset filtering.
+All 6 configurations evaluate on the **fixed N=1,325 population**. The mechanism disables preclassified event types via `enabled_event_types` in `compose_case()`, causing disabled-type records to receive `mapping_success=False` and fall through to abstain. This is post-mining sensitivity analysis, not a remine of the source repositories.
 
 | Configuration | N | Direct Resolved | Lineage Resolved | Coverage | Δ from Full |
 |---|---|---|---|---|---|
@@ -218,7 +220,7 @@ test_composition_reports_coverage_without_claiming_correctness   PASSED
 
 5. **itsdangerous sample size.** With only 18 cases, per-repository metrics for itsdangerous have wide confidence intervals and limited statistical reliability.
 
-6. **Committed state.** The E5 implementation, outputs, and publication-ready figures are committed at `939f75b` on the `research/e5-ablations` branch, establishing reproducible provenance.
+6. **Committed state.** The E5 implementation and outputs are committed at `939f75b`. They establish reproducible provenance for frozen-record sensitivity analysis, not publication-ready source-level ablations.
 
 7. **SyntaxWarnings.** 433 `SyntaxWarning` messages about invalid escape sequences appear during test execution. These originate from upstream dependency code, not E5 files, and do not affect results.
 
@@ -227,12 +229,12 @@ test_composition_reports_coverage_without_claiming_correctness   PASSED
 ## 12. Verdict
 
 > [!IMPORTANT]
-> **E5 is READY for research review**, subject to the commit action below.
+> **E5 is PARTIAL:** suitable for review as frozen-record sensitivity analysis only.
 
 ### Evidence summary
 - Baseline reproduction: exact numeric match ✅
 - All 6 ablation configs: N=1,325 denominator consistency ✅
-- Component isolation: genuine disabling, not dataset filtering ✅
+- Event-category sensitivity: frozen-record gating, not source-level component isolation PARTIAL
 - Marginal contributions: verified and consistent ✅
 - Per-repository metrics: all 9 repos present, non-empty, sums to 1,325 ✅
 - LORO: 9 folds, max |Δ| = 0.73 pp, narrow spread ✅

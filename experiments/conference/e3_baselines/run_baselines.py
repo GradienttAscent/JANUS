@@ -184,10 +184,14 @@ def main(argv: list[str] | None = None) -> int:
         if m not in BASELINE_REGISTRY:
             raise SystemExit(f"Unknown baseline method: {m}; expected subset of {sorted(BASELINE_REGISTRY)}")
 
-    cache_dir = args.repos_cache if args.repos_cache.exists() else None
+    if not args.repos_cache.exists():
+        raise SystemExit(
+            f"Repository cache is required for leakage-free baselines: {args.repos_cache}. "
+            "Clone the pinned repositories first; embedded benchmark target evidence is never used."
+        )
     predictions, summaries = run_experiment(
         cases_path=args.cases,
-        repos_cache=cache_dir,
+        repos_cache=args.repos_cache,
         output_path=args.output,
         comparison_path=args.comparison_output,
         methods=method_list,

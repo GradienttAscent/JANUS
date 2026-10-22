@@ -1,0 +1,79 @@
+[
+  {
+    "id": "move_ok",
+    "scenario": "MOVE",
+    "old": "old.py",
+    "symbol": "f",
+    "new": "new.py",
+    "target": "f",
+    "call": "f(1)",
+    "identity": "MATCH",
+    "compatibility": "COMPATIBLE"
+  },
+  {
+    "id": "move_bad",
+    "scenario": "MOVE_PARAMETER_REMOVAL",
+    "old": "old.py",
+    "symbol": "f",
+    "new": "new.py",
+    "target": "f",
+    "call": "f(1, 2)",
+    "identity": "MATCH",
+    "compatibility": "INCOMPATIBLE"
+  },
+  {
+    "id": "wrapper_ok",
+    "scenario": "WRAPPER",
+    "old": "old.py",
+    "symbol": "f",
+    "new": "new.py",
+    "target": "f",
+    "call": "f(1)",
+    "identity": "MATCH",
+    "compatibility": "COMPATIBLE"
+  },
+  {
+    "id": "alias_ok",
+    "scenario": "ALIAS",
+    "old": "old.py",
+    "symbol": "f",
+    "new": "new.py",
+    "target": "f",
+    "call": "f(1)",
+    "identity": "MATCH",
+    "compatibility": "COMPATIBLE"
+  },
+  {
+    "id": "reexport_ok",
+    "scenario": "RE_EXPORT",
+    "old": "old.py",
+    "symbol": "f",
+    "new": "new.py",
+    "target": "f",
+    "call": "f(1)",
+    "identity": "MATCH",
+    "compatibility": "COMPATIBLE"
+  },
+  {
+    "id": "kwonly_bad",
+    "scenario": "KEYWORD_ONLY",
+    "old": "old.py",
+    "symbol": "f",
+    "new": "new.py",
+    "target": "f",
+    "call": "f(1, 2)",
+    "identity": "MATCH",
+    "compatibility": "INCOMPATIBLE"
+  },
+  {
+    "id": "ambiguous",
+    "scenario": "AMBIGUOUS_SYMBOL",
+    "old": "old.py",
+    "symbol": "f",
+    "new": "new.py",
+    "target": "f",
+    "call": "f(1)",
+    "identity": "INDETERMINATE",
+    "compatibility": "INDETERMINATE"
+  }
+]

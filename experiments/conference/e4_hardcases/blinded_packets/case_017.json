@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-46d906b994eada838a80",
+  "repository": "flask",
+  "historical": {
+    "sha": "1ffd07ff5a0cd87020d7c527a4c83050f6ae9c14",
+    "path": "examples/flaskr/test_flaskr.py",
+    "symbol": "logout"
+  },
+  "target": {
+    "sha": "17d4cb3828b9520be6c4e64e6b7548a561aa6e7a",
+    "path": "examples/flaskr/tests/test_flaskr.py",
+    "symbol": "client.get"
+  },
+  "event_type": "WRAPPER",
+  "historical_usage": {
+    "path": "examples/flaskr/test_flaskr.py",
+    "line": 57,
+    "snippet": "logout(client)",
+    "callee": "logout"
+  },
+  "git_evidence": {
+    "evidence_source": "target_forwarder",
+    "provenance": "client.get",
+    "historical_commit": "1ffd07ff5a0cd87020d7c527a4c83050f6ae9c14",
+    "target_commit": "17d4cb3828b9520be6c4e64e6b7548a561aa6e7a",
+    "old_path": "examples/flaskr/test_flaskr.py",
+    "target_path": "examples/flaskr/tests/test_flaskr.py"
+  }
+}

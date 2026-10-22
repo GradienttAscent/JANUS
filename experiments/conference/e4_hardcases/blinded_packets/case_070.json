@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-fa033d912936b7fcbb05",
+  "repository": "click",
+  "historical": {
+    "sha": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+    "path": "click/_compat.py",
+    "symbol": "strip_ansi"
+  },
+  "target": {
+    "sha": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+    "path": "src/click/_compat.py",
+    "symbol": "_ansi_re.sub"
+  },
+  "event_type": "WRAPPER",
+  "historical_usage": {
+    "path": "click/_compat.py",
+    "line": 726,
+    "snippet": "strip_ansi(x)",
+    "callee": "strip_ansi"
+  },
+  "git_evidence": {
+    "evidence_source": "target_forwarder",
+    "provenance": "_ansi_re.sub",
+    "historical_commit": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+    "target_commit": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+    "old_path": "click/_compat.py",
+    "target_path": "src/click/_compat.py"
+  }
+}

@@ -66,11 +66,12 @@ def _changed_paths(repository: GitRepository, parent: str, commit: str) -> list[
     return changes
 
 
-def _commits(repository: GitRepository, revision: str) -> Iterable[tuple[str, str]]:
+def _commits(repository: GitRepository, revision: str, include_source_fallback: bool = False) -> Iterable[tuple[str, str]]:
     # A MOVE requires Git rename evidence.  Asking Git for only commits that
     # contain a rename avoids a subprocess per ordinary source edit while still
     # retaining every candidate under this miner's eligibility definition.
-    output = str(run_git(repository.path, "log", "--format=%H %P", "--diff-filter=R", "-M20%", revision, "--", "*.py"))
+    filters = "RDA" if include_source_fallback else "R"
+    output = str(run_git(repository.path, "log", "--format=%H %P", f"--diff-filter={filters}", "-M20%", revision, "--", "*.py"))
     for line in output.splitlines():
         parts = line.split()
         if len(parts) == 2:
@@ -124,6 +125,117 @@ def _find_module_path(repository: GitRepository, commit: str, module: str) -> st
     return None
 
 
+def _resolve_import_target(
+    repository: GitRepository, commit: str, module: str, symbol: str, seen: set[tuple[str, str]] | None = None
+) -> tuple[str, str] | None:
+    """Resolve a ``from module import symbol`` chain using only target source.
+
+    Import chains are common compatibility forwarders.  A cycle, missing module,
+    wildcard import, or non-import binding is deliberately unresolved.
+    """
+    seen = set() if seen is None else seen
+    key = (module, symbol)
+    if key in seen:
+        return None
+    seen.add(key)
+    path = _find_module_path(repository, commit, module)
+    if path is None:
+        return None
+    source = _source_at(repository, commit, path)
+    if source is None:
+        return None
+    if symbol in extract_definitions(source):
+        return path, symbol
+    try:
+        tree = ast.parse(source)
+    except SyntaxError:
+        return None
+    for node in tree.body:
+        if not isinstance(node, ast.ImportFrom) or not node.module:
+            continue
+        for alias in node.names:
+            if alias.name == "*" or (alias.asname or alias.name) != symbol:
+                continue
+            resolved = _resolve_import_target(repository, commit, node.module, alias.name, seen)
+            if resolved is not None:
+                return resolved
+    return None
+
+
+def select_lineage_candidate(candidates: Iterable[dict]) -> tuple[dict | None, dict[str, object]]:
+    """Select one source-supported public identity from competing lineage edges.
+
+    A forwarding wrapper can produce both a public ``old_symbol -> old_symbol``
+    identity and a delegated ``old_symbol -> implementation`` edge.  The public
+    definition is the callable callers import, so it wins only when the target
+    source actually defines it.  Other candidates are selectable only when
+    there is exactly one non-ambiguous claim; competing delegated claims remain
+    unresolved rather than being ordered arbitrarily.
+    """
+    candidates = list(candidates)
+    trace: dict[str, object] = {
+        "candidate_count": len(candidates),
+        "candidates": [
+            f"{candidate.get('structural_event_type')}:{candidate.get('target_path')}#{candidate.get('target_symbol')}"
+            for candidate in candidates
+        ],
+    }
+    public = []
+    for candidate in candidates:
+        target_symbol = candidate.get("target_symbol")
+        old_symbol = candidate.get("old_symbol")
+        target_source = candidate.get("git_evidence", {}).get("target_source", "")
+        if (
+            candidate.get("structural_event_type") != "AMBIGUOUS"
+            and target_symbol == old_symbol
+            and target_symbol in extract_definitions(target_source)
+        ):
+            public.append(candidate)
+    public_identities = {
+        (candidate.get("target_path"), candidate.get("target_symbol")): candidate
+        for candidate in public
+    }
+    if len(public_identities) == 1:
+        trace["selection"] = "source_defined_public_identity"
+        return next(iter(public_identities.values())), trace
+
+    # A wrapper can delegate to a builtin or attribute that has no local
+    # signature. If no explicit public edge was mined, its own target-local
+    # definition remains a uniquely source-validated public callable.
+    inferred_public = []
+    for candidate in candidates:
+        old_symbol = candidate.get("old_symbol")
+        source = candidate.get("git_evidence", {}).get("target_source", "")
+        if old_symbol and old_symbol in extract_definitions(source):
+            inferred_public.append({**candidate, "target_symbol": old_symbol, "structural_event_type": "PUBLIC_FORWARDER"})
+    inferred_identities = {
+        (candidate.get("target_path"), candidate.get("target_symbol")): candidate
+        for candidate in inferred_public
+    }
+    if not public and len(inferred_identities) == 1:
+        trace["selection"] = "inferred_source_defined_public_identity"
+        return next(iter(inferred_identities.values())), trace
+
+    eligible = [
+        candidate
+        for candidate in candidates
+        if candidate.get("structural_event_type") != "AMBIGUOUS"
+        and candidate.get("target_path")
+        and candidate.get("target_symbol")
+        and candidate.get("git_evidence", {}).get("target_source")
+    ]
+    eligible_identities = {
+        (candidate.get("target_path"), candidate.get("target_symbol")): candidate
+        for candidate in eligible
+    }
+    if not public and len(eligible_identities) == 1:
+        trace["selection"] = "sole_source_backed_candidate"
+        return next(iter(eligible_identities.values())), trace
+
+    trace["selection"] = "unresolved"
+    return None, trace
+
+
 def _usages(repository: GitRepository, edge: LineageEdge, limit: int) -> list[dict[str, object]]:
     try:
         # Search the historical tree in Git rather than loading every Python
@@ -158,7 +270,8 @@ def mine_structural_edges(
     revision: str,
     usage_limit: int = 1,
     *,
-    enabled_event_types: Optional[set[str]] = None
+    enabled_event_types: Optional[set[str]] = None,
+    allow_source_fallback: bool = False,
 ) -> tuple[list[dict], dict[str, int]]:
     """Mine all usage-backed, real structural candidates reachable from a pin.
 
@@ -180,29 +293,43 @@ def mine_structural_edges(
 
     # Default to all event types if not specified
     if enabled_event_types is None:
-        enabled_event_types = {"ALIAS", "MOVE", "RE_EXPORT", "WRAPPER", "AMBIGUOUS"}
+        enabled_event_types = {"ALIAS", "MOVE", "RE_EXPORT", "WRAPPER", "AMBIGUOUS", "SOURCE_UNIQUE_MOVE"}
 
-    for commit, parent in _commits(repository, revision):
-        for status, old_path, new_path in _changed_paths(repository, parent, commit):
+    for commit, parent in _commits(repository, revision, allow_source_fallback):
+        changes = _changed_paths(repository, parent, commit)
+        added_sources = {
+            new_path: source
+            for status, _, new_path in changes if status == "A"
+            for source in [_source_at(repository, commit, new_path)] if source is not None
+        }
+        for status, old_path, new_path in changes:
             old_source = _source_at(repository, parent, old_path)
             new_source = _source_at(repository, commit, new_path)
-            if old_source is None or new_source is None:
+            if old_source is None or (new_source is None and status != "D"):
                 exclusions["missing_blob"] += 1
                 continue
             old_defs = extract_definitions(old_source)
-            new_defs = extract_definitions(new_source)
-            forwarders = _explicit_forwarders(new_source)
-            reexports = _reexports(new_source)
+            new_defs = extract_definitions(new_source) if new_source is not None else {}
+            forwarders = _explicit_forwarders(new_source) if new_source is not None else {}
+            reexports = _reexports(new_source) if new_source is not None else {}
             candidates: list[LineageEdge] = []
             if status.startswith("R"):
                 for symbol in sorted(set(old_defs) & set(new_defs)):
                     candidates.append(LineageEdge("MOVE", parent, commit, old_path, symbol, new_path, symbol, status, "git_rename"))
+            elif status == "D" and allow_source_fallback:
+                # A materially edited git mv may be reported as D+A. Accept it
+                # only when the old symbol appears in exactly one added file.
+                for symbol in sorted(old_defs):
+                    targets = [path for path, source in added_sources.items() if symbol in extract_definitions(source)]
+                    if len(targets) == 1:
+                        candidates.append(LineageEdge("SOURCE_UNIQUE_MOVE", parent, commit, old_path, symbol, targets[0], symbol, "D+A", "unique_symbol_added_path"))
             for symbol in sorted(old_defs):
                 if symbol in reexports:
                     module, _, target_symbol = reexports[symbol].rpartition(".")
-                    target_path = _find_module_path(repository, commit, module)
-                    if target_path:
-                        candidates.append(LineageEdge("RE_EXPORT", parent, commit, old_path, symbol, target_path, target_symbol, reexports[symbol], "target_import"))
+                    resolved = _resolve_import_target(repository, commit, module, target_symbol)
+                    if resolved:
+                        target_path, resolved_symbol = resolved
+                        candidates.append(LineageEdge("RE_EXPORT", parent, commit, old_path, symbol, target_path, resolved_symbol, reexports[symbol], "target_import_chain"))
                 if symbol in forwarders:
                     kind, target_symbol = forwarders[symbol]
                     candidates.append(LineageEdge(kind, parent, commit, old_path, symbol, new_path, target_symbol, target_symbol, "target_forwarder"))

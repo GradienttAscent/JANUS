@@ -297,6 +297,33 @@ def test_independent_of_janus_verdict() -> None:
     assert "fake_oracle" not in b0.evidence
 
 
+def test_cache_miss_never_uses_embedded_target_or_git_evidence() -> None:
+    """All baselines fail closed without an independently cloned repository."""
+    case = NormalizedCase(
+        case_id="case-cache-miss",
+        repository="missing",
+        historical_sha="0000",
+        target_sha="1111",
+        old_path="old.py",
+        old_symbol="fn",
+        target_path="oracle_target.py",
+        target_symbol="oracle_fn",
+        structural_event_type="MOVE",
+        historical_usage={"snippet": "fn()", "callee": "fn"},
+        git_evidence={
+            "evidence_source": "git_rename",
+            "target_path": "oracle_target.py",
+            "target_source": "def fn():\n    return True\n",
+        },
+    )
+    context = GitBaselineContext()
+    for baseline in (run_baseline_b0, run_baseline_b1, run_baseline_b2, run_baseline_b3):
+        prediction = baseline(case, context)
+        assert prediction.identity_status == "unresolved"
+        assert prediction.mapped_target_path == ""
+        assert "oracle_target.py" not in prediction.evidence
+
+
 # --------------------------------------------------------------------------- #
 # End-to-End Dataset Invariant Tests
 # --------------------------------------------------------------------------- #
