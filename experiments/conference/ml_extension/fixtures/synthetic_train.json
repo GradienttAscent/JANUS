@@ -1,0 +1,6 @@
+[
+  {"synthetic": true, "split_group": "synthetic-event-1", "historical_definition": "def send(value): pass", "target_definition": "def send(value): pass", "historical_usage": "send(1)", "structural_event_type": "MOVE", "api_changed": false, "lineage_evidence": true, "compatibility_label": "compatible"},
+  {"synthetic": true, "split_group": "synthetic-event-2", "historical_definition": "def send(value): pass", "target_definition": "def send(value, retries=0): pass", "historical_usage": "send(1)", "structural_event_type": "WRAPPER", "api_changed": true, "lineage_evidence": true, "compatibility_label": "compatible"},
+  {"synthetic": true, "split_group": "synthetic-event-3", "historical_definition": "def send(value): pass", "target_definition": "def send(value, retry): pass", "historical_usage": "send(1)", "structural_event_type": "MOVE", "api_changed": true, "lineage_evidence": true, "compatibility_label": "incompatible"},
+  {"synthetic": true, "split_group": "synthetic-event-4", "historical_definition": "def send(value, timeout=1): pass", "target_definition": "def send(value): pass", "historical_usage": "send(1, timeout=2)", "structural_event_type": "ALIAS", "api_changed": true, "lineage_evidence": false, "compatibility_label": "incompatible"}
+]

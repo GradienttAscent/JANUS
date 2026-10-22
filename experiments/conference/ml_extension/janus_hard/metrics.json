@@ -1,0 +1,1711 @@
+{
+  "study": "JANUS-Hard CONTROLLED SYNTHETIC EXPERIMENT",
+  "information_access_policy": "JANUS/source binding receive only the exposed target identity, target source, historical call, and event evidence. ML receives the same AST/signature/lineage-derived features plus target-available and dynamic-call flags; no reference labels, JANUS decisions, runtime outcomes, or hidden targets are features. Hybrid uses static decisions and MLP only for static abstentions by a fixed pre-test rule.",
+  "reference_labels": "Frozen source-authored compatibility specification in REFERENCE_SPECIFICATION; not JANUS predictions.",
+  "seeds": [
+    20261022,
+    20261023,
+    20261024
+  ],
+  "splits": {
+    "train": {
+      "N": 165,
+      "templates": [
+        "ledger",
+        "catalog",
+        "worker"
+      ]
+    },
+    "validation": {
+      "N": 110,
+      "templates": [
+        "router",
+        "archive"
+      ]
+    },
+    "test": {
+      "N": 110,
+      "templates": [
+        "parser",
+        "client"
+      ]
+    }
+  },
+  "mechanisms": {
+    "binding_ok": 35,
+    "binding_required": 35,
+    "binding_keyword": 35,
+    "forward_ok": 35,
+    "forward_reject": 35,
+    "dynamic_ok": 35,
+    "dynamic_reject": 35,
+    "alias_ok": 35,
+    "alias_reject": 35,
+    "lineage_missing_ok": 35,
+    "lineage_missing_reject": 35
+  },
+  "methods": {
+    "janus_static": {
+      "N": 110,
+      "resolved_N": 70,
+      "coverage": 0.6363636363636364,
+      "abstained_N": 40,
+      "confusion_matrix_resolved": {
+        "TP": 20,
+        "FP": 0,
+        "TN": 20,
+        "FN": 10
+      },
+      "f1_incompatible_all": 0.5,
+      "f1_compatible_all": 0.5714285714285714,
+      "incompatible_recall_all": 0.3333333333333333,
+      "balanced_accuracy_all": 0.3666666666666667,
+      "incompatible_recall_95ci": [
+        0.2272909421592783,
+        0.459433701333366
+      ]
+    },
+    "source_binding": {
+      "N": 110,
+      "resolved_N": 50,
+      "coverage": 0.45454545454545453,
+      "abstained_N": 60,
+      "confusion_matrix_resolved": {
+        "TP": 20,
+        "FP": 0,
+        "TN": 20,
+        "FN": 10
+      },
+      "f1_incompatible_all": 0.5,
+      "f1_compatible_all": 0.5714285714285714,
+      "incompatible_recall_all": 0.3333333333333333,
+      "balanced_accuracy_all": 0.3666666666666667,
+      "incompatible_recall_95ci": [
+        0.2272909421592783,
+        0.459433701333366
+      ]
+    },
+    "logistic": {
+      "per_seed": {
+        "20261022": {
+          "N": 110,
+          "resolved_N": 110,
+          "coverage": 1.0,
+          "abstained_N": 0,
+          "confusion_matrix_resolved": {
+            "TP": 50,
+            "FP": 0,
+            "TN": 50,
+            "FN": 10
+          },
+          "f1_incompatible_all": 0.9090909090909091,
+          "f1_compatible_all": 1.0,
+          "incompatible_recall_all": 0.8333333333333334,
+          "balanced_accuracy_all": 0.9166666666666667,
+          "incompatible_recall_95ci": [
+            0.7196814850279217,
+            0.9068692279867897
+          ]
+        },
+        "20261023": {
+          "N": 110,
+          "resolved_N": 110,
+          "coverage": 1.0,
+          "abstained_N": 0,
+          "confusion_matrix_resolved": {
+            "TP": 60,
+            "FP": 10,
+            "TN": 40,
+            "FN": 0
+          },
+          "f1_incompatible_all": 0.923076923076923,
+          "f1_compatible_all": 0.8,
+          "incompatible_recall_all": 1.0,
+          "balanced_accuracy_all": 0.9,
+          "incompatible_recall_95ci": [
+            0.9398260695220669,
+            0.9999999999999999
+          ]
+        },
+        "20261024": {
+          "N": 110,
+          "resolved_N": 110,
+          "coverage": 1.0,
+          "abstained_N": 0,
+          "confusion_matrix_resolved": {
+            "TP": 60,
+            "FP": 10,
+            "TN": 40,
+            "FN": 0
+          },
+          "f1_incompatible_all": 0.923076923076923,
+          "f1_compatible_all": 0.8,
+          "incompatible_recall_all": 1.0,
+          "balanced_accuracy_all": 0.9,
+          "incompatible_recall_95ci": [
+            0.9398260695220669,
+            0.9999999999999999
+          ]
+        }
+      },
+      "mean": {
+        "f1_incompatible_all": 0.9184149184149183,
+        "f1_compatible_all": 0.8666666666666667,
+        "incompatible_recall_all": 0.9444444444444445,
+        "balanced_accuracy_all": 0.9055555555555556,
+        "coverage": 1.0,
+        "abstained_N": 0.0
+      }
+    },
+    "mlp": {
+      "per_seed": {
+        "20261022": {
+          "N": 110,
+          "resolved_N": 110,
+          "coverage": 1.0,
+          "abstained_N": 0,
+          "confusion_matrix_resolved": {
+            "TP": 50,
+            "FP": 0,
+            "TN": 50,
+            "FN": 10
+          },
+          "f1_incompatible_all": 0.9090909090909091,
+          "f1_compatible_all": 1.0,
+          "incompatible_recall_all": 0.8333333333333334,
+          "balanced_accuracy_all": 0.9166666666666667,
+          "incompatible_recall_95ci": [
+            0.7196814850279217,
+            0.9068692279867897
+          ]
+        },
+        "20261023": {
+          "N": 110,
+          "resolved_N": 110,
+          "coverage": 1.0,
+          "abstained_N": 0,
+          "confusion_matrix_resolved": {
+            "TP": 60,
+            "FP": 10,
+            "TN": 40,
+            "FN": 0
+          },
+          "f1_incompatible_all": 0.923076923076923,
+          "f1_compatible_all": 0.8,
+          "incompatible_recall_all": 1.0,
+          "balanced_accuracy_all": 0.9,
+          "incompatible_recall_95ci": [
+            0.9398260695220669,
+            0.9999999999999999
+          ]
+        },
+        "20261024": {
+          "N": 110,
+          "resolved_N": 110,
+          "coverage": 1.0,
+          "abstained_N": 0,
+          "confusion_matrix_resolved": {
+            "TP": 60,
+            "FP": 10,
+            "TN": 40,
+            "FN": 0
+          },
+          "f1_incompatible_all": 0.923076923076923,
+          "f1_compatible_all": 0.8,
+          "incompatible_recall_all": 1.0,
+          "balanced_accuracy_all": 0.9,
+          "incompatible_recall_95ci": [
+            0.9398260695220669,
+            0.9999999999999999
+          ]
+        }
+      },
+      "mean": {
+        "f1_incompatible_all": 0.9184149184149183,
+        "f1_compatible_all": 0.8666666666666667,
+        "incompatible_recall_all": 0.9444444444444445,
+        "balanced_accuracy_all": 0.9055555555555556,
+        "coverage": 1.0,
+        "abstained_N": 0.0
+      }
+    },
+    "hybrid": {
+      "per_seed": {
+        "20261022": {
+          "N": 110,
+          "resolved_N": 110,
+          "coverage": 1.0,
+          "abstained_N": 0,
+          "confusion_matrix_resolved": {
+            "TP": 30,
+            "FP": 0,
+            "TN": 40,
+            "FN": 20
+          },
+          "f1_incompatible_all": 0.6666666666666666,
+          "f1_compatible_all": 0.8888888888888888,
+          "incompatible_recall_all": 0.5,
+          "balanced_accuracy_all": 0.65,
+          "incompatible_recall_95ci": [
+            0.37734812427246284,
+            0.6226518757275372
+          ]
+        },
+        "20261023": {
+          "N": 110,
+          "resolved_N": 110,
+          "coverage": 1.0,
+          "abstained_N": 0,
+          "confusion_matrix_resolved": {
+            "TP": 40,
+            "FP": 10,
+            "TN": 30,
+            "FN": 10
+          },
+          "f1_incompatible_all": 0.7272727272727272,
+          "f1_compatible_all": 0.6666666666666666,
+          "incompatible_recall_all": 0.6666666666666666,
+          "balanced_accuracy_all": 0.6333333333333333,
+          "incompatible_recall_95ci": [
+            0.540566298666634,
+            0.7727090578407216
+          ]
+        },
+        "20261024": {
+          "N": 110,
+          "resolved_N": 110,
+          "coverage": 1.0,
+          "abstained_N": 0,
+          "confusion_matrix_resolved": {
+            "TP": 40,
+            "FP": 10,
+            "TN": 30,
+            "FN": 10
+          },
+          "f1_incompatible_all": 0.7272727272727272,
+          "f1_compatible_all": 0.6666666666666666,
+          "incompatible_recall_all": 0.6666666666666666,
+          "balanced_accuracy_all": 0.6333333333333333,
+          "incompatible_recall_95ci": [
+            0.540566298666634,
+            0.7727090578407216
+          ]
+        }
+      },
+      "mean": {
+        "f1_incompatible_all": 0.7070707070707071,
+        "f1_compatible_all": 0.7407407407407408,
+        "incompatible_recall_all": 0.611111111111111,
+        "balanced_accuracy_all": 0.6388888888888888,
+        "coverage": 1.0,
+        "abstained_N": 0.0
+      }
+    },
+    "mlp_no_signature": {
+      "per_seed": {
+        "20261022": {
+          "N": 110,
+          "resolved_N": 110,
+          "coverage": 1.0,
+          "abstained_N": 0,
+          "confusion_matrix_resolved": {
+            "TP": 50,
+            "FP": 30,
+            "TN": 20,
+            "FN": 10
+          },
+          "f1_incompatible_all": 0.7142857142857143,
+          "f1_compatible_all": 0.4,
+          "incompatible_recall_all": 0.8333333333333334,
+          "balanced_accuracy_all": 0.6166666666666667,
+          "incompatible_recall_95ci": [
+            0.7196814850279217,
+            0.9068692279867897
+          ]
+        },
+        "20261023": {
+          "N": 110,
+          "resolved_N": 110,
+          "coverage": 1.0,
+          "abstained_N": 0,
+          "confusion_matrix_resolved": {
+            "TP": 50,
+            "FP": 30,
+            "TN": 20,
+            "FN": 10
+          },
+          "f1_incompatible_all": 0.7142857142857143,
+          "f1_compatible_all": 0.4,
+          "incompatible_recall_all": 0.8333333333333334,
+          "balanced_accuracy_all": 0.6166666666666667,
+          "incompatible_recall_95ci": [
+            0.7196814850279217,
+            0.9068692279867897
+          ]
+        },
+        "20261024": {
+          "N": 110,
+          "resolved_N": 110,
+          "coverage": 1.0,
+          "abstained_N": 0,
+          "confusion_matrix_resolved": {
+            "TP": 50,
+            "FP": 30,
+            "TN": 20,
+            "FN": 10
+          },
+          "f1_incompatible_all": 0.7142857142857143,
+          "f1_compatible_all": 0.4,
+          "incompatible_recall_all": 0.8333333333333334,
+          "balanced_accuracy_all": 0.6166666666666667,
+          "incompatible_recall_95ci": [
+            0.7196814850279217,
+            0.9068692279867897
+          ]
+        }
+      },
+      "mean": {
+        "f1_incompatible_all": 0.7142857142857143,
+        "f1_compatible_all": 0.4000000000000001,
+        "incompatible_recall_all": 0.8333333333333334,
+        "balanced_accuracy_all": 0.6166666666666667,
+        "coverage": 1.0,
+        "abstained_N": 0.0
+      }
+    },
+    "mlp_no_lineage": {
+      "per_seed": {
+        "20261022": {
+          "N": 110,
+          "resolved_N": 110,
+          "coverage": 1.0,
+          "abstained_N": 0,
+          "confusion_matrix_resolved": {
+            "TP": 60,
+            "FP": 10,
+            "TN": 40,
+            "FN": 0
+          },
+          "f1_incompatible_all": 0.923076923076923,
+          "f1_compatible_all": 0.8,
+          "incompatible_recall_all": 1.0,
+          "balanced_accuracy_all": 0.9,
+          "incompatible_recall_95ci": [
+            0.9398260695220669,
+            0.9999999999999999
+          ]
+        },
+        "20261023": {
+          "N": 110,
+          "resolved_N": 110,
+          "coverage": 1.0,
+          "abstained_N": 0,
+          "confusion_matrix_resolved": {
+            "TP": 60,
+            "FP": 10,
+            "TN": 40,
+            "FN": 0
+          },
+          "f1_incompatible_all": 0.923076923076923,
+          "f1_compatible_all": 0.8,
+          "incompatible_recall_all": 1.0,
+          "balanced_accuracy_all": 0.9,
+          "incompatible_recall_95ci": [
+            0.9398260695220669,
+            0.9999999999999999
+          ]
+        },
+        "20261024": {
+          "N": 110,
+          "resolved_N": 110,
+          "coverage": 1.0,
+          "abstained_N": 0,
+          "confusion_matrix_resolved": {
+            "TP": 60,
+            "FP": 10,
+            "TN": 40,
+            "FN": 0
+          },
+          "f1_incompatible_all": 0.923076923076923,
+          "f1_compatible_all": 0.8,
+          "incompatible_recall_all": 1.0,
+          "balanced_accuracy_all": 0.9,
+          "incompatible_recall_95ci": [
+            0.9398260695220669,
+            0.9999999999999999
+          ]
+        }
+      },
+      "mean": {
+        "f1_incompatible_all": 0.923076923076923,
+        "f1_compatible_all": 0.8000000000000002,
+        "incompatible_recall_all": 1.0,
+        "balanced_accuracy_all": 0.9,
+        "coverage": 1.0,
+        "abstained_N": 0.0
+      }
+    }
+  },
+  "false_positives": [
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-parser-binding_ok-0",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-parser-binding_ok-1",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-parser-binding_ok-2",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-parser-binding_ok-3",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-parser-binding_ok-4",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-parser-forward_ok-0",
+      "family": "forward_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-parser-forward_ok-1",
+      "family": "forward_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-parser-forward_ok-2",
+      "family": "forward_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-parser-forward_ok-3",
+      "family": "forward_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-parser-forward_ok-4",
+      "family": "forward_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-parser-dynamic_ok-0",
+      "family": "dynamic_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-parser-dynamic_ok-1",
+      "family": "dynamic_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-parser-dynamic_ok-2",
+      "family": "dynamic_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-parser-dynamic_ok-3",
+      "family": "dynamic_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-parser-dynamic_ok-4",
+      "family": "dynamic_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-client-binding_ok-0",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-client-binding_ok-1",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-client-binding_ok-2",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-client-binding_ok-3",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-client-binding_ok-4",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-client-forward_ok-0",
+      "family": "forward_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-client-forward_ok-1",
+      "family": "forward_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-client-forward_ok-2",
+      "family": "forward_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-client-forward_ok-3",
+      "family": "forward_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-client-forward_ok-4",
+      "family": "forward_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-client-dynamic_ok-0",
+      "family": "dynamic_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-client-dynamic_ok-1",
+      "family": "dynamic_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-client-dynamic_ok-2",
+      "family": "dynamic_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-client-dynamic_ok-3",
+      "family": "dynamic_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261022,
+      "id": "test-client-dynamic_ok-4",
+      "family": "dynamic_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261022,
+      "id": "test-parser-lineage_missing_ok-0",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261022,
+      "id": "test-parser-lineage_missing_ok-1",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261022,
+      "id": "test-parser-lineage_missing_ok-2",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261022,
+      "id": "test-parser-lineage_missing_ok-3",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261022,
+      "id": "test-parser-lineage_missing_ok-4",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261022,
+      "id": "test-client-lineage_missing_ok-0",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261022,
+      "id": "test-client-lineage_missing_ok-1",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261022,
+      "id": "test-client-lineage_missing_ok-2",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261022,
+      "id": "test-client-lineage_missing_ok-3",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261022,
+      "id": "test-client-lineage_missing_ok-4",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "logistic",
+      "seed": 20261023,
+      "id": "test-parser-lineage_missing_ok-0",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "logistic",
+      "seed": 20261023,
+      "id": "test-parser-lineage_missing_ok-1",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "logistic",
+      "seed": 20261023,
+      "id": "test-parser-lineage_missing_ok-2",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "logistic",
+      "seed": 20261023,
+      "id": "test-parser-lineage_missing_ok-3",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "logistic",
+      "seed": 20261023,
+      "id": "test-parser-lineage_missing_ok-4",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "logistic",
+      "seed": 20261023,
+      "id": "test-client-lineage_missing_ok-0",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "logistic",
+      "seed": 20261023,
+      "id": "test-client-lineage_missing_ok-1",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "logistic",
+      "seed": 20261023,
+      "id": "test-client-lineage_missing_ok-2",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "logistic",
+      "seed": 20261023,
+      "id": "test-client-lineage_missing_ok-3",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "logistic",
+      "seed": 20261023,
+      "id": "test-client-lineage_missing_ok-4",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp",
+      "seed": 20261023,
+      "id": "test-parser-lineage_missing_ok-0",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp",
+      "seed": 20261023,
+      "id": "test-parser-lineage_missing_ok-1",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp",
+      "seed": 20261023,
+      "id": "test-parser-lineage_missing_ok-2",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp",
+      "seed": 20261023,
+      "id": "test-parser-lineage_missing_ok-3",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp",
+      "seed": 20261023,
+      "id": "test-parser-lineage_missing_ok-4",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp",
+      "seed": 20261023,
+      "id": "test-client-lineage_missing_ok-0",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp",
+      "seed": 20261023,
+      "id": "test-client-lineage_missing_ok-1",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp",
+      "seed": 20261023,
+      "id": "test-client-lineage_missing_ok-2",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp",
+      "seed": 20261023,
+      "id": "test-client-lineage_missing_ok-3",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp",
+      "seed": 20261023,
+      "id": "test-client-lineage_missing_ok-4",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "hybrid",
+      "seed": 20261023,
+      "id": "test-parser-lineage_missing_ok-0",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "hybrid",
+      "seed": 20261023,
+      "id": "test-parser-lineage_missing_ok-1",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "hybrid",
+      "seed": 20261023,
+      "id": "test-parser-lineage_missing_ok-2",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "hybrid",
+      "seed": 20261023,
+      "id": "test-parser-lineage_missing_ok-3",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "hybrid",
+      "seed": 20261023,
+      "id": "test-parser-lineage_missing_ok-4",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "hybrid",
+      "seed": 20261023,
+      "id": "test-client-lineage_missing_ok-0",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "hybrid",
+      "seed": 20261023,
+      "id": "test-client-lineage_missing_ok-1",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "hybrid",
+      "seed": 20261023,
+      "id": "test-client-lineage_missing_ok-2",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "hybrid",
+      "seed": 20261023,
+      "id": "test-client-lineage_missing_ok-3",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "hybrid",
+      "seed": 20261023,
+      "id": "test-client-lineage_missing_ok-4",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-parser-binding_ok-0",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-parser-binding_ok-1",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-parser-binding_ok-2",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-parser-binding_ok-3",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-parser-binding_ok-4",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-parser-dynamic_ok-0",
+      "family": "dynamic_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-parser-dynamic_ok-1",
+      "family": "dynamic_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-parser-dynamic_ok-2",
+      "family": "dynamic_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-parser-dynamic_ok-3",
+      "family": "dynamic_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-parser-dynamic_ok-4",
+      "family": "dynamic_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-parser-lineage_missing_ok-0",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-parser-lineage_missing_ok-1",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-parser-lineage_missing_ok-2",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-parser-lineage_missing_ok-3",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-parser-lineage_missing_ok-4",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-client-binding_ok-0",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-client-binding_ok-1",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-client-binding_ok-2",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-client-binding_ok-3",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-client-binding_ok-4",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-client-dynamic_ok-0",
+      "family": "dynamic_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-client-dynamic_ok-1",
+      "family": "dynamic_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-client-dynamic_ok-2",
+      "family": "dynamic_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-client-dynamic_ok-3",
+      "family": "dynamic_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-client-dynamic_ok-4",
+      "family": "dynamic_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-client-lineage_missing_ok-0",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-client-lineage_missing_ok-1",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-client-lineage_missing_ok-2",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-client-lineage_missing_ok-3",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261023,
+      "id": "test-client-lineage_missing_ok-4",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261023,
+      "id": "test-parser-lineage_missing_ok-0",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261023,
+      "id": "test-parser-lineage_missing_ok-1",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261023,
+      "id": "test-parser-lineage_missing_ok-2",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261023,
+      "id": "test-parser-lineage_missing_ok-3",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261023,
+      "id": "test-parser-lineage_missing_ok-4",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261023,
+      "id": "test-client-lineage_missing_ok-0",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261023,
+      "id": "test-client-lineage_missing_ok-1",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261023,
+      "id": "test-client-lineage_missing_ok-2",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261023,
+      "id": "test-client-lineage_missing_ok-3",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261023,
+      "id": "test-client-lineage_missing_ok-4",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "logistic",
+      "seed": 20261024,
+      "id": "test-parser-lineage_missing_ok-0",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "logistic",
+      "seed": 20261024,
+      "id": "test-parser-lineage_missing_ok-1",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "logistic",
+      "seed": 20261024,
+      "id": "test-parser-lineage_missing_ok-2",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "logistic",
+      "seed": 20261024,
+      "id": "test-parser-lineage_missing_ok-3",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "logistic",
+      "seed": 20261024,
+      "id": "test-parser-lineage_missing_ok-4",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "logistic",
+      "seed": 20261024,
+      "id": "test-client-lineage_missing_ok-0",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "logistic",
+      "seed": 20261024,
+      "id": "test-client-lineage_missing_ok-1",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "logistic",
+      "seed": 20261024,
+      "id": "test-client-lineage_missing_ok-2",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "logistic",
+      "seed": 20261024,
+      "id": "test-client-lineage_missing_ok-3",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "logistic",
+      "seed": 20261024,
+      "id": "test-client-lineage_missing_ok-4",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp",
+      "seed": 20261024,
+      "id": "test-parser-lineage_missing_ok-0",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp",
+      "seed": 20261024,
+      "id": "test-parser-lineage_missing_ok-1",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp",
+      "seed": 20261024,
+      "id": "test-parser-lineage_missing_ok-2",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp",
+      "seed": 20261024,
+      "id": "test-parser-lineage_missing_ok-3",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp",
+      "seed": 20261024,
+      "id": "test-parser-lineage_missing_ok-4",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp",
+      "seed": 20261024,
+      "id": "test-client-lineage_missing_ok-0",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp",
+      "seed": 20261024,
+      "id": "test-client-lineage_missing_ok-1",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp",
+      "seed": 20261024,
+      "id": "test-client-lineage_missing_ok-2",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp",
+      "seed": 20261024,
+      "id": "test-client-lineage_missing_ok-3",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp",
+      "seed": 20261024,
+      "id": "test-client-lineage_missing_ok-4",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "hybrid",
+      "seed": 20261024,
+      "id": "test-parser-lineage_missing_ok-0",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "hybrid",
+      "seed": 20261024,
+      "id": "test-parser-lineage_missing_ok-1",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "hybrid",
+      "seed": 20261024,
+      "id": "test-parser-lineage_missing_ok-2",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "hybrid",
+      "seed": 20261024,
+      "id": "test-parser-lineage_missing_ok-3",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "hybrid",
+      "seed": 20261024,
+      "id": "test-parser-lineage_missing_ok-4",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "hybrid",
+      "seed": 20261024,
+      "id": "test-client-lineage_missing_ok-0",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "hybrid",
+      "seed": 20261024,
+      "id": "test-client-lineage_missing_ok-1",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "hybrid",
+      "seed": 20261024,
+      "id": "test-client-lineage_missing_ok-2",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "hybrid",
+      "seed": 20261024,
+      "id": "test-client-lineage_missing_ok-3",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "hybrid",
+      "seed": 20261024,
+      "id": "test-client-lineage_missing_ok-4",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-parser-binding_ok-0",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-parser-binding_ok-1",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-parser-binding_ok-2",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-parser-binding_ok-3",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-parser-binding_ok-4",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-parser-forward_ok-0",
+      "family": "forward_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-parser-forward_ok-1",
+      "family": "forward_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-parser-forward_ok-2",
+      "family": "forward_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-parser-forward_ok-3",
+      "family": "forward_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-parser-forward_ok-4",
+      "family": "forward_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-parser-lineage_missing_ok-0",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-parser-lineage_missing_ok-1",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-parser-lineage_missing_ok-2",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-parser-lineage_missing_ok-3",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-parser-lineage_missing_ok-4",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-client-binding_ok-0",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-client-binding_ok-1",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-client-binding_ok-2",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-client-binding_ok-3",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-client-binding_ok-4",
+      "family": "binding_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-client-forward_ok-0",
+      "family": "forward_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-client-forward_ok-1",
+      "family": "forward_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-client-forward_ok-2",
+      "family": "forward_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-client-forward_ok-3",
+      "family": "forward_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-client-forward_ok-4",
+      "family": "forward_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-client-lineage_missing_ok-0",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-client-lineage_missing_ok-1",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-client-lineage_missing_ok-2",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-client-lineage_missing_ok-3",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_signature",
+      "seed": 20261024,
+      "id": "test-client-lineage_missing_ok-4",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261024,
+      "id": "test-parser-lineage_missing_ok-0",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261024,
+      "id": "test-parser-lineage_missing_ok-1",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261024,
+      "id": "test-parser-lineage_missing_ok-2",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261024,
+      "id": "test-parser-lineage_missing_ok-3",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261024,
+      "id": "test-parser-lineage_missing_ok-4",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261024,
+      "id": "test-client-lineage_missing_ok-0",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261024,
+      "id": "test-client-lineage_missing_ok-1",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261024,
+      "id": "test-client-lineage_missing_ok-2",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261024,
+      "id": "test-client-lineage_missing_ok-3",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    },
+    {
+      "method": "mlp_no_lineage",
+      "seed": 20261024,
+      "id": "test-client-lineage_missing_ok-4",
+      "family": "lineage_missing_ok",
+      "prediction": "incompatible"
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "study": "CONTROLLED SYNTHETIC RETRIEVAL EXPERIMENT",
+  "command": "python -m experiments.conference.ml_extension.compatibility_retrieval.run",
+  "policy": "Identical frozen pools. JANUS/static and ML receive exposed target source, historical call, lineage evidence, and BM25. ML uses derived AST/signature/lineage features plus BM25; no labels, JANUS outcome, hidden target, or reference specification is an inference feature. Static removes only JANUS-incompatible candidates; abstentions remain.",
+  "splits": {
+    "train": {
+      "candidates": 165,
+      "queries": 15,
+      "templates": [
+        "catalog",
+        "ledger",
+        "worker"
+      ]
+    },
+    "validation": {
+      "candidates": 110,
+      "queries": 10,
+      "templates": [
+        "archive",
+        "router"
+      ]
+    },
+    "test": {
+      "candidates": 110,
+      "queries": 10,
+      "templates": [
+        "client",
+        "parser"
+      ]
+    }
+  },
+  "seeds": [
+    20261022,
+    20261023,
+    20261024
+  ],
+  "methods": {
+    "bm25": {
+      "retrieval": {
+        "queries": 10,
+        "K": 3,
+        "compatible_recall_at_k": 1.0,
+        "incompatible_at_k": 0.6666666666666666,
+        "MRR_compatible": 0.6,
+        "nDCG_at_k": 0.33072127397724355,
+        "compatible_query_hits": 10,
+        "incompatible_slots": 20,
+        "retrieved_slots": 30
+      }
+    },
+    "bm25_static_janus": {
+      "retrieval": {
+        "queries": 10,
+        "K": 3,
+        "compatible_recall_at_k": 1.0,
+        "incompatible_at_k": 0.4666666666666667,
+        "MRR_compatible": 0.8,
+        "nDCG_at_k": 0.5530721273977244,
+        "compatible_query_hits": 10,
+        "incompatible_slots": 14,
+        "retrieved_slots": 30
+      },
+      "risk_coverage": {
+        "resolved_N": 70,
+        "N": 110
+      }
+    },
+    "logistic_fusion": {
+      "per_seed": {
+        "20261022": {
+          "retrieval": {
+            "queries": 10,
+            "K": 3,
+            "compatible_recall_at_k": 1.0,
+            "incompatible_at_k": 0.0,
+            "MRR_compatible": 1.0,
+            "nDCG_at_k": 1.0,
+            "compatible_query_hits": 10,
+            "incompatible_slots": 0,
+            "retrieved_slots": 30
+          },
+          "classification": {
+            "TP": 60,
+            "FP": 4,
+            "TN": 46,
+            "FN": 0,
+            "f1_incompatible": 0.967741935483871
+          }
+        },
+        "20261023": {
+          "retrieval": {
+            "queries": 10,
+            "K": 3,
+            "compatible_recall_at_k": 1.0,
+            "incompatible_at_k": 0.0,
+            "MRR_compatible": 1.0,
+            "nDCG_at_k": 1.0,
+            "compatible_query_hits": 10,
+            "incompatible_slots": 0,
+            "retrieved_slots": 30
+          },
+          "classification": {
+            "TP": 60,
+            "FP": 4,
+            "TN": 46,
+            "FN": 0,
+            "f1_incompatible": 0.967741935483871
+          }
+        },
+        "20261024": {
+          "retrieval": {
+            "queries": 10,
+            "K": 3,
+            "compatible_recall_at_k": 1.0,
+            "incompatible_at_k": 0.0,
+            "MRR_compatible": 1.0,
+            "nDCG_at_k": 1.0,
+            "compatible_query_hits": 10,
+            "incompatible_slots": 0,
+            "retrieved_slots": 30
+          },
+          "classification": {
+            "TP": 60,
+            "FP": 4,
+            "TN": 46,
+            "FN": 0,
+            "f1_incompatible": 0.967741935483871
+          }
+        }
+      },
+      "mean": {
+        "compatible_recall_at_k": 1.0,
+        "incompatible_at_k": 0.0,
+        "MRR_compatible": 1.0,
+        "nDCG_at_k": 1.0
+      }
+    },
+    "neural_fusion": {
+      "per_seed": {
+        "20261022": {
+          "retrieval": {
+            "queries": 10,
+            "K": 3,
+            "compatible_recall_at_k": 1.0,
+            "incompatible_at_k": 0.0,
+            "MRR_compatible": 1.0,
+            "nDCG_at_k": 1.0,
+            "compatible_query_hits": 10,
+            "incompatible_slots": 0,
+            "retrieved_slots": 30
+          },
+          "classification": {
+            "TP": 60,
+            "FP": 10,
+            "TN": 40,
+            "FN": 0,
+            "f1_incompatible": 0.923076923076923
+          }
+        },
+        "20261023": {
+          "retrieval": {
+            "queries": 10,
+            "K": 3,
+            "compatible_recall_at_k": 1.0,
+            "incompatible_at_k": 0.0,
+            "MRR_compatible": 1.0,
+            "nDCG_at_k": 1.0,
+            "compatible_query_hits": 10,
+            "incompatible_slots": 0,
+            "retrieved_slots": 30
+          },
+          "classification": {
+            "TP": 50,
+            "FP": 0,
+            "TN": 50,
+            "FN": 10,
+            "f1_incompatible": 0.9090909090909091
+          }
+        },
+        "20261024": {
+          "retrieval": {
+            "queries": 10,
+            "K": 3,
+            "compatible_recall_at_k": 1.0,
+            "incompatible_at_k": 0.0,
+            "MRR_compatible": 1.0,
+            "nDCG_at_k": 1.0,
+            "compatible_query_hits": 10,
+            "incompatible_slots": 0,
+            "retrieved_slots": 30
+          },
+          "classification": {
+            "TP": 50,
+            "FP": 0,
+            "TN": 50,
+            "FN": 10,
+            "f1_incompatible": 0.9090909090909091
+          }
+        }
+      },
+      "mean": {
+        "compatible_recall_at_k": 1.0,
+        "incompatible_at_k": 0.0,
+        "MRR_compatible": 1.0,
+        "nDCG_at_k": 1.0
+      }
+    },
+    "neural_no_structural": {
+      "per_seed": {
+        "20261022": {
+          "retrieval": {
+            "queries": 10,
+            "K": 3,
+            "compatible_recall_at_k": 1.0,
+            "incompatible_at_k": 0.6666666666666666,
+            "MRR_compatible": 0.6,
+            "nDCG_at_k": 0.33072127397724355,
+            "compatible_query_hits": 10,
+            "incompatible_slots": 20,
+            "retrieved_slots": 30
+          },
+          "classification": {
+            "TP": 60,
+            "FP": 50,
+            "TN": 0,
+            "FN": 0,
+            "f1_incompatible": 0.7058823529411764
+          }
+        },
+        "20261023": {
+          "retrieval": {
+            "queries": 10,
+            "K": 3,
+            "compatible_recall_at_k": 1.0,
+            "incompatible_at_k": 0.4,
+            "MRR_compatible": 0.8,
+            "nDCG_at_k": 0.6,
+            "compatible_query_hits": 10,
+            "incompatible_slots": 12,
+            "retrieved_slots": 30
+          },
+          "classification": {
+            "TP": 60,
+            "FP": 50,
+            "TN": 0,
+            "FN": 0,
+            "f1_incompatible": 0.7058823529411764
+          }
+        },
+        "20261024": {
+          "retrieval": {
+            "queries": 10,
+            "K": 3,
+            "compatible_recall_at_k": 1.0,
+            "incompatible_at_k": 0.6666666666666666,
+            "MRR_compatible": 0.6,
+            "nDCG_at_k": 0.33072127397724355,
+            "compatible_query_hits": 10,
+            "incompatible_slots": 20,
+            "retrieved_slots": 30
+          },
+          "classification": {
+            "TP": 60,
+            "FP": 50,
+            "TN": 0,
+            "FN": 0,
+            "f1_incompatible": 0.7058823529411764
+          }
+        }
+      },
+      "mean": {
+        "compatible_recall_at_k": 1.0,
+        "incompatible_at_k": 0.5777777777777778,
+        "MRR_compatible": 0.6666666666666666,
+        "nDCG_at_k": 0.4204808493181624
+      }
+    }
+  }
+}

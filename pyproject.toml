@@ -7,7 +7,7 @@ name = "janus-code-rag"
 version = "0.1.0"
 description = "Compatibility-aware Code RAG under software evolution."
 requires-python = ">=3.10"
-dependencies = []
+dependencies = ["torch>=2.0"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

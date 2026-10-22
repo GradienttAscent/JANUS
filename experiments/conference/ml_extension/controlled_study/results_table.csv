@@ -1,0 +1,8 @@
+method,binary_N,ambiguous_N,precision_incompatible,recall_incompatible,f1_incompatible,TP,FP,TN,FN,incompatible_at_1,MRR_compatible
+logistic_bce,72,12,1.0,1.0,1.0,36,0,36,0,1.0,0.20000000000000004
+two_branch_joint,72,12,1.0,1.0,1.0,36,0,36,0,1.0,0.20000000000000004
+two_branch_no_structural,72,12,0.5,0.6388888888888888,0.5609756097560975,23,23,13,13,0.25,0.3333333333333333
+two_branch_no_retrieval,72,12,1.0,1.0,1.0,36,0,36,0,1.0,0.20000000000000004
+two_branch_bce_only,72,12,1.0,1.0,1.0,36,0,36,0,1.0,0.20000000000000004
+bm25_raw,,,,,,,,,,0.08333333333333333,0.8472222222222222
+static_signature_binding,72,12,1.0,1.0,1.0,36,0,36,0,1.0,0.20000000000000004

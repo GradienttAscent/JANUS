@@ -1,0 +1,4 @@
+[
+  {"synthetic": true, "split_group": "synthetic-event-5", "historical_definition": "def send(value): pass", "target_definition": "def send(value, retries=0): pass", "historical_usage": "send(1)", "structural_event_type": "RE_EXPORT", "api_changed": true, "lineage_evidence": true, "compatibility_label": "compatible"},
+  {"synthetic": true, "split_group": "synthetic-event-6", "historical_definition": "def send(value): pass", "target_definition": "def send(value, retry): pass", "historical_usage": "send(1)", "structural_event_type": "OTHER", "api_changed": true, "lineage_evidence": false, "compatibility_label": "incompatible"}
+]

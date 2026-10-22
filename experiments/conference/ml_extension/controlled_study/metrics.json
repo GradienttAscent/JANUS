@@ -1,0 +1,200 @@
+{
+  "study": "CONTROLLED SYNTHETIC EXPERIMENT",
+  "seed": 20261022,
+  "hyperparameters": {
+    "optimizer": "AdamW",
+    "learning_rate": 0.01,
+    "weight_decay": 0.0001,
+    "classification_loss": "BCEWithLogitsLoss",
+    "pairwise_loss": "within-query hinge margin 0.25",
+    "joint_weight": 0.5,
+    "max_epochs": 200,
+    "early_stopping_patience": 25
+  },
+  "splits": {
+    "train": {
+      "rows": 252,
+      "binary_rows": 216,
+      "ambiguous_rows": 36,
+      "templates": [
+        "process",
+        "dispatch",
+        "normalize"
+      ]
+    },
+    "validation": {
+      "rows": 84,
+      "binary_rows": 72,
+      "ambiguous_rows": 12,
+      "templates": [
+        "assemble"
+      ]
+    },
+    "test": {
+      "rows": 84,
+      "binary_rows": 72,
+      "ambiguous_rows": 12,
+      "templates": [
+        "resolve"
+      ]
+    }
+  },
+  "models": {
+    "logistic_bce": {
+      "classification": {
+        "binary_N": 72,
+        "ambiguous_N": 12,
+        "confusion_matrix": {
+          "TP": 36,
+          "FP": 0,
+          "TN": 36,
+          "FN": 0
+        },
+        "precision_incompatible": 1.0,
+        "recall_incompatible": 1.0,
+        "f1_incompatible": 1.0
+      },
+      "retrieval": {
+        "queries": 12,
+        "incompatible_at_1": 1.0,
+        "MRR_compatible": 0.20000000000000004
+      },
+      "uses_structural_features": true,
+      "uses_retrieval_features": true,
+      "uses_pairwise_loss": false
+    },
+    "two_branch_joint": {
+      "classification": {
+        "binary_N": 72,
+        "ambiguous_N": 12,
+        "confusion_matrix": {
+          "TP": 36,
+          "FP": 0,
+          "TN": 36,
+          "FN": 0
+        },
+        "precision_incompatible": 1.0,
+        "recall_incompatible": 1.0,
+        "f1_incompatible": 1.0
+      },
+      "retrieval": {
+        "queries": 12,
+        "incompatible_at_1": 1.0,
+        "MRR_compatible": 0.20000000000000004
+      },
+      "uses_structural_features": true,
+      "uses_retrieval_features": true,
+      "uses_pairwise_loss": true
+    },
+    "two_branch_no_structural": {
+      "classification": {
+        "binary_N": 72,
+        "ambiguous_N": 12,
+        "confusion_matrix": {
+          "TP": 23,
+          "FP": 23,
+          "TN": 13,
+          "FN": 13
+        },
+        "precision_incompatible": 0.5,
+        "recall_incompatible": 0.6388888888888888,
+        "f1_incompatible": 0.5609756097560975
+      },
+      "retrieval": {
+        "queries": 12,
+        "incompatible_at_1": 0.25,
+        "MRR_compatible": 0.3333333333333333
+      },
+      "uses_structural_features": false,
+      "uses_retrieval_features": true,
+      "uses_pairwise_loss": true
+    },
+    "two_branch_no_retrieval": {
+      "classification": {
+        "binary_N": 72,
+        "ambiguous_N": 12,
+        "confusion_matrix": {
+          "TP": 36,
+          "FP": 0,
+          "TN": 36,
+          "FN": 0
+        },
+        "precision_incompatible": 1.0,
+        "recall_incompatible": 1.0,
+        "f1_incompatible": 1.0
+      },
+      "retrieval": {
+        "queries": 12,
+        "incompatible_at_1": 1.0,
+        "MRR_compatible": 0.20000000000000004
+      },
+      "uses_structural_features": true,
+      "uses_retrieval_features": false,
+      "uses_pairwise_loss": true
+    },
+    "two_branch_bce_only": {
+      "classification": {
+        "binary_N": 72,
+        "ambiguous_N": 12,
+        "confusion_matrix": {
+          "TP": 36,
+          "FP": 0,
+          "TN": 36,
+          "FN": 0
+        },
+        "precision_incompatible": 1.0,
+        "recall_incompatible": 1.0,
+        "f1_incompatible": 1.0
+      },
+      "retrieval": {
+        "queries": 12,
+        "incompatible_at_1": 1.0,
+        "MRR_compatible": 0.20000000000000004
+      },
+      "uses_structural_features": true,
+      "uses_retrieval_features": true,
+      "uses_pairwise_loss": false
+    }
+  },
+  "baselines": {
+    "bm25_raw": {
+      "retrieval": {
+        "queries": 12,
+        "incompatible_at_1": 0.08333333333333333,
+        "MRR_compatible": 0.8472222222222222
+      }
+    },
+    "static_signature_binding": {
+      "classification": {
+        "binary_N": 72,
+        "ambiguous_N": 12,
+        "confusion_matrix": {
+          "TP": 36,
+          "FP": 0,
+          "TN": 36,
+          "FN": 0
+        },
+        "precision_incompatible": 1.0,
+        "recall_incompatible": 1.0,
+        "f1_incompatible": 1.0
+      },
+      "retrieval": {
+        "queries": 12,
+        "incompatible_at_1": 1.0,
+        "MRR_compatible": 0.20000000000000004
+      },
+      "abstention": {
+        "abstained_N": 12,
+        "scored_N": 72
+      }
+    }
+  },
+  "integrity": {
+    "duplicate_ids": false,
+    "template_overlap": false,
+    "ambiguous_excluded_from_loss": true,
+    "pairwise_pairs_same_query_only": true,
+    "feature_inputs_exclude_labels_and_predictions": true,
+    "baseline_candidate_sets_identical": true
+  }
+}
