@@ -6,7 +6,7 @@ import subprocess
 from pathlib import Path
 
 from janus.evolution.git_miner import GitRepository
-from janus.structural.git_lineage import mine_structural_edges
+from janus.structural.git_lineage import mine_structural_edges, select_lineage_candidate
 
 
 def _git(path: Path, *args: str) -> None:
@@ -81,3 +81,65 @@ def test_same_path_wrapper_is_resolved_by_static_before_lineage(tmp_path: Path):
     wrapper = next(case for case in cases if case["structural_event_type"] == "WRAPPER")
     assert wrapper["static_only_outcome"] == "compatible"
     assert wrapper["janus_lineage_outcome"] == "compatible"
+
+
+def _candidate(event_type: str, target_symbol: str, target_source: str) -> dict:
+    return {
+        "structural_event_type": event_type,
+        "old_path": "old.py",
+        "old_symbol": "f",
+        "target_path": "new.py",
+        "target_symbol": target_symbol,
+        "git_evidence": {"target_source": target_source},
+    }
+
+
+def test_candidate_selection_prefers_the_source_defined_public_wrapper_identity():
+    public = _candidate("MOVE", "f", "def g(x):\n    return x\n\ndef f(x):\n    return g(x)\n")
+    delegated = _candidate("WRAPPER", "g", public["git_evidence"]["target_source"])
+
+    selected, trace = select_lineage_candidate([public, delegated])
+
+    assert selected is public
+    assert trace == {
+        "candidate_count": 2,
+        "candidates": ["MOVE:new.py#f", "WRAPPER:new.py#g"],
+        "selection": "source_defined_public_identity",
+    }
+
+
+def test_candidate_selection_abstains_for_competing_delegated_targets():
+    first = _candidate("WRAPPER", "g", "def g(x):\n    return x\n")
+    second = _candidate("WRAPPER", "h", "def h(x):\n    return x\n")
+
+    selected, trace = select_lineage_candidate([first, second])
+
+    assert selected is None
+    assert trace["selection"] == "unresolved"
+
+
+def test_candidate_selection_accepts_a_sole_alias_target():
+    alias = _candidate("ALIAS", "g", "def g(x):\n    return x\n\nf = g\n")
+
+    selected, trace = select_lineage_candidate([alias])
+
+    assert selected is alias
+    assert trace["selection"] == "sole_source_backed_candidate"
+
+
+def test_candidate_selection_accepts_a_sole_reexport_target():
+    reexport = _candidate("RE_EXPORT", "f", "def f(x):\n    return x\n")
+
+    selected, trace = select_lineage_candidate([reexport])
+
+    assert selected is reexport
+    assert trace["selection"] == "source_defined_public_identity"
+
+
+def test_candidate_selection_rejects_a_deleted_symbol():
+    deleted = _candidate("AMBIGUOUS", "", "def g(x):\n    return x\n")
+
+    selected, trace = select_lineage_candidate([deleted])
+
+    assert selected is None
+    assert trace["selection"] == "unresolved"

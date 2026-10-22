@@ -1,5 +1,7 @@
 # E3: Competitive Lineage Baselines — Methodology & Empirical Results
 
+> **Status: invalidated pending rerun.** The committed frozen outputs predate removal of cache-miss fallbacks that could read embedded benchmark target evidence. Do not report their numbers until a cache-backed rerun is committed.
+
 **Author:** Jyothika Pratheep
 **Sprint Track:** E3 Competitive Lineage Baselines
 **Branch:** `research/e3-baselines`

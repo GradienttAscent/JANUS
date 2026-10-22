@@ -1,42 +1,21 @@
-"""
-Blinded Packet Generator.
-Exports historical usage and Git evidence into blinded packets without JANUS prediction fields.
-"""
+"""Generate opaque-name annotation packets without prediction-bearing fields."""
 import json
 from pathlib import Path
 
-def generate_packets(input_path: str, output_dir: str):
-    in_p = Path(input_path)
-    if not in_p.exists():
-        in_p = Path("experiments/conference/e4_hardcases/selected_cases.json")
-        if not in_p.exists():
-            in_p = Path("benchmark/controlled/structural_cases.json")
+from experiments.conference.e4_hardcases.workflow import blinded_record, load_selection, packet_has_forbidden_keys
 
-    with open(in_p, "r", encoding="utf-8") as f:
-        cases = json.load(f)
-
+def generate_packets(input_path: str, output_dir: str) -> int:
+    cases = load_selection(Path(input_path))
     out_path = Path(output_dir)
     out_path.mkdir(parents=True, exist_ok=True)
-
-    for case in cases:
-        # Strip any predicted labels or verdicts to preserve blinding
-        blinded_record = {
-            "case_id": case.get("id") or case.get("case_id"),
-            "repository": case.get("repository"),
-            "old_commit": case.get("old_commit") or case.get("historical_commit"),
-            "target_commit": case.get("target_commit"),
-            "historical_snippet": case.get("historical_snippet"),
-            "target_symbol": case.get("target_symbol"),
-            "lineage_evidence": case.get("lineage_evidence", {}),
-            "description": case.get("description", "")
-        }
-        
-        packet_file = out_path / f"packet_{blinded_record['case_id']}.json"
-        with open(packet_file, "w", encoding="utf-8") as pf:
-            json.dump(blinded_record, pf, indent=2)
-
-    print(f"Generated {len(cases)} blinded annotation packets in {output_dir}.")
+    for number, case in enumerate(cases, start=1):
+        record = blinded_record(case)
+        if packet_has_forbidden_keys(record):
+            raise ValueError("attempted to write an outcome-bearing packet field")
+        (out_path / f"case_{number:03d}.json").write_text(json.dumps(record, indent=2) + "\n", encoding="utf-8")
+    return len(cases)
 
 if __name__ == "__main__":
-    generate_packets("experiments/conference/e4_hardcases/selected_cases.json", 
-                     "experiments/conference/e4_hardcases/annotation_packets")
+    count = generate_packets("experiments/conference/e4_hardcases/selected_cases.json",
+                             "experiments/conference/e4_hardcases/blinded_packets")
+    print(f"Generated {count} blinded packets.")

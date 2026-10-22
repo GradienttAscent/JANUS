@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-68962c6ff8c7af812dab",
+  "repository": "jinja",
+  "historical": {
+    "sha": "42d4a4e38083e40a57d2b0d806ab69bdfc77e400",
+    "path": "src/jinja2/nodes.py",
+    "symbol": "args_as_const"
+  },
+  "target": {
+    "sha": "eac9acb7aeabf6f3e0ed4cb876e200e5e72d0d0e",
+    "path": "src/jinja/nodes.py",
+    "symbol": "args_as_const"
+  },
+  "event_type": "MOVE",
+  "historical_usage": {
+    "path": "src/jinja2/nodes.py",
+    "line": 683,
+    "snippet": "args_as_const(self, eval_ctx)",
+    "callee": "args_as_const"
+  },
+  "git_evidence": {
+    "evidence_source": "git_rename",
+    "provenance": "R100",
+    "historical_commit": "42d4a4e38083e40a57d2b0d806ab69bdfc77e400",
+    "target_commit": "eac9acb7aeabf6f3e0ed4cb876e200e5e72d0d0e",
+    "old_path": "src/jinja2/nodes.py",
+    "target_path": "src/jinja/nodes.py"
+  }
+}

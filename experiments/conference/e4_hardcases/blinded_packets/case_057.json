@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-d31fc5085e46ed2d94bd",
+  "repository": "dateutil",
+  "historical": {
+    "sha": "e22b413edd48235fe5dbf4e979fe7f5602f64991",
+    "path": "dateutil/tz.py",
+    "symbol": "tzstr"
+  },
+  "target": {
+    "sha": "aac0a119fbd247316157a0362c1d4eff21431bc3",
+    "path": "dateutil/tz/tz.py",
+    "symbol": "tzstr"
+  },
+  "event_type": "MOVE",
+  "historical_usage": {
+    "path": "dateutil/tz.py",
+    "line": 961,
+    "snippet": "tzstr(name)",
+    "callee": "tzstr"
+  },
+  "git_evidence": {
+    "evidence_source": "git_rename",
+    "provenance": "R099",
+    "historical_commit": "e22b413edd48235fe5dbf4e979fe7f5602f64991",
+    "target_commit": "aac0a119fbd247316157a0362c1d4eff21431bc3",
+    "old_path": "dateutil/tz.py",
+    "target_path": "dateutil/tz/tz.py"
+  }
+}

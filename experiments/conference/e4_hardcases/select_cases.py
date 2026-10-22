@@ -1,32 +1,23 @@
-"""
-Deterministic Case Selection Engine.
-Selects stratified sample across event types and repositories without prediction leakage.
-"""
-import json
+"""Create the prediction-blind E4 selection from frozen structural cases."""
+
 import argparse
-import random
+import json
 from pathlib import Path
 
-def select_cases(input_path: str, output_path: str, seed: int = 42, count: int = 70):
-    random.seed(seed)
-    
-    # Fallback pathing logic
-    in_p = Path(input_path)
-    if not in_p.exists():
-        in_p = Path("benchmark/controlled/structural_cases.json")
+from experiments.conference.e4_hardcases.workflow import build_selection_document
 
-    with open(in_p, "r", encoding="utf-8") as f:
-        cases = json.load(f)
 
-    # Ensure deterministic shuffle
-    random.shuffle(cases)
-    selected = cases[:count]
-
-    Path(output_path).parent.mkdir(parents=True, exist_ok=True)
-    with open(output_path, "w", encoding="utf-8") as f:
-        json.dump(selected, f, indent=2)
-        
-    print(f"Selected {len(selected)} cases deterministically with seed {seed}.")
+def select_cases(input_path: str, output_path: str, seed: int = 42, count: int = 70) -> dict:
+    source = Path(input_path)
+    data = json.loads(source.read_text(encoding="utf-8"))
+    cases = data.get("cases") if isinstance(data, dict) else data
+    if not isinstance(cases, list):
+        raise ValueError("input must be a list or an object containing a cases list")
+    document = build_selection_document(cases, source, seed=seed, count=count)
+    destination = Path(output_path)
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    destination.write_text(json.dumps(document, indent=2) + "\n", encoding="utf-8")
+    return document
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
@@ -36,4 +27,5 @@ if __name__ == "__main__":
     parser.add_argument("--count", type=int, default=70)
     args = parser.parse_args()
     
-    select_cases(args.input, args.output, args.seed, args.count)
+    result = select_cases(args.input, args.output, args.seed, args.count)
+    print(f"Selected {result['metadata']['selected_count']} unannotated cases with seed {args.seed}.")

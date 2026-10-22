@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-271ca28c55cfe9de06ce",
+  "repository": "jinja",
+  "historical": {
+    "sha": "4a59ac9514d2ec3cfd8a38780ce81a250e31b692",
+    "path": "src/jinja/exceptions.py",
+    "symbol": "TemplateNotFound"
+  },
+  "target": {
+    "sha": "86f1432cf8dc7d81cf792e8e3f7ef6394e2231cf",
+    "path": "src/jinja2/exceptions.py",
+    "symbol": "TemplateNotFound"
+  },
+  "event_type": "MOVE",
+  "historical_usage": {
+    "path": "src/jinja/loaders.py",
+    "line": 95,
+    "snippet": "TemplateNotFound(template)",
+    "callee": "TemplateNotFound"
+  },
+  "git_evidence": {
+    "evidence_source": "git_rename",
+    "provenance": "R100",
+    "historical_commit": "4a59ac9514d2ec3cfd8a38780ce81a250e31b692",
+    "target_commit": "86f1432cf8dc7d81cf792e8e3f7ef6394e2231cf",
+    "old_path": "src/jinja/exceptions.py",
+    "target_path": "src/jinja2/exceptions.py"
+  }
+}

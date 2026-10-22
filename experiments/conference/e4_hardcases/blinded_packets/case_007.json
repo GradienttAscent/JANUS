@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-32f106dc4803a40f0529",
+  "repository": "itsdangerous",
+  "historical": {
+    "sha": "75bbbda0c7df241636a9157cf08ad850e0ffe020",
+    "path": "itsdangerous.py",
+    "symbol": "BadHeader"
+  },
+  "target": {
+    "sha": "d4950c0913f7f5695b5af299c55ba40a79195b98",
+    "path": "src/itsdangerous/__init__.py",
+    "symbol": "BadHeader"
+  },
+  "event_type": "MOVE",
+  "historical_usage": {
+    "path": "itsdangerous.py",
+    "line": 732,
+    "snippet": "BadHeader('Header payload is not a JSON object',\n                header=header)",
+    "callee": "BadHeader"
+  },
+  "git_evidence": {
+    "evidence_source": "git_rename",
+    "provenance": "R100",
+    "historical_commit": "75bbbda0c7df241636a9157cf08ad850e0ffe020",
+    "target_commit": "d4950c0913f7f5695b5af299c55ba40a79195b98",
+    "old_path": "itsdangerous.py",
+    "target_path": "src/itsdangerous/__init__.py"
+  }
+}

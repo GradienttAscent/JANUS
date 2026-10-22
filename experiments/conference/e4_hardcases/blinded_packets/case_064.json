@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-e1f66507f33202b658a8",
+  "repository": "click",
+  "historical": {
+    "sha": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+    "path": "click/decorators.py",
+    "symbol": "group"
+  },
+  "target": {
+    "sha": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+    "path": "src/click/decorators.py",
+    "symbol": "group"
+  },
+  "event_type": "MOVE",
+  "historical_usage": {
+    "path": "click/core.py",
+    "line": 1280,
+    "snippet": "group(*args, **kwargs)",
+    "callee": "group"
+  },
+  "git_evidence": {
+    "evidence_source": "git_rename",
+    "provenance": "R100",
+    "historical_commit": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+    "target_commit": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+    "old_path": "click/decorators.py",
+    "target_path": "src/click/decorators.py"
+  }
+}

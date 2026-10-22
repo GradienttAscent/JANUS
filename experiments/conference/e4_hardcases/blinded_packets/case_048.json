@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-a4e7300a1adf7000beed",
+  "repository": "click",
+  "historical": {
+    "sha": "cb5c21ee379ff33318dc32cda5483ed516b918f2",
+    "path": "src/click/core.py",
+    "symbol": "batch"
+  },
+  "target": {
+    "sha": "3faede8b430ef88f36d3efa513f5e4065a3f3a7e",
+    "path": "src/click/core.py",
+    "symbol": "list"
+  },
+  "event_type": "WRAPPER",
+  "historical_usage": {
+    "path": "src/click/core.py",
+    "line": 2393,
+    "snippet": "batch(rv, self.nargs)",
+    "callee": "batch"
+  },
+  "git_evidence": {
+    "evidence_source": "target_forwarder",
+    "provenance": "list",
+    "historical_commit": "cb5c21ee379ff33318dc32cda5483ed516b918f2",
+    "target_commit": "3faede8b430ef88f36d3efa513f5e4065a3f3a7e",
+    "old_path": "src/click/core.py",
+    "target_path": "src/click/core.py"
+  }
+}

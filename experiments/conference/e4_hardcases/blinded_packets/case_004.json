@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-1b1bfeefbece4d721b6e",
+  "repository": "packaging",
+  "historical": {
+    "sha": "09026d3ede51145cb767d611933c420a433f7731",
+    "path": "packaging/tags.py",
+    "symbol": "_version_nodot"
+  },
+  "target": {
+    "sha": "df5f9dcbbfe797bbf23691c370348b18531ad7bd",
+    "path": "src/packaging/tags.py",
+    "symbol": "''.join"
+  },
+  "event_type": "WRAPPER",
+  "historical_usage": {
+    "path": "packaging/tags.py",
+    "line": 138,
+    "snippet": "_version_nodot(py_version[:2])",
+    "callee": "_version_nodot"
+  },
+  "git_evidence": {
+    "evidence_source": "target_forwarder",
+    "provenance": "''.join",
+    "historical_commit": "09026d3ede51145cb767d611933c420a433f7731",
+    "target_commit": "df5f9dcbbfe797bbf23691c370348b18531ad7bd",
+    "old_path": "packaging/tags.py",
+    "target_path": "src/packaging/tags.py"
+  }
+}

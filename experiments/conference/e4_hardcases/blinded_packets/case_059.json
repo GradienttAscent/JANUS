@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-d8a079a0e2bacf2af81e",
+  "repository": "packaging",
+  "historical": {
+    "sha": "09026d3ede51145cb767d611933c420a433f7731",
+    "path": "packaging/_parser.py",
+    "symbol": "parse_marker"
+  },
+  "target": {
+    "sha": "df5f9dcbbfe797bbf23691c370348b18531ad7bd",
+    "path": "src/packaging/_parser.py",
+    "symbol": "_parse_marker"
+  },
+  "event_type": "WRAPPER",
+  "historical_usage": {
+    "path": "packaging/markers.py",
+    "line": 192,
+    "snippet": "parse_marker(marker)",
+    "callee": "parse_marker"
+  },
+  "git_evidence": {
+    "evidence_source": "target_forwarder",
+    "provenance": "_parse_marker",
+    "historical_commit": "09026d3ede51145cb767d611933c420a433f7731",
+    "target_commit": "df5f9dcbbfe797bbf23691c370348b18531ad7bd",
+    "old_path": "packaging/_parser.py",
+    "target_path": "src/packaging/_parser.py"
+  }
+}

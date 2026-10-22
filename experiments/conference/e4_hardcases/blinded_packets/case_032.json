@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-72a7fbb5d9238e7d4fa9",
+  "repository": "packaging",
+  "historical": {
+    "sha": "09026d3ede51145cb767d611933c420a433f7731",
+    "path": "packaging/specifiers.py",
+    "symbol": "_coerce_version"
+  },
+  "target": {
+    "sha": "df5f9dcbbfe797bbf23691c370348b18531ad7bd",
+    "path": "src/packaging/specifiers.py",
+    "symbol": "_coerce_version"
+  },
+  "event_type": "MOVE",
+  "historical_usage": {
+    "path": "packaging/specifiers.py",
+    "line": 554,
+    "snippet": "_coerce_version(item)",
+    "callee": "_coerce_version"
+  },
+  "git_evidence": {
+    "evidence_source": "git_rename",
+    "provenance": "R100",
+    "historical_commit": "09026d3ede51145cb767d611933c420a433f7731",
+    "target_commit": "df5f9dcbbfe797bbf23691c370348b18531ad7bd",
+    "old_path": "packaging/specifiers.py",
+    "target_path": "src/packaging/specifiers.py"
+  }
+}

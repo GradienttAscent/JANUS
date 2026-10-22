@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-0a001701414157d035b5",
+  "repository": "jinja",
+  "historical": {
+    "sha": "8342180f3913daea28fcd6644a0ba4c69391b189",
+    "path": "jinja2/asyncsupport.py",
+    "symbol": "wrap_render_func"
+  },
+  "target": {
+    "sha": "e1e1e7d18b0badcd982b0bbde4ed1ee8d8c19eb3",
+    "path": "src/jinja2/asyncsupport.py",
+    "symbol": "wrap_render_func"
+  },
+  "event_type": "MOVE",
+  "historical_usage": {
+    "path": "jinja2/asyncsupport.py",
+    "line": 146,
+    "snippet": "wrap_render_func(Template.render)",
+    "callee": "wrap_render_func"
+  },
+  "git_evidence": {
+    "evidence_source": "git_rename",
+    "provenance": "R100",
+    "historical_commit": "8342180f3913daea28fcd6644a0ba4c69391b189",
+    "target_commit": "e1e1e7d18b0badcd982b0bbde4ed1ee8d8c19eb3",
+    "old_path": "jinja2/asyncsupport.py",
+    "target_path": "src/jinja2/asyncsupport.py"
+  }
+}

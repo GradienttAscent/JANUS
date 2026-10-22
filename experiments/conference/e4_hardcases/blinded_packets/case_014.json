@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-3d645a8c5ab2494b2487",
+  "repository": "urllib3",
+  "historical": {
+    "sha": "51f4c679e5e6f4e3121c21b768517e92a9deb87d",
+    "path": "src/urllib3/packages/ssl_match_hostname/_implementation.py",
+    "symbol": "match_hostname"
+  },
+  "target": {
+    "sha": "c321319a7804d7c8567b0beb43fddf6ade5a5200",
+    "path": "src/urllib3/util/ssl_match_hostname.py",
+    "symbol": "match_hostname"
+  },
+  "event_type": "MOVE",
+  "historical_usage": {
+    "path": "test/test_connection.py",
+    "line": 57,
+    "snippet": "match_hostname(cert, asserted_hostname)",
+    "callee": "match_hostname"
+  },
+  "git_evidence": {
+    "evidence_source": "git_rename",
+    "provenance": "R088",
+    "historical_commit": "51f4c679e5e6f4e3121c21b768517e92a9deb87d",
+    "target_commit": "c321319a7804d7c8567b0beb43fddf6ade5a5200",
+    "old_path": "src/urllib3/packages/ssl_match_hostname/_implementation.py",
+    "target_path": "src/urllib3/util/ssl_match_hostname.py"
+  }
+}

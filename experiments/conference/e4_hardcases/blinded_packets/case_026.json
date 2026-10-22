@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-5e2edd7bd62a38a29880",
+  "repository": "werkzeug",
+  "historical": {
+    "sha": "0f341ea8e5dfb00a6866cf4cbc798c126e063d84",
+    "path": "werkzeug/urls.py",
+    "symbol": "_fast_url_quote_plus"
+  },
+  "target": {
+    "sha": "adb0edd6bf25453f5239072682907c3053d4ef98",
+    "path": "src/werkzeug/urls.py",
+    "symbol": "_fast_quote_plus(string).replace"
+  },
+  "event_type": "WRAPPER",
+  "historical_usage": {
+    "path": "werkzeug/urls.py",
+    "line": 421,
+    "snippet": "_fast_url_quote_plus(value)",
+    "callee": "_fast_url_quote_plus"
+  },
+  "git_evidence": {
+    "evidence_source": "target_forwarder",
+    "provenance": "_fast_quote_plus(string).replace",
+    "historical_commit": "0f341ea8e5dfb00a6866cf4cbc798c126e063d84",
+    "target_commit": "adb0edd6bf25453f5239072682907c3053d4ef98",
+    "old_path": "werkzeug/urls.py",
+    "target_path": "src/werkzeug/urls.py"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-a0b511130d0a5f4a86fe",
+  "repository": "werkzeug",
+  "historical": {
+    "sha": "e5e0da4bbf8082521739222f0c48361a09ba497e",
+    "path": "werkzeug/testsuite/multipart/collect.py",
+    "symbol": "upload_file"
+  },
+  "target": {
+    "sha": "63d4085e28ec449ca172f971f1757d8b766b83de",
+    "path": "tests/multipart/test_collect.py",
+    "symbol": "Response"
+  },
+  "event_type": "WRAPPER",
+  "historical_usage": {
+    "path": "werkzeug/testsuite/multipart/collect.py",
+    "line": 52,
+    "snippet": "upload_file(request)",
+    "callee": "upload_file"
+  },
+  "git_evidence": {
+    "evidence_source": "target_forwarder",
+    "provenance": "Response",
+    "historical_commit": "e5e0da4bbf8082521739222f0c48361a09ba497e",
+    "target_commit": "63d4085e28ec449ca172f971f1757d8b766b83de",
+    "old_path": "werkzeug/testsuite/multipart/collect.py",
+    "target_path": "tests/multipart/test_collect.py"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-5cffd441b531091b433a",
+  "repository": "flask",
+  "historical": {
+    "sha": "09392e0348e22dcac63973dd25ac10afc90230dd",
+    "path": "flask/json/tag.py",
+    "symbol": "JSONTag"
+  },
+  "target": {
+    "sha": "ca278a8694f42e569a6d9f7d71c669465019bf06",
+    "path": "src/flask/json/tag.py",
+    "symbol": "JSONTag"
+  },
+  "event_type": "MOVE",
+  "historical_usage": {
+    "path": "tests/test_json_tag.py",
+    "line": 74,
+    "snippet": "JSONTag(None)",
+    "callee": "JSONTag"
+  },
+  "git_evidence": {
+    "evidence_source": "git_rename",
+    "provenance": "R100",
+    "historical_commit": "09392e0348e22dcac63973dd25ac10afc90230dd",
+    "target_commit": "ca278a8694f42e569a6d9f7d71c669465019bf06",
+    "old_path": "flask/json/tag.py",
+    "target_path": "src/flask/json/tag.py"
+  }
+}

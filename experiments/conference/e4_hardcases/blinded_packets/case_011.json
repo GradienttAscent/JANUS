@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-3a4c76a831691e11abf0",
+  "repository": "urllib3",
+  "historical": {
+    "sha": "9e83eb9ca61d787aa87af0192242de70595b7cdc",
+    "path": "urllib3/filepost.py",
+    "symbol": "iter_field_objects"
+  },
+  "target": {
+    "sha": "3ed13276437eab7ddd534a3fb0048db7d73ab6d1",
+    "path": "src/urllib3/filepost.py",
+    "symbol": "iter_field_objects"
+  },
+  "event_type": "MOVE",
+  "historical_usage": {
+    "path": "urllib3/filepost.py",
+    "line": 78,
+    "snippet": "iter_field_objects(fields)",
+    "callee": "iter_field_objects"
+  },
+  "git_evidence": {
+    "evidence_source": "git_rename",
+    "provenance": "R100",
+    "historical_commit": "9e83eb9ca61d787aa87af0192242de70595b7cdc",
+    "target_commit": "3ed13276437eab7ddd534a3fb0048db7d73ab6d1",
+    "old_path": "urllib3/filepost.py",
+    "target_path": "src/urllib3/filepost.py"
+  }
+}

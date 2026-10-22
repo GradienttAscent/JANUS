@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-b0732c37daa22fcf4734",
+  "repository": "requests",
+  "historical": {
+    "sha": "1832e33753d5bd865eb1f9b240d478566edc1908",
+    "path": "requests/packages/charade/hebrewprober.py",
+    "symbol": "HebrewProber"
+  },
+  "target": {
+    "sha": "0bfbacd8b15ddb6e0c3bc86eb81d969ff4bcc0ae",
+    "path": "requests/packages/chardet/hebrewprober.py",
+    "symbol": "HebrewProber"
+  },
+  "event_type": "MOVE",
+  "historical_usage": {
+    "path": "requests/packages/charade/sbcsgroupprober.py",
+    "line": 60,
+    "snippet": "HebrewProber()",
+    "callee": "HebrewProber"
+  },
+  "git_evidence": {
+    "evidence_source": "git_rename",
+    "provenance": "R097",
+    "historical_commit": "1832e33753d5bd865eb1f9b240d478566edc1908",
+    "target_commit": "0bfbacd8b15ddb6e0c3bc86eb81d969ff4bcc0ae",
+    "old_path": "requests/packages/charade/hebrewprober.py",
+    "target_path": "requests/packages/chardet/hebrewprober.py"
+  }
+}

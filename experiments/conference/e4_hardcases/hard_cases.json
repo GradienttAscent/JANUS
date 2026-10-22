@@ -5,8 +5,8 @@
     "historical_symbol": "click.core.Command.resultcallback",
     "target_symbol": "click.core.Command.result_callback",
     "challenge_category": "WRAPPER_CHAIN",
-    "status": "verified",
-    "description": "Multi-tier forwarding wrapper with deprecated keyword parameter translation."
+    "status": "unverified",
+    "description": "Unsupported stub: no pinned SHAs, paths, source evidence, or annotation packet."
   },
   {
     "hard_case_id": "hard_002_dynamic_reexport",
@@ -14,7 +14,7 @@
     "historical_symbol": "urllib3.util.parse_url",
     "target_symbol": "urllib3.util.url.parse_url",
     "challenge_category": "DYNAMIC_GETATTR_REEXPORT",
-    "status": "candidate",
-    "description": "Package re-export implemented via dynamic __getattr__ module hooks."
+    "status": "unverified",
+    "description": "Unsupported stub: no pinned SHAs, paths, source evidence, or annotation packet."
   }
 ]

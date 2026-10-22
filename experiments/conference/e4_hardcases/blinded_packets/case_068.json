@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-f0d501daa676685477a1",
+  "repository": "click",
+  "historical": {
+    "sha": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+    "path": "click/exceptions.py",
+    "symbol": "Exit"
+  },
+  "target": {
+    "sha": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+    "path": "src/click/exceptions.py",
+    "symbol": "Exit"
+  },
+  "event_type": "MOVE",
+  "historical_usage": {
+    "path": "click/core.py",
+    "line": 514,
+    "snippet": "Exit(code)",
+    "callee": "Exit"
+  },
+  "git_evidence": {
+    "evidence_source": "git_rename",
+    "provenance": "R100",
+    "historical_commit": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+    "target_commit": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+    "old_path": "click/exceptions.py",
+    "target_path": "src/click/exceptions.py"
+  }
+}

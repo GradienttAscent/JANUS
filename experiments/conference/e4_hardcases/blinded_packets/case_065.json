@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-e4b7f771221c71d088fd",
+  "repository": "werkzeug",
+  "historical": {
+    "sha": "0f341ea8e5dfb00a6866cf4cbc798c126e063d84",
+    "path": "werkzeug/middleware/lint.py",
+    "symbol": "GuardedWrite"
+  },
+  "target": {
+    "sha": "adb0edd6bf25453f5239072682907c3053d4ef98",
+    "path": "src/werkzeug/middleware/lint.py",
+    "symbol": "GuardedWrite"
+  },
+  "event_type": "MOVE",
+  "historical_usage": {
+    "path": "werkzeug/middleware/lint.py",
+    "line": 398,
+    "snippet": "GuardedWrite(start_response(status, headers, exc_info), chunks)",
+    "callee": "GuardedWrite"
+  },
+  "git_evidence": {
+    "evidence_source": "git_rename",
+    "provenance": "R100",
+    "historical_commit": "0f341ea8e5dfb00a6866cf4cbc798c126e063d84",
+    "target_commit": "adb0edd6bf25453f5239072682907c3053d4ef98",
+    "old_path": "werkzeug/middleware/lint.py",
+    "target_path": "src/werkzeug/middleware/lint.py"
+  }
+}

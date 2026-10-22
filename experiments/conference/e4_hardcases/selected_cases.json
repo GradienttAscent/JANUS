@@ -1,86 +1,1780 @@
-[
-  {
-    "id": "struct_import_change_requests_incompatible_01",
-    "repository": "psf/requests",
-    "category": "IMPORT_CHANGE",
-    "evolution_type": "HARD_IMPORT_BREAK",
-    "old_commit": "v2.20.0",
-    "target_commit": "v2.28.0",
-    "historical_snippet": "from requests.packages.urllib3.poolmanager import PoolManager\n\npm = PoolManager()",
-    "target_symbol": "urllib3.poolmanager.PoolManager",
-    "ground_truth_compatible": false,
-    "lineage_evidence": {
-      "removed_path": "requests.packages.urllib3",
-      "mechanism": "hard_import_removal"
+{
+  "metadata": {
+    "selection_method": "all non-MOVE cases plus repository-round-robin MOVE sample, ranked by SHA-256(seed|identity)",
+    "seed": 42,
+    "requested_count": 70,
+    "selected_count": 70,
+    "source": "benchmark/structural/real_cases.json",
+    "source_sha256": "57034a430ecdc708b412580dfbbde9b5990161276a0e54a0b288bd0c7f67ddc5",
+    "event_type_distribution": {
+      "ALIAS": 2,
+      "MOVE": 33,
+      "RE_EXPORT": 1,
+      "WRAPPER": 34
     },
-    "description": "Internal vendor import path removed completely without fallback or re-export."
+    "repository_distribution": {
+      "click": 10,
+      "dateutil": 7,
+      "flask": 11,
+      "itsdangerous": 6,
+      "jinja": 8,
+      "packaging": 8,
+      "requests": 3,
+      "urllib3": 8,
+      "werkzeug": 9
+    },
+    "label_status": "unannotated; selection is not independent annotation"
   },
-  {
-    "id": "struct_reexport_urllib3_01",
-    "repository": "urllib3/urllib3",
-    "category": "RE_EXPORT",
-    "evolution_type": "STRUCTURAL_REEXPORT",
-    "old_commit": "v1.25.0",
-    "target_commit": "v2.0.0",
-    "historical_snippet": "from urllib3.util import parse_url\n\nparsed = parse_url('https://example.com')",
-    "target_symbol": "urllib3.util.url.parse_url",
-    "ground_truth_compatible": true,
-    "lineage_evidence": {
-      "original_module": "urllib3.util",
-      "submodule": "urllib3.util.url",
-      "mechanism": "package_reexport"
+  "cases": [
+    {
+      "case_id": "e4-0746e17d7e0bc02fef5b",
+      "repository": "werkzeug",
+      "historical_sha": "e33ca3da67798aacc4910b29db6ea4e60335062a",
+      "target_sha": "0acf8cab6a8be33d8778973a162d956650dd0a03",
+      "old_path": "examples/upload.py",
+      "old_symbol": "upload_file",
+      "target_path": "examples/upload.py",
+      "target_symbol": "BaseResponse",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "examples/upload.py",
+        "line": 34,
+        "snippet": "upload_file(req)",
+        "callee": "upload_file"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "BaseResponse",
+        "historical_commit": "e33ca3da67798aacc4910b29db6ea4e60335062a",
+        "target_commit": "0acf8cab6a8be33d8778973a162d956650dd0a03",
+        "old_path": "examples/upload.py",
+        "target_path": "examples/upload.py"
+      }
     },
-    "description": "urllib3 moved parse_url into submodules while re-exporting it at the package root/subpackage."
-  },
-  {
-    "id": "struct_move_requests_compatible_01",
-    "repository": "psf/requests",
-    "category": "MODULE_MOVE",
-    "evolution_type": "PACKAGE_MOVE_PRESERVED",
-    "old_commit": "v2.20.0",
-    "target_commit": "v2.28.0",
-    "historical_snippet": "import requests\n\nresponse = requests.get('https://api.github.com')",
-    "target_symbol": "requests.api.get",
-    "ground_truth_compatible": true,
-    "lineage_evidence": {
-      "source_dir": "requests/",
-      "target_dir": "src/requests/",
-      "mechanism": "package_restructure_reexported"
+    {
+      "case_id": "e4-0a001701414157d035b5",
+      "repository": "jinja",
+      "historical_sha": "8342180f3913daea28fcd6644a0ba4c69391b189",
+      "target_sha": "e1e1e7d18b0badcd982b0bbde4ed1ee8d8c19eb3",
+      "old_path": "jinja2/asyncsupport.py",
+      "old_symbol": "wrap_render_func",
+      "target_path": "src/jinja2/asyncsupport.py",
+      "target_symbol": "wrap_render_func",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "jinja2/asyncsupport.py",
+        "line": 146,
+        "snippet": "wrap_render_func(Template.render)",
+        "callee": "wrap_render_func"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "8342180f3913daea28fcd6644a0ba4c69391b189",
+        "target_commit": "e1e1e7d18b0badcd982b0bbde4ed1ee8d8c19eb3",
+        "old_path": "jinja2/asyncsupport.py",
+        "target_path": "src/jinja2/asyncsupport.py"
+      }
     },
-    "description": "Requests moved internal modules under src/requests while keeping public top-level imports stable."
-  },
-  {
-    "id": "struct_alias_dataclass_01",
-    "repository": "python/cpython",
-    "category": "RENAMED_ATTRIBUTE_ALIAS",
-    "evolution_type": "ATTRIBUTE_ALIAS",
-    "old_commit": "v3.9.0",
-    "target_commit": "v3.10.0",
-    "historical_snippet": "from dataclasses import dataclass\n\n@dataclass\nclass Config:\n    old_attr: int = 10\n    new_attr = old_attr",
-    "target_symbol": "dataclasses.Config.old_attr",
-    "ground_truth_compatible": true,
-    "lineage_evidence": {
-      "old_name": "old_attr",
-      "new_name": "new_attr",
-      "mechanism": "attribute_alias"
+    {
+      "case_id": "e4-13aa674d818cd276d143",
+      "repository": "flask",
+      "historical_sha": "1ffd07ff5a0cd87020d7c527a4c83050f6ae9c14",
+      "target_sha": "17d4cb3828b9520be6c4e64e6b7548a561aa6e7a",
+      "old_path": "examples/flaskr/test_flaskr.py",
+      "old_symbol": "login",
+      "target_path": "examples/flaskr/tests/test_flaskr.py",
+      "target_symbol": "client.post",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "examples/flaskr/test_flaskr.py",
+        "line": 54,
+        "snippet": "login(client, flaskr.app.config['USERNAME'],\n               flaskr.app.config['PASSWORD'])",
+        "callee": "login"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "client.post",
+        "historical_commit": "1ffd07ff5a0cd87020d7c527a4c83050f6ae9c14",
+        "target_commit": "17d4cb3828b9520be6c4e64e6b7548a561aa6e7a",
+        "old_path": "examples/flaskr/test_flaskr.py",
+        "target_path": "examples/flaskr/tests/test_flaskr.py"
+      }
     },
-    "description": "Attribute renamed but old attribute maintained as an alias."
-  },
-  {
-    "id": "struct_wrapper_click_01",
-    "repository": "pallets/click",
-    "category": "FORWARDING_WRAPPER",
-    "evolution_type": "STRUCTURAL_WRAPPER",
-    "old_commit": "v7.0.0",
-    "target_commit": "v8.0.0",
-    "historical_snippet": "import click\n\n@click.command()\ndef main():\n    pass\n\nmain.resultcallback()(lambda x: x)",
-    "target_symbol": "click.core.Command.result_callback",
-    "ground_truth_compatible": true,
-    "lineage_evidence": {
-      "old_name": "resultcallback",
-      "new_name": "result_callback",
-      "mechanism": "forwarding_wrapper_deprecation"
+    {
+      "case_id": "e4-1b1bfeefbece4d721b6e",
+      "repository": "packaging",
+      "historical_sha": "09026d3ede51145cb767d611933c420a433f7731",
+      "target_sha": "df5f9dcbbfe797bbf23691c370348b18531ad7bd",
+      "old_path": "packaging/tags.py",
+      "old_symbol": "_version_nodot",
+      "target_path": "src/packaging/tags.py",
+      "target_symbol": "''.join",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "packaging/tags.py",
+        "line": 138,
+        "snippet": "_version_nodot(py_version[:2])",
+        "callee": "_version_nodot"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "''.join",
+        "historical_commit": "09026d3ede51145cb767d611933c420a433f7731",
+        "target_commit": "df5f9dcbbfe797bbf23691c370348b18531ad7bd",
+        "old_path": "packaging/tags.py",
+        "target_path": "src/packaging/tags.py"
+      }
     },
-    "description": "Click renamed resultcallback to result_callback but retained a forwarding wrapper."
-  }
-]
+    {
+      "case_id": "e4-271ca28c55cfe9de06ce",
+      "repository": "jinja",
+      "historical_sha": "4a59ac9514d2ec3cfd8a38780ce81a250e31b692",
+      "target_sha": "86f1432cf8dc7d81cf792e8e3f7ef6394e2231cf",
+      "old_path": "src/jinja/exceptions.py",
+      "old_symbol": "TemplateNotFound",
+      "target_path": "src/jinja2/exceptions.py",
+      "target_symbol": "TemplateNotFound",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "src/jinja/loaders.py",
+        "line": 95,
+        "snippet": "TemplateNotFound(template)",
+        "callee": "TemplateNotFound"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "4a59ac9514d2ec3cfd8a38780ce81a250e31b692",
+        "target_commit": "86f1432cf8dc7d81cf792e8e3f7ef6394e2231cf",
+        "old_path": "src/jinja/exceptions.py",
+        "target_path": "src/jinja2/exceptions.py"
+      }
+    },
+    {
+      "case_id": "e4-2cb9b76a723617afbf16",
+      "repository": "dateutil",
+      "historical_sha": "b21555f3b6afd2a0c660293b21e19b32f1d4f50e",
+      "target_sha": "da9ecd07a257cb5d1c7bfa08459b1ccfcabe6d23",
+      "old_path": "dateutil/tz/tz.py",
+      "old_symbol": "tzlocal",
+      "target_path": "src/dateutil/tz/tz.py",
+      "target_symbol": "tzlocal",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "dateutil/tz/tz.py",
+        "line": 1616,
+        "snippet": "tzlocal()",
+        "callee": "tzlocal"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "b21555f3b6afd2a0c660293b21e19b32f1d4f50e",
+        "target_commit": "da9ecd07a257cb5d1c7bfa08459b1ccfcabe6d23",
+        "old_path": "dateutil/tz/tz.py",
+        "target_path": "src/dateutil/tz/tz.py"
+      }
+    },
+    {
+      "case_id": "e4-32f106dc4803a40f0529",
+      "repository": "itsdangerous",
+      "historical_sha": "75bbbda0c7df241636a9157cf08ad850e0ffe020",
+      "target_sha": "d4950c0913f7f5695b5af299c55ba40a79195b98",
+      "old_path": "itsdangerous.py",
+      "old_symbol": "BadHeader",
+      "target_path": "src/itsdangerous/__init__.py",
+      "target_symbol": "BadHeader",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "itsdangerous.py",
+        "line": 732,
+        "snippet": "BadHeader('Header payload is not a JSON object',\n                header=header)",
+        "callee": "BadHeader"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "75bbbda0c7df241636a9157cf08ad850e0ffe020",
+        "target_commit": "d4950c0913f7f5695b5af299c55ba40a79195b98",
+        "old_path": "itsdangerous.py",
+        "target_path": "src/itsdangerous/__init__.py"
+      }
+    },
+    {
+      "case_id": "e4-340063f5db3d4ccdbe42",
+      "repository": "werkzeug",
+      "historical_sha": "b6732ce8c71913bf69770b139feab1cf16164bb2",
+      "target_sha": "e14cce4e52a63f9e38926ccf16912b30c899b116",
+      "old_path": "werkzeug/wrappers/__init__.py",
+      "old_symbol": "_assert_not_shallow",
+      "target_path": "werkzeug/wrappers/base_response.py",
+      "target_symbol": "_assert_not_shallow",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "werkzeug/wrappers/__init__.py",
+        "line": 377,
+        "snippet": "_assert_not_shallow(self)",
+        "callee": "_assert_not_shallow"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "b6732ce8c71913bf69770b139feab1cf16164bb2",
+        "target_commit": "e14cce4e52a63f9e38926ccf16912b30c899b116",
+        "old_path": "werkzeug/wrappers/__init__.py",
+        "target_path": "werkzeug/wrappers/base_response.py"
+      }
+    },
+    {
+      "case_id": "e4-360ccfeedd72ef13a231",
+      "repository": "dateutil",
+      "historical_sha": "b21555f3b6afd2a0c660293b21e19b32f1d4f50e",
+      "target_sha": "da9ecd07a257cb5d1c7bfa08459b1ccfcabe6d23",
+      "old_path": "dateutil/relativedelta.py",
+      "old_symbol": "_sign",
+      "target_path": "src/dateutil/relativedelta.py",
+      "target_symbol": "int",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "dateutil/relativedelta.py",
+        "line": 233,
+        "snippet": "_sign(self.microseconds)",
+        "callee": "_sign"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "int",
+        "historical_commit": "b21555f3b6afd2a0c660293b21e19b32f1d4f50e",
+        "target_commit": "da9ecd07a257cb5d1c7bfa08459b1ccfcabe6d23",
+        "old_path": "dateutil/relativedelta.py",
+        "target_path": "src/dateutil/relativedelta.py"
+      }
+    },
+    {
+      "case_id": "e4-39c55ebc1459b1133078",
+      "repository": "click",
+      "historical_sha": "ce616c977f7f22040d8a0549b2417456e88570a1",
+      "target_sha": "080179683dca88decf803e6d606ca61490ebe7f6",
+      "old_path": "click/core.py",
+      "old_symbol": "batch",
+      "target_path": "click/core.py",
+      "target_symbol": "list",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "click/core.py",
+        "line": 1194,
+        "snippet": "batch(rv, self.nargs)",
+        "callee": "batch"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "list",
+        "historical_commit": "ce616c977f7f22040d8a0549b2417456e88570a1",
+        "target_commit": "080179683dca88decf803e6d606ca61490ebe7f6",
+        "old_path": "click/core.py",
+        "target_path": "click/core.py"
+      }
+    },
+    {
+      "case_id": "e4-3a4c76a831691e11abf0",
+      "repository": "urllib3",
+      "historical_sha": "9e83eb9ca61d787aa87af0192242de70595b7cdc",
+      "target_sha": "3ed13276437eab7ddd534a3fb0048db7d73ab6d1",
+      "old_path": "urllib3/filepost.py",
+      "old_symbol": "iter_field_objects",
+      "target_path": "src/urllib3/filepost.py",
+      "target_symbol": "iter_field_objects",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "urllib3/filepost.py",
+        "line": 78,
+        "snippet": "iter_field_objects(fields)",
+        "callee": "iter_field_objects"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "9e83eb9ca61d787aa87af0192242de70595b7cdc",
+        "target_commit": "3ed13276437eab7ddd534a3fb0048db7d73ab6d1",
+        "old_path": "urllib3/filepost.py",
+        "target_path": "src/urllib3/filepost.py"
+      }
+    },
+    {
+      "case_id": "e4-3b8f62736e33921cf251",
+      "repository": "click",
+      "historical_sha": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+      "target_sha": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+      "old_path": "click/utils.py",
+      "old_symbol": "_posixify",
+      "target_path": "src/click/utils.py",
+      "target_symbol": "'-'.join(name.split()).lower",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "click/utils.py",
+        "line": 416,
+        "snippet": "_posixify(app_name)",
+        "callee": "_posixify"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "'-'.join(name.split()).lower",
+        "historical_commit": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+        "target_commit": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+        "old_path": "click/utils.py",
+        "target_path": "src/click/utils.py"
+      }
+    },
+    {
+      "case_id": "e4-3c19a9ef7e63ec70b958",
+      "repository": "packaging",
+      "historical_sha": "09026d3ede51145cb767d611933c420a433f7731",
+      "target_sha": "df5f9dcbbfe797bbf23691c370348b18531ad7bd",
+      "old_path": "packaging/tags.py",
+      "old_symbol": "_normalize_string",
+      "target_path": "src/packaging/tags.py",
+      "target_symbol": "string.replace('.', '_').replace",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "packaging/tags.py",
+        "line": 435,
+        "snippet": "_normalize_string(sysconfig.get_platform())",
+        "callee": "_normalize_string"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "string.replace('.', '_').replace",
+        "historical_commit": "09026d3ede51145cb767d611933c420a433f7731",
+        "target_commit": "df5f9dcbbfe797bbf23691c370348b18531ad7bd",
+        "old_path": "packaging/tags.py",
+        "target_path": "src/packaging/tags.py"
+      }
+    },
+    {
+      "case_id": "e4-3d645a8c5ab2494b2487",
+      "repository": "urllib3",
+      "historical_sha": "51f4c679e5e6f4e3121c21b768517e92a9deb87d",
+      "target_sha": "c321319a7804d7c8567b0beb43fddf6ade5a5200",
+      "old_path": "src/urllib3/packages/ssl_match_hostname/_implementation.py",
+      "old_symbol": "match_hostname",
+      "target_path": "src/urllib3/util/ssl_match_hostname.py",
+      "target_symbol": "match_hostname",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "test/test_connection.py",
+        "line": 57,
+        "snippet": "match_hostname(cert, asserted_hostname)",
+        "callee": "match_hostname"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R088",
+        "historical_commit": "51f4c679e5e6f4e3121c21b768517e92a9deb87d",
+        "target_commit": "c321319a7804d7c8567b0beb43fddf6ade5a5200",
+        "old_path": "src/urllib3/packages/ssl_match_hostname/_implementation.py",
+        "target_path": "src/urllib3/util/ssl_match_hostname.py"
+      }
+    },
+    {
+      "case_id": "e4-3ec0df176d887836a54f",
+      "repository": "flask",
+      "historical_sha": "09392e0348e22dcac63973dd25ac10afc90230dd",
+      "target_sha": "ca278a8694f42e569a6d9f7d71c669465019bf06",
+      "old_path": "flask/helpers.py",
+      "old_symbol": "find_package",
+      "target_path": "src/flask/helpers.py",
+      "target_symbol": "find_package",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "flask/app.py",
+        "line": 714,
+        "snippet": "find_package(self.import_name)",
+        "callee": "find_package"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "09392e0348e22dcac63973dd25ac10afc90230dd",
+        "target_commit": "ca278a8694f42e569a6d9f7d71c669465019bf06",
+        "old_path": "flask/helpers.py",
+        "target_path": "src/flask/helpers.py"
+      }
+    },
+    {
+      "case_id": "e4-431520bcf2f2a5aec9b9",
+      "repository": "flask",
+      "historical_sha": "0e0e8ddcdc2bd572cdecd371bc0f309ac62ee9c4",
+      "target_sha": "a64588f87a2bd7ba557814ec039e3b2af2ce842d",
+      "old_path": "src/flask/scaffold.py",
+      "old_symbol": "_path_is_relative_to",
+      "target_path": "src/flask/sansio/scaffold.py",
+      "target_symbol": "_path_is_relative_to",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "src/flask/scaffold.py",
+        "line": 852,
+        "snippet": "_path_is_relative_to(pathlib.PurePath(package_path), py_prefix)",
+        "callee": "_path_is_relative_to"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "0e0e8ddcdc2bd572cdecd371bc0f309ac62ee9c4",
+        "target_commit": "a64588f87a2bd7ba557814ec039e3b2af2ce842d",
+        "old_path": "src/flask/scaffold.py",
+        "target_path": "src/flask/sansio/scaffold.py"
+      }
+    },
+    {
+      "case_id": "e4-46d906b994eada838a80",
+      "repository": "flask",
+      "historical_sha": "1ffd07ff5a0cd87020d7c527a4c83050f6ae9c14",
+      "target_sha": "17d4cb3828b9520be6c4e64e6b7548a561aa6e7a",
+      "old_path": "examples/flaskr/test_flaskr.py",
+      "old_symbol": "logout",
+      "target_path": "examples/flaskr/tests/test_flaskr.py",
+      "target_symbol": "client.get",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "examples/flaskr/test_flaskr.py",
+        "line": 57,
+        "snippet": "logout(client)",
+        "callee": "logout"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "client.get",
+        "historical_commit": "1ffd07ff5a0cd87020d7c527a4c83050f6ae9c14",
+        "target_commit": "17d4cb3828b9520be6c4e64e6b7548a561aa6e7a",
+        "old_path": "examples/flaskr/test_flaskr.py",
+        "target_path": "examples/flaskr/tests/test_flaskr.py"
+      }
+    },
+    {
+      "case_id": "e4-4a30fc1b097e26123a34",
+      "repository": "werkzeug",
+      "historical_sha": "35d96367ec46aeb23235aab4e72f542ebd330ced",
+      "target_sha": "cfebee06d2e0d1682e33d7f12cbf25e57650ffcd",
+      "old_path": "src/werkzeug/datastructures.py",
+      "old_symbol": "_options_header_vkw",
+      "target_path": "src/werkzeug/datastructures/structures.py",
+      "target_symbol": "http.dump_options_header",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "src/werkzeug/datastructures.py",
+        "line": 1107,
+        "snippet": "_options_header_vkw(_value, kw)",
+        "callee": "_options_header_vkw"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "http.dump_options_header",
+        "historical_commit": "35d96367ec46aeb23235aab4e72f542ebd330ced",
+        "target_commit": "cfebee06d2e0d1682e33d7f12cbf25e57650ffcd",
+        "old_path": "src/werkzeug/datastructures.py",
+        "target_path": "src/werkzeug/datastructures/structures.py"
+      }
+    },
+    {
+      "case_id": "e4-4b0b391ef868bb5c754e",
+      "repository": "itsdangerous",
+      "historical_sha": "75bbbda0c7df241636a9157cf08ad850e0ffe020",
+      "target_sha": "d4950c0913f7f5695b5af299c55ba40a79195b98",
+      "old_path": "itsdangerous.py",
+      "old_symbol": "bytes_to_int",
+      "target_path": "src/itsdangerous/__init__.py",
+      "target_symbol": "bytes_to_int",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "itsdangerous.py",
+        "line": 459,
+        "snippet": "bytes_to_int(base64_decode(timestamp))",
+        "callee": "bytes_to_int"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "75bbbda0c7df241636a9157cf08ad850e0ffe020",
+        "target_commit": "d4950c0913f7f5695b5af299c55ba40a79195b98",
+        "old_path": "itsdangerous.py",
+        "target_path": "src/itsdangerous/__init__.py"
+      }
+    },
+    {
+      "case_id": "e4-4cc2385d2d8bfd1232c4",
+      "repository": "itsdangerous",
+      "historical_sha": "75bbbda0c7df241636a9157cf08ad850e0ffe020",
+      "target_sha": "d4950c0913f7f5695b5af299c55ba40a79195b98",
+      "old_path": "itsdangerous.py",
+      "old_symbol": "int_to_bytes",
+      "target_path": "src/itsdangerous/__init__.py",
+      "target_symbol": "int_to_bytes",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "itsdangerous.py",
+        "line": 427,
+        "snippet": "int_to_bytes(self.get_timestamp())",
+        "callee": "int_to_bytes"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "75bbbda0c7df241636a9157cf08ad850e0ffe020",
+        "target_commit": "d4950c0913f7f5695b5af299c55ba40a79195b98",
+        "old_path": "itsdangerous.py",
+        "target_path": "src/itsdangerous/__init__.py"
+      }
+    },
+    {
+      "case_id": "e4-4fb94baf8d229e0a9938",
+      "repository": "packaging",
+      "historical_sha": "09026d3ede51145cb767d611933c420a433f7731",
+      "target_sha": "df5f9dcbbfe797bbf23691c370348b18531ad7bd",
+      "old_path": "packaging/_parser.py",
+      "old_symbol": "_parse_marker_var",
+      "target_path": "src/packaging/_parser.py",
+      "target_symbol": "_parse_marker_var",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "packaging/_parser.py",
+        "line": 277,
+        "snippet": "_parse_marker_var(tokenizer)",
+        "callee": "_parse_marker_var"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "09026d3ede51145cb767d611933c420a433f7731",
+        "target_commit": "df5f9dcbbfe797bbf23691c370348b18531ad7bd",
+        "old_path": "packaging/_parser.py",
+        "target_path": "src/packaging/_parser.py"
+      }
+    },
+    {
+      "case_id": "e4-5252d7fabd120f41aa03",
+      "repository": "werkzeug",
+      "historical_sha": "b6732ce8c71913bf69770b139feab1cf16164bb2",
+      "target_sha": "e14cce4e52a63f9e38926ccf16912b30c899b116",
+      "old_path": "werkzeug/wrappers/__init__.py",
+      "old_symbol": "BaseRequest",
+      "target_path": "werkzeug/wrappers/base_response.py",
+      "target_symbol": "BaseRequest",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "examples/upload.py",
+        "line": 35,
+        "snippet": "BaseRequest(environ)",
+        "callee": "BaseRequest"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "b6732ce8c71913bf69770b139feab1cf16164bb2",
+        "target_commit": "e14cce4e52a63f9e38926ccf16912b30c899b116",
+        "old_path": "werkzeug/wrappers/__init__.py",
+        "target_path": "werkzeug/wrappers/base_response.py"
+      }
+    },
+    {
+      "case_id": "e4-54aa62df7581e194df4c",
+      "repository": "itsdangerous",
+      "historical_sha": "75bbbda0c7df241636a9157cf08ad850e0ffe020",
+      "target_sha": "d4950c0913f7f5695b5af299c55ba40a79195b98",
+      "old_path": "itsdangerous.py",
+      "old_symbol": "constant_time_compare",
+      "target_path": "src/itsdangerous/__init__.py",
+      "target_symbol": "getattr(hmac, 'compare_digest', constant_time_compare)",
+      "structural_event_type": "ALIAS",
+      "historical_usage": {
+        "path": "itsdangerous.py",
+        "line": 249,
+        "snippet": "constant_time_compare(sig, self.get_signature(key, value))",
+        "callee": "constant_time_compare"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "getattr(hmac, 'compare_digest', constant_time_compare)",
+        "historical_commit": "75bbbda0c7df241636a9157cf08ad850e0ffe020",
+        "target_commit": "d4950c0913f7f5695b5af299c55ba40a79195b98",
+        "old_path": "itsdangerous.py",
+        "target_path": "src/itsdangerous/__init__.py"
+      }
+    },
+    {
+      "case_id": "e4-585dddf6c0408ccf0de5",
+      "repository": "jinja",
+      "historical_sha": "42d4a4e38083e40a57d2b0d806ab69bdfc77e400",
+      "target_sha": "eac9acb7aeabf6f3e0ed4cb876e200e5e72d0d0e",
+      "old_path": "src/jinja2/idtracking.py",
+      "old_symbol": "RootVisitor",
+      "target_path": "src/jinja/idtracking.py",
+      "target_symbol": "RootVisitor",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "src/jinja2/idtracking.py",
+        "line": 38,
+        "snippet": "RootVisitor(self)",
+        "callee": "RootVisitor"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "42d4a4e38083e40a57d2b0d806ab69bdfc77e400",
+        "target_commit": "eac9acb7aeabf6f3e0ed4cb876e200e5e72d0d0e",
+        "old_path": "src/jinja2/idtracking.py",
+        "target_path": "src/jinja/idtracking.py"
+      }
+    },
+    {
+      "case_id": "e4-5cffd441b531091b433a",
+      "repository": "flask",
+      "historical_sha": "09392e0348e22dcac63973dd25ac10afc90230dd",
+      "target_sha": "ca278a8694f42e569a6d9f7d71c669465019bf06",
+      "old_path": "flask/json/tag.py",
+      "old_symbol": "JSONTag",
+      "target_path": "src/flask/json/tag.py",
+      "target_symbol": "JSONTag",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "tests/test_json_tag.py",
+        "line": 74,
+        "snippet": "JSONTag(None)",
+        "callee": "JSONTag"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "09392e0348e22dcac63973dd25ac10afc90230dd",
+        "target_commit": "ca278a8694f42e569a6d9f7d71c669465019bf06",
+        "old_path": "flask/json/tag.py",
+        "target_path": "src/flask/json/tag.py"
+      }
+    },
+    {
+      "case_id": "e4-5e2edd7bd62a38a29880",
+      "repository": "werkzeug",
+      "historical_sha": "0f341ea8e5dfb00a6866cf4cbc798c126e063d84",
+      "target_sha": "adb0edd6bf25453f5239072682907c3053d4ef98",
+      "old_path": "werkzeug/urls.py",
+      "old_symbol": "_fast_url_quote_plus",
+      "target_path": "src/werkzeug/urls.py",
+      "target_symbol": "_fast_quote_plus(string).replace",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "werkzeug/urls.py",
+        "line": 421,
+        "snippet": "_fast_url_quote_plus(value)",
+        "callee": "_fast_url_quote_plus"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "_fast_quote_plus(string).replace",
+        "historical_commit": "0f341ea8e5dfb00a6866cf4cbc798c126e063d84",
+        "target_commit": "adb0edd6bf25453f5239072682907c3053d4ef98",
+        "old_path": "werkzeug/urls.py",
+        "target_path": "src/werkzeug/urls.py"
+      }
+    },
+    {
+      "case_id": "e4-62947638d919d94f7d4d",
+      "repository": "requests",
+      "historical_sha": "e9fa2e2da3076e4f55f18b3f4a169c7b3916b272",
+      "target_sha": "d63e94f552ebf77ccf45d97e5863ac46500fa2c7",
+      "old_path": "requests/cookies.py",
+      "old_symbol": "merge_cookies",
+      "target_path": "src/requests/cookies.py",
+      "target_symbol": "merge_cookies",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "requests/sessions.py",
+        "line": 474,
+        "snippet": "merge_cookies(\n            merge_cookies(RequestsCookieJar(), self.cookies), cookies\n        )",
+        "callee": "merge_cookies"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "e9fa2e2da3076e4f55f18b3f4a169c7b3916b272",
+        "target_commit": "d63e94f552ebf77ccf45d97e5863ac46500fa2c7",
+        "old_path": "requests/cookies.py",
+        "target_path": "src/requests/cookies.py"
+      }
+    },
+    {
+      "case_id": "e4-6449a94ac024df13319e",
+      "repository": "urllib3",
+      "historical_sha": "382ab32f23795c44faae83b4e8b18a16fb605a0a",
+      "target_sha": "691679f738ae098ce024aeae90cfdd8013b8e1e7",
+      "old_path": "test/__init__.py",
+      "old_symbol": "onlyBrotlipy",
+      "target_path": "test/__init__.py",
+      "target_symbol": "pytest.mark.skipif",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "test/test_response.py",
+        "line": 232,
+        "snippet": "onlyBrotlipy()",
+        "callee": "onlyBrotlipy"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "pytest.mark.skipif",
+        "historical_commit": "382ab32f23795c44faae83b4e8b18a16fb605a0a",
+        "target_commit": "691679f738ae098ce024aeae90cfdd8013b8e1e7",
+        "old_path": "test/__init__.py",
+        "target_path": "test/__init__.py"
+      }
+    },
+    {
+      "case_id": "e4-68962c6ff8c7af812dab",
+      "repository": "jinja",
+      "historical_sha": "42d4a4e38083e40a57d2b0d806ab69bdfc77e400",
+      "target_sha": "eac9acb7aeabf6f3e0ed4cb876e200e5e72d0d0e",
+      "old_path": "src/jinja2/nodes.py",
+      "old_symbol": "args_as_const",
+      "target_path": "src/jinja/nodes.py",
+      "target_symbol": "args_as_const",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "src/jinja2/nodes.py",
+        "line": 683,
+        "snippet": "args_as_const(self, eval_ctx)",
+        "callee": "args_as_const"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "42d4a4e38083e40a57d2b0d806ab69bdfc77e400",
+        "target_commit": "eac9acb7aeabf6f3e0ed4cb876e200e5e72d0d0e",
+        "old_path": "src/jinja2/nodes.py",
+        "target_path": "src/jinja/nodes.py"
+      }
+    },
+    {
+      "case_id": "e4-6f4da2ea90dfdbc5801b",
+      "repository": "flask",
+      "historical_sha": "de555c82cefcb8bd61ab928481b595882c899958",
+      "target_sha": "8cf32bca519723c5d97f123127cdec81dba868f6",
+      "old_path": "examples/flaskr/tests/test_flaskr.py",
+      "old_symbol": "login",
+      "target_path": "examples/flaskr/tests/test_flaskr.py",
+      "target_symbol": "client.post",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "examples/flaskr/tests/test_flaskr.py",
+        "line": 53,
+        "snippet": "login(client, flaskr.app.config['USERNAME'],\n               flaskr.app.config['PASSWORD'])",
+        "callee": "login"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "client.post",
+        "historical_commit": "de555c82cefcb8bd61ab928481b595882c899958",
+        "target_commit": "8cf32bca519723c5d97f123127cdec81dba868f6",
+        "old_path": "examples/flaskr/tests/test_flaskr.py",
+        "target_path": "examples/flaskr/tests/test_flaskr.py"
+      }
+    },
+    {
+      "case_id": "e4-728fbd9fb2dfdf8045f5",
+      "repository": "flask",
+      "historical_sha": "1ffd07ff5a0cd87020d7c527a4c83050f6ae9c14",
+      "target_sha": "17d4cb3828b9520be6c4e64e6b7548a561aa6e7a",
+      "old_path": "examples/flaskr/flaskr.py",
+      "old_symbol": "connect_db",
+      "target_path": "examples/flaskr/flaskr/flaskr.py",
+      "target_symbol": "connect_db",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "examples/flaskr/flaskr.py",
+        "line": 60,
+        "snippet": "connect_db()",
+        "callee": "connect_db"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "1ffd07ff5a0cd87020d7c527a4c83050f6ae9c14",
+        "target_commit": "17d4cb3828b9520be6c4e64e6b7548a561aa6e7a",
+        "old_path": "examples/flaskr/flaskr.py",
+        "target_path": "examples/flaskr/flaskr/flaskr.py"
+      }
+    },
+    {
+      "case_id": "e4-72a7fbb5d9238e7d4fa9",
+      "repository": "packaging",
+      "historical_sha": "09026d3ede51145cb767d611933c420a433f7731",
+      "target_sha": "df5f9dcbbfe797bbf23691c370348b18531ad7bd",
+      "old_path": "packaging/specifiers.py",
+      "old_symbol": "_coerce_version",
+      "target_path": "src/packaging/specifiers.py",
+      "target_symbol": "_coerce_version",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "packaging/specifiers.py",
+        "line": 554,
+        "snippet": "_coerce_version(item)",
+        "callee": "_coerce_version"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "09026d3ede51145cb767d611933c420a433f7731",
+        "target_commit": "df5f9dcbbfe797bbf23691c370348b18531ad7bd",
+        "old_path": "packaging/specifiers.py",
+        "target_path": "src/packaging/specifiers.py"
+      }
+    },
+    {
+      "case_id": "e4-732b47cf993dcc0174a1",
+      "repository": "packaging",
+      "historical_sha": "09026d3ede51145cb767d611933c420a433f7731",
+      "target_sha": "df5f9dcbbfe797bbf23691c370348b18531ad7bd",
+      "old_path": "packaging/_parser.py",
+      "old_symbol": "_parse_requirement_details",
+      "target_path": "src/packaging/_parser.py",
+      "target_symbol": "_parse_requirement_details",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "packaging/_parser.py",
+        "line": 82,
+        "snippet": "_parse_requirement_details(tokenizer)",
+        "callee": "_parse_requirement_details"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "09026d3ede51145cb767d611933c420a433f7731",
+        "target_commit": "df5f9dcbbfe797bbf23691c370348b18531ad7bd",
+        "old_path": "packaging/_parser.py",
+        "target_path": "src/packaging/_parser.py"
+      }
+    },
+    {
+      "case_id": "e4-73503a3f648ae879e777",
+      "repository": "jinja",
+      "historical_sha": "8342180f3913daea28fcd6644a0ba4c69391b189",
+      "target_sha": "e1e1e7d18b0badcd982b0bbde4ed1ee8d8c19eb3",
+      "old_path": "jinja2/runtime.py",
+      "old_symbol": "_get_func",
+      "target_path": "src/jinja2/runtime.py",
+      "target_symbol": "getattr",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "jinja2/runtime.py",
+        "line": 108,
+        "snippet": "_get_func(rv.resolve)",
+        "callee": "_get_func"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "getattr",
+        "historical_commit": "8342180f3913daea28fcd6644a0ba4c69391b189",
+        "target_commit": "e1e1e7d18b0badcd982b0bbde4ed1ee8d8c19eb3",
+        "old_path": "jinja2/runtime.py",
+        "target_path": "src/jinja2/runtime.py"
+      }
+    },
+    {
+      "case_id": "e4-75c39da6f51b1f7eab07",
+      "repository": "urllib3",
+      "historical_sha": "87a292aafa959059db885b7eed87eb7c7d8ebeb7",
+      "target_sha": "cff8b5ba3d2ba9338e31c102e1e91273124df297",
+      "old_path": "src/urllib3/poolmanager.py",
+      "old_symbol": "proxy_from_url",
+      "target_path": "src/urllib3/poolmanager.py",
+      "target_symbol": "ProxyManager",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "test/with_dummyserver/test_proxy_poolmanager.py",
+        "line": 57,
+        "snippet": "proxy_from_url(self.proxy_url, ca_certs=DEFAULT_CA)",
+        "callee": "proxy_from_url"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "ProxyManager",
+        "historical_commit": "87a292aafa959059db885b7eed87eb7c7d8ebeb7",
+        "target_commit": "cff8b5ba3d2ba9338e31c102e1e91273124df297",
+        "old_path": "src/urllib3/poolmanager.py",
+        "target_path": "src/urllib3/poolmanager.py"
+      }
+    },
+    {
+      "case_id": "e4-765e6d36ed10cd56fa94",
+      "repository": "dateutil",
+      "historical_sha": "e22b413edd48235fe5dbf4e979fe7f5602f64991",
+      "target_sha": "aac0a119fbd247316157a0362c1d4eff21431bc3",
+      "old_path": "dateutil/tz.py",
+      "old_symbol": "_tzicalvtz",
+      "target_path": "dateutil/tz/tz.py",
+      "target_symbol": "_tzicalvtz",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "dateutil/tz.py",
+        "line": 825,
+        "snippet": "_tzicalvtz(tzid, comps)",
+        "callee": "_tzicalvtz"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R099",
+        "historical_commit": "e22b413edd48235fe5dbf4e979fe7f5602f64991",
+        "target_commit": "aac0a119fbd247316157a0362c1d4eff21431bc3",
+        "old_path": "dateutil/tz.py",
+        "target_path": "dateutil/tz/tz.py"
+      }
+    },
+    {
+      "case_id": "e4-770357ec178b9041f394",
+      "repository": "jinja",
+      "historical_sha": "4a59ac9514d2ec3cfd8a38780ce81a250e31b692",
+      "target_sha": "86f1432cf8dc7d81cf792e8e3f7ef6394e2231cf",
+      "old_path": "src/jinja/runtime.py",
+      "old_symbol": "_get_func",
+      "target_path": "src/jinja2/runtime.py",
+      "target_symbol": "getattr",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "src/jinja/runtime.py",
+        "line": 129,
+        "snippet": "_get_func(rv.resolve)",
+        "callee": "_get_func"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "getattr",
+        "historical_commit": "4a59ac9514d2ec3cfd8a38780ce81a250e31b692",
+        "target_commit": "86f1432cf8dc7d81cf792e8e3f7ef6394e2231cf",
+        "old_path": "src/jinja/runtime.py",
+        "target_path": "src/jinja2/runtime.py"
+      }
+    },
+    {
+      "case_id": "e4-7e006fed175a452bcfe9",
+      "repository": "flask",
+      "historical_sha": "1e5746bb2b0ca82d2bd77edf1f153fdcca70503f",
+      "target_sha": "5f009374fd28aba381f375391b70ac131926bd9d",
+      "old_path": "examples/flaskr/tests/test_flaskr.py",
+      "old_symbol": "login",
+      "target_path": "examples/flaskr/tests/test_flaskr.py",
+      "target_symbol": "client.post",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "examples/flaskr/tests/test_flaskr.py",
+        "line": 53,
+        "snippet": "login(client, flaskr.app.config['USERNAME'],\n               flaskr.app.config['PASSWORD'])",
+        "callee": "login"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "client.post",
+        "historical_commit": "1e5746bb2b0ca82d2bd77edf1f153fdcca70503f",
+        "target_commit": "5f009374fd28aba381f375391b70ac131926bd9d",
+        "old_path": "examples/flaskr/tests/test_flaskr.py",
+        "target_path": "examples/flaskr/tests/test_flaskr.py"
+      }
+    },
+    {
+      "case_id": "e4-825b5ac803793f93356b",
+      "repository": "flask",
+      "historical_sha": "ea2e9609bcefffe000cc5a184ab78239cd65d95b",
+      "target_sha": "5e1ced3c055f7eb567bf7266c98de3d44ceea1b4",
+      "old_path": "flask/sessions.py",
+      "old_symbol": "TaggedJSONSerializer",
+      "target_path": "flask/json/tag.py",
+      "target_symbol": "TaggedJSONSerializer",
+      "structural_event_type": "RE_EXPORT",
+      "historical_usage": {
+        "path": "flask/sessions.py",
+        "line": 178,
+        "snippet": "TaggedJSONSerializer()",
+        "callee": "TaggedJSONSerializer"
+      },
+      "git_evidence": {
+        "evidence_source": "target_import",
+        "provenance": "flask.json.tag.TaggedJSONSerializer",
+        "historical_commit": "ea2e9609bcefffe000cc5a184ab78239cd65d95b",
+        "target_commit": "5e1ced3c055f7eb567bf7266c98de3d44ceea1b4",
+        "old_path": "flask/sessions.py",
+        "target_path": "flask/json/tag.py"
+      }
+    },
+    {
+      "case_id": "e4-897c46c162c5715d143c",
+      "repository": "click",
+      "historical_sha": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+      "target_sha": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+      "old_path": "click/core.py",
+      "old_symbol": "batch",
+      "target_path": "src/click/core.py",
+      "target_symbol": "list",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "click/core.py",
+        "line": 1828,
+        "snippet": "batch(rv, self.nargs)",
+        "callee": "batch"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "list",
+        "historical_commit": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+        "target_commit": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+        "old_path": "click/core.py",
+        "target_path": "src/click/core.py"
+      }
+    },
+    {
+      "case_id": "e4-898f6233f489762d25ec",
+      "repository": "urllib3",
+      "historical_sha": "9e83eb9ca61d787aa87af0192242de70595b7cdc",
+      "target_sha": "3ed13276437eab7ddd534a3fb0048db7d73ab6d1",
+      "old_path": "urllib3/response.py",
+      "old_symbol": "DeflateDecoder",
+      "target_path": "src/urllib3/response.py",
+      "target_symbol": "DeflateDecoder",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "urllib3/response.py",
+        "line": 97,
+        "snippet": "DeflateDecoder()",
+        "callee": "DeflateDecoder"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "9e83eb9ca61d787aa87af0192242de70595b7cdc",
+        "target_commit": "3ed13276437eab7ddd534a3fb0048db7d73ab6d1",
+        "old_path": "urllib3/response.py",
+        "target_path": "src/urllib3/response.py"
+      }
+    },
+    {
+      "case_id": "e4-8c001d50fdebc5332000",
+      "repository": "urllib3",
+      "historical_sha": "382ab32f23795c44faae83b4e8b18a16fb605a0a",
+      "target_sha": "691679f738ae098ce024aeae90cfdd8013b8e1e7",
+      "old_path": "test/__init__.py",
+      "old_symbol": "notBrotlipy",
+      "target_path": "test/__init__.py",
+      "target_symbol": "pytest.mark.skipif",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "test/test_util.py",
+        "line": 484,
+        "snippet": "notBrotlipy()",
+        "callee": "notBrotlipy"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "pytest.mark.skipif",
+        "historical_commit": "382ab32f23795c44faae83b4e8b18a16fb605a0a",
+        "target_commit": "691679f738ae098ce024aeae90cfdd8013b8e1e7",
+        "old_path": "test/__init__.py",
+        "target_path": "test/__init__.py"
+      }
+    },
+    {
+      "case_id": "e4-90d8aa03a57518087fb9",
+      "repository": "packaging",
+      "historical_sha": "09026d3ede51145cb767d611933c420a433f7731",
+      "target_sha": "df5f9dcbbfe797bbf23691c370348b18531ad7bd",
+      "old_path": "packaging/_parser.py",
+      "old_symbol": "parse_requirement",
+      "target_path": "src/packaging/_parser.py",
+      "target_symbol": "_parse_requirement",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "packaging/requirements.py",
+        "line": 35,
+        "snippet": "parse_requirement(requirement_string)",
+        "callee": "parse_requirement"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "_parse_requirement",
+        "historical_commit": "09026d3ede51145cb767d611933c420a433f7731",
+        "target_commit": "df5f9dcbbfe797bbf23691c370348b18531ad7bd",
+        "old_path": "packaging/_parser.py",
+        "target_path": "src/packaging/_parser.py"
+      }
+    },
+    {
+      "case_id": "e4-91c498e43b3dea7a4c1d",
+      "repository": "werkzeug",
+      "historical_sha": "0f341ea8e5dfb00a6866cf4cbc798c126e063d84",
+      "target_sha": "adb0edd6bf25453f5239072682907c3053d4ef98",
+      "old_path": "werkzeug/datastructures.py",
+      "old_symbol": "_options_header_vkw",
+      "target_path": "src/werkzeug/datastructures.py",
+      "target_symbol": "dump_options_header",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "werkzeug/datastructures.py",
+        "line": 1163,
+        "snippet": "_options_header_vkw(_value, kw)",
+        "callee": "_options_header_vkw"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "dump_options_header",
+        "historical_commit": "0f341ea8e5dfb00a6866cf4cbc798c126e063d84",
+        "target_commit": "adb0edd6bf25453f5239072682907c3053d4ef98",
+        "old_path": "werkzeug/datastructures.py",
+        "target_path": "src/werkzeug/datastructures.py"
+      }
+    },
+    {
+      "case_id": "e4-9cc384531638f86b8955",
+      "repository": "itsdangerous",
+      "historical_sha": "75bbbda0c7df241636a9157cf08ad850e0ffe020",
+      "target_sha": "d4950c0913f7f5695b5af299c55ba40a79195b98",
+      "old_path": "itsdangerous.py",
+      "old_symbol": "int_to_bytes",
+      "target_path": "src/itsdangerous/__init__.py",
+      "target_symbol": "_int_to_bytes(num).lstrip",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "itsdangerous.py",
+        "line": 427,
+        "snippet": "int_to_bytes(self.get_timestamp())",
+        "callee": "int_to_bytes"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "_int_to_bytes(num).lstrip",
+        "historical_commit": "75bbbda0c7df241636a9157cf08ad850e0ffe020",
+        "target_commit": "d4950c0913f7f5695b5af299c55ba40a79195b98",
+        "old_path": "itsdangerous.py",
+        "target_path": "src/itsdangerous/__init__.py"
+      }
+    },
+    {
+      "case_id": "e4-a0b511130d0a5f4a86fe",
+      "repository": "werkzeug",
+      "historical_sha": "e5e0da4bbf8082521739222f0c48361a09ba497e",
+      "target_sha": "63d4085e28ec449ca172f971f1757d8b766b83de",
+      "old_path": "werkzeug/testsuite/multipart/collect.py",
+      "old_symbol": "upload_file",
+      "target_path": "tests/multipart/test_collect.py",
+      "target_symbol": "Response",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "werkzeug/testsuite/multipart/collect.py",
+        "line": 52,
+        "snippet": "upload_file(request)",
+        "callee": "upload_file"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "Response",
+        "historical_commit": "e5e0da4bbf8082521739222f0c48361a09ba497e",
+        "target_commit": "63d4085e28ec449ca172f971f1757d8b766b83de",
+        "old_path": "werkzeug/testsuite/multipart/collect.py",
+        "target_path": "tests/multipart/test_collect.py"
+      }
+    },
+    {
+      "case_id": "e4-a0fd8f936aa85d21e371",
+      "repository": "flask",
+      "historical_sha": "1e5746bb2b0ca82d2bd77edf1f153fdcca70503f",
+      "target_sha": "5f009374fd28aba381f375391b70ac131926bd9d",
+      "old_path": "examples/flaskr/tests/test_flaskr.py",
+      "old_symbol": "logout",
+      "target_path": "examples/flaskr/tests/test_flaskr.py",
+      "target_symbol": "client.get",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "examples/flaskr/tests/test_flaskr.py",
+        "line": 56,
+        "snippet": "logout(client)",
+        "callee": "logout"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "client.get",
+        "historical_commit": "1e5746bb2b0ca82d2bd77edf1f153fdcca70503f",
+        "target_commit": "5f009374fd28aba381f375391b70ac131926bd9d",
+        "old_path": "examples/flaskr/tests/test_flaskr.py",
+        "target_path": "examples/flaskr/tests/test_flaskr.py"
+      }
+    },
+    {
+      "case_id": "e4-a4e7300a1adf7000beed",
+      "repository": "click",
+      "historical_sha": "cb5c21ee379ff33318dc32cda5483ed516b918f2",
+      "target_sha": "3faede8b430ef88f36d3efa513f5e4065a3f3a7e",
+      "old_path": "src/click/core.py",
+      "old_symbol": "batch",
+      "target_path": "src/click/core.py",
+      "target_symbol": "list",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "src/click/core.py",
+        "line": 2393,
+        "snippet": "batch(rv, self.nargs)",
+        "callee": "batch"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "list",
+        "historical_commit": "cb5c21ee379ff33318dc32cda5483ed516b918f2",
+        "target_commit": "3faede8b430ef88f36d3efa513f5e4065a3f3a7e",
+        "old_path": "src/click/core.py",
+        "target_path": "src/click/core.py"
+      }
+    },
+    {
+      "case_id": "e4-abb515633675d5fe12a5",
+      "repository": "requests",
+      "historical_sha": "e9fa2e2da3076e4f55f18b3f4a169c7b3916b272",
+      "target_sha": "d63e94f552ebf77ccf45d97e5863ac46500fa2c7",
+      "old_path": "requests/utils.py",
+      "old_symbol": "unquote_header_value",
+      "target_path": "src/requests/utils.py",
+      "target_symbol": "unquote_header_value",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "requests/utils.py",
+        "line": 396,
+        "snippet": "unquote_header_value(item[1:-1])",
+        "callee": "unquote_header_value"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "e9fa2e2da3076e4f55f18b3f4a169c7b3916b272",
+        "target_commit": "d63e94f552ebf77ccf45d97e5863ac46500fa2c7",
+        "old_path": "requests/utils.py",
+        "target_path": "src/requests/utils.py"
+      }
+    },
+    {
+      "case_id": "e4-b0732c37daa22fcf4734",
+      "repository": "requests",
+      "historical_sha": "1832e33753d5bd865eb1f9b240d478566edc1908",
+      "target_sha": "0bfbacd8b15ddb6e0c3bc86eb81d969ff4bcc0ae",
+      "old_path": "requests/packages/charade/hebrewprober.py",
+      "old_symbol": "HebrewProber",
+      "target_path": "requests/packages/chardet/hebrewprober.py",
+      "target_symbol": "HebrewProber",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "requests/packages/charade/sbcsgroupprober.py",
+        "line": 60,
+        "snippet": "HebrewProber()",
+        "callee": "HebrewProber"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R097",
+        "historical_commit": "1832e33753d5bd865eb1f9b240d478566edc1908",
+        "target_commit": "0bfbacd8b15ddb6e0c3bc86eb81d969ff4bcc0ae",
+        "old_path": "requests/packages/charade/hebrewprober.py",
+        "target_path": "requests/packages/chardet/hebrewprober.py"
+      }
+    },
+    {
+      "case_id": "e4-b2a060e1e2b6255fae22",
+      "repository": "dateutil",
+      "historical_sha": "b21555f3b6afd2a0c660293b21e19b32f1d4f50e",
+      "target_sha": "da9ecd07a257cb5d1c7bfa08459b1ccfcabe6d23",
+      "old_path": "dateutil/tz/tz.py",
+      "old_symbol": "tzstr",
+      "target_path": "src/dateutil/tz/tz.py",
+      "target_symbol": "tzstr",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "dateutil/tz/tz.py",
+        "line": 1665,
+        "snippet": "tzstr(name)",
+        "callee": "tzstr"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "b21555f3b6afd2a0c660293b21e19b32f1d4f50e",
+        "target_commit": "da9ecd07a257cb5d1c7bfa08459b1ccfcabe6d23",
+        "old_path": "dateutil/tz/tz.py",
+        "target_path": "src/dateutil/tz/tz.py"
+      }
+    },
+    {
+      "case_id": "e4-bfec061500df2bcee3e6",
+      "repository": "werkzeug",
+      "historical_sha": "60d92ef25e0f613633447deb20914703a6a3c362",
+      "target_sha": "c336a7e33422e08bb7bb0c8b856402a84076382e",
+      "old_path": "src/werkzeug/datastructures/accept_headers.py",
+      "old_symbol": "_normalize_mime",
+      "target_path": "src/werkzeug/datastructures/accept.py",
+      "target_symbol": "_mime_split_re.split",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "src/werkzeug/datastructures/accept_headers.py",
+        "line": 205,
+        "snippet": "_normalize_mime(value)",
+        "callee": "_normalize_mime"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "_mime_split_re.split",
+        "historical_commit": "60d92ef25e0f613633447deb20914703a6a3c362",
+        "target_commit": "c336a7e33422e08bb7bb0c8b856402a84076382e",
+        "old_path": "src/werkzeug/datastructures/accept_headers.py",
+        "target_path": "src/werkzeug/datastructures/accept.py"
+      }
+    },
+    {
+      "case_id": "e4-c5f08d4cc26ab54ffe66",
+      "repository": "click",
+      "historical_sha": "87f7a316f482d88d7ef45660da12cdcc5a5c14f6",
+      "target_sha": "b8a4486d52083981babc1642449420db6b09662e",
+      "old_path": "tests/test_types.py",
+      "old_symbol": "_symlinks_supported",
+      "target_path": "tests/test_types/test_Path.py",
+      "target_symbol": "_symlinks_supported",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "tests/test_types.py",
+        "line": 172,
+        "snippet": "_symlinks_supported()",
+        "callee": "_symlinks_supported"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R037",
+        "historical_commit": "87f7a316f482d88d7ef45660da12cdcc5a5c14f6",
+        "target_commit": "b8a4486d52083981babc1642449420db6b09662e",
+        "old_path": "tests/test_types.py",
+        "target_path": "tests/test_types/test_Path.py"
+      }
+    },
+    {
+      "case_id": "e4-c8cee9c888bb159fefbd",
+      "repository": "urllib3",
+      "historical_sha": "382ab32f23795c44faae83b4e8b18a16fb605a0a",
+      "target_sha": "691679f738ae098ce024aeae90cfdd8013b8e1e7",
+      "old_path": "src/urllib3/poolmanager.py",
+      "old_symbol": "proxy_from_url",
+      "target_path": "src/urllib3/poolmanager.py",
+      "target_symbol": "ProxyManager",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "test/with_dummyserver/test_proxy_poolmanager.py",
+        "line": 59,
+        "snippet": "proxy_from_url(self.proxy_url, ca_certs=DEFAULT_CA)",
+        "callee": "proxy_from_url"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "ProxyManager",
+        "historical_commit": "382ab32f23795c44faae83b4e8b18a16fb605a0a",
+        "target_commit": "691679f738ae098ce024aeae90cfdd8013b8e1e7",
+        "old_path": "src/urllib3/poolmanager.py",
+        "target_path": "src/urllib3/poolmanager.py"
+      }
+    },
+    {
+      "case_id": "e4-cb249f6a1d0434d263de",
+      "repository": "flask",
+      "historical_sha": "de555c82cefcb8bd61ab928481b595882c899958",
+      "target_sha": "8cf32bca519723c5d97f123127cdec81dba868f6",
+      "old_path": "examples/flaskr/tests/test_flaskr.py",
+      "old_symbol": "logout",
+      "target_path": "examples/flaskr/tests/test_flaskr.py",
+      "target_symbol": "client.get",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "examples/flaskr/tests/test_flaskr.py",
+        "line": 56,
+        "snippet": "logout(client)",
+        "callee": "logout"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "client.get",
+        "historical_commit": "de555c82cefcb8bd61ab928481b595882c899958",
+        "target_commit": "8cf32bca519723c5d97f123127cdec81dba868f6",
+        "old_path": "examples/flaskr/tests/test_flaskr.py",
+        "target_path": "examples/flaskr/tests/test_flaskr.py"
+      }
+    },
+    {
+      "case_id": "e4-cbe99cf239c2de62cea1",
+      "repository": "click",
+      "historical_sha": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+      "target_sha": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+      "old_path": "click/_bashcomplete.py",
+      "old_symbol": "get_user_autocompletions",
+      "target_path": "src/click/_bashcomplete.py",
+      "target_symbol": "get_user_autocompletions",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "click/_bashcomplete.py",
+        "line": 273,
+        "snippet": "get_user_autocompletions(ctx, all_args, incomplete, param)",
+        "callee": "get_user_autocompletions"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+        "target_commit": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+        "old_path": "click/_bashcomplete.py",
+        "target_path": "src/click/_bashcomplete.py"
+      }
+    },
+    {
+      "case_id": "e4-d31fc5085e46ed2d94bd",
+      "repository": "dateutil",
+      "historical_sha": "e22b413edd48235fe5dbf4e979fe7f5602f64991",
+      "target_sha": "aac0a119fbd247316157a0362c1d4eff21431bc3",
+      "old_path": "dateutil/tz.py",
+      "old_symbol": "tzstr",
+      "target_path": "dateutil/tz/tz.py",
+      "target_symbol": "tzstr",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "dateutil/tz.py",
+        "line": 961,
+        "snippet": "tzstr(name)",
+        "callee": "tzstr"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R099",
+        "historical_commit": "e22b413edd48235fe5dbf4e979fe7f5602f64991",
+        "target_commit": "aac0a119fbd247316157a0362c1d4eff21431bc3",
+        "old_path": "dateutil/tz.py",
+        "target_path": "dateutil/tz/tz.py"
+      }
+    },
+    {
+      "case_id": "e4-d37f092d37ccd1ebcc5a",
+      "repository": "jinja",
+      "historical_sha": "42d4a4e38083e40a57d2b0d806ab69bdfc77e400",
+      "target_sha": "eac9acb7aeabf6f3e0ed4cb876e200e5e72d0d0e",
+      "old_path": "src/jinja2/runtime.py",
+      "old_symbol": "_get_func",
+      "target_path": "src/jinja/runtime.py",
+      "target_symbol": "getattr",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "src/jinja2/runtime.py",
+        "line": 129,
+        "snippet": "_get_func(rv.resolve)",
+        "callee": "_get_func"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "getattr",
+        "historical_commit": "42d4a4e38083e40a57d2b0d806ab69bdfc77e400",
+        "target_commit": "eac9acb7aeabf6f3e0ed4cb876e200e5e72d0d0e",
+        "old_path": "src/jinja2/runtime.py",
+        "target_path": "src/jinja/runtime.py"
+      }
+    },
+    {
+      "case_id": "e4-d8a079a0e2bacf2af81e",
+      "repository": "packaging",
+      "historical_sha": "09026d3ede51145cb767d611933c420a433f7731",
+      "target_sha": "df5f9dcbbfe797bbf23691c370348b18531ad7bd",
+      "old_path": "packaging/_parser.py",
+      "old_symbol": "parse_marker",
+      "target_path": "src/packaging/_parser.py",
+      "target_symbol": "_parse_marker",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "packaging/markers.py",
+        "line": 192,
+        "snippet": "parse_marker(marker)",
+        "callee": "parse_marker"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "_parse_marker",
+        "historical_commit": "09026d3ede51145cb767d611933c420a433f7731",
+        "target_commit": "df5f9dcbbfe797bbf23691c370348b18531ad7bd",
+        "old_path": "packaging/_parser.py",
+        "target_path": "src/packaging/_parser.py"
+      }
+    },
+    {
+      "case_id": "e4-dc88bb6217cc49e07d55",
+      "repository": "dateutil",
+      "historical_sha": "b21555f3b6afd2a0c660293b21e19b32f1d4f50e",
+      "target_sha": "da9ecd07a257cb5d1c7bfa08459b1ccfcabe6d23",
+      "old_path": "dateutil/parser/_parser.py",
+      "old_symbol": "_parsetz",
+      "target_path": "src/dateutil/parser/_parser.py",
+      "target_symbol": "DEFAULTTZPARSER.parse",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "dateutil/test/test_internals.py",
+        "line": 60,
+        "snippet": "_parsetz('+05:00')",
+        "callee": "_parsetz"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "DEFAULTTZPARSER.parse",
+        "historical_commit": "b21555f3b6afd2a0c660293b21e19b32f1d4f50e",
+        "target_commit": "da9ecd07a257cb5d1c7bfa08459b1ccfcabe6d23",
+        "old_path": "dateutil/parser/_parser.py",
+        "target_path": "src/dateutil/parser/_parser.py"
+      }
+    },
+    {
+      "case_id": "e4-dd87e8d21016dfb60def",
+      "repository": "urllib3",
+      "historical_sha": "9e83eb9ca61d787aa87af0192242de70595b7cdc",
+      "target_sha": "3ed13276437eab7ddd534a3fb0048db7d73ab6d1",
+      "old_path": "urllib3/poolmanager.py",
+      "old_symbol": "proxy_from_url",
+      "target_path": "src/urllib3/poolmanager.py",
+      "target_symbol": "ProxyManager",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "test/with_dummyserver/test_proxy_poolmanager.py",
+        "line": 31,
+        "snippet": "proxy_from_url(self.proxy_url)",
+        "callee": "proxy_from_url"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "ProxyManager",
+        "historical_commit": "9e83eb9ca61d787aa87af0192242de70595b7cdc",
+        "target_commit": "3ed13276437eab7ddd534a3fb0048db7d73ab6d1",
+        "old_path": "urllib3/poolmanager.py",
+        "target_path": "src/urllib3/poolmanager.py"
+      }
+    },
+    {
+      "case_id": "e4-dd9571be851b23801387",
+      "repository": "jinja",
+      "historical_sha": "a9b06f4bd271de7f56347f602dd90b41c3db8327",
+      "target_sha": "1932ce3dc44e16394888cf04666d9b7a1795da76",
+      "old_path": "src/jinja2/runtime.py",
+      "old_symbol": "_get_func",
+      "target_path": "src/jinja2/runtime.py",
+      "target_symbol": "getattr",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "src/jinja2/runtime.py",
+        "line": 135,
+        "snippet": "_get_func(rv.resolve)",
+        "callee": "_get_func"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "getattr",
+        "historical_commit": "a9b06f4bd271de7f56347f602dd90b41c3db8327",
+        "target_commit": "1932ce3dc44e16394888cf04666d9b7a1795da76",
+        "old_path": "src/jinja2/runtime.py",
+        "target_path": "src/jinja2/runtime.py"
+      }
+    },
+    {
+      "case_id": "e4-dfc54bc70be52cd08314",
+      "repository": "click",
+      "historical_sha": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+      "target_sha": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+      "old_path": "click/_compat.py",
+      "old_symbol": "term_len",
+      "target_path": "src/click/_compat.py",
+      "target_symbol": "len",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "click/_termui_impl.py",
+        "line": 232,
+        "snippet": "term_len(line)",
+        "callee": "term_len"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "len",
+        "historical_commit": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+        "target_commit": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+        "old_path": "click/_compat.py",
+        "target_path": "src/click/_compat.py"
+      }
+    },
+    {
+      "case_id": "e4-e1f66507f33202b658a8",
+      "repository": "click",
+      "historical_sha": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+      "target_sha": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+      "old_path": "click/decorators.py",
+      "old_symbol": "group",
+      "target_path": "src/click/decorators.py",
+      "target_symbol": "group",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "click/core.py",
+        "line": 1280,
+        "snippet": "group(*args, **kwargs)",
+        "callee": "group"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+        "target_commit": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+        "old_path": "click/decorators.py",
+        "target_path": "src/click/decorators.py"
+      }
+    },
+    {
+      "case_id": "e4-e4b7f771221c71d088fd",
+      "repository": "werkzeug",
+      "historical_sha": "0f341ea8e5dfb00a6866cf4cbc798c126e063d84",
+      "target_sha": "adb0edd6bf25453f5239072682907c3053d4ef98",
+      "old_path": "werkzeug/middleware/lint.py",
+      "old_symbol": "GuardedWrite",
+      "target_path": "src/werkzeug/middleware/lint.py",
+      "target_symbol": "GuardedWrite",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "werkzeug/middleware/lint.py",
+        "line": 398,
+        "snippet": "GuardedWrite(start_response(status, headers, exc_info), chunks)",
+        "callee": "GuardedWrite"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "0f341ea8e5dfb00a6866cf4cbc798c126e063d84",
+        "target_commit": "adb0edd6bf25453f5239072682907c3053d4ef98",
+        "old_path": "werkzeug/middleware/lint.py",
+        "target_path": "src/werkzeug/middleware/lint.py"
+      }
+    },
+    {
+      "case_id": "e4-e7a09565e367ed728d38",
+      "repository": "packaging",
+      "historical_sha": "09026d3ede51145cb767d611933c420a433f7731",
+      "target_sha": "df5f9dcbbfe797bbf23691c370348b18531ad7bd",
+      "old_path": "packaging/_tokenizer.py",
+      "old_symbol": "ParserSyntaxError",
+      "target_path": "src/packaging/_tokenizer.py",
+      "target_symbol": "ParserSyntaxError",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "packaging/_tokenizer.py",
+        "line": 160,
+        "snippet": "ParserSyntaxError(\n            message,\n            source=self.source,\n            span=span,\n        )",
+        "callee": "ParserSyntaxError"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "09026d3ede51145cb767d611933c420a433f7731",
+        "target_commit": "df5f9dcbbfe797bbf23691c370348b18531ad7bd",
+        "old_path": "packaging/_tokenizer.py",
+        "target_path": "src/packaging/_tokenizer.py"
+      }
+    },
+    {
+      "case_id": "e4-e8e21a466f1456ba8a66",
+      "repository": "itsdangerous",
+      "historical_sha": "75bbbda0c7df241636a9157cf08ad850e0ffe020",
+      "target_sha": "d4950c0913f7f5695b5af299c55ba40a79195b98",
+      "old_path": "itsdangerous.py",
+      "old_symbol": "JSONWebSignatureSerializer",
+      "target_path": "src/itsdangerous/__init__.py",
+      "target_symbol": "JSONWebSignatureSerializer",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "tests.py",
+        "line": 274,
+        "snippet": "idmod.JSONWebSignatureSerializer('secret')",
+        "callee": "idmod.JSONWebSignatureSerializer"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "75bbbda0c7df241636a9157cf08ad850e0ffe020",
+        "target_commit": "d4950c0913f7f5695b5af299c55ba40a79195b98",
+        "old_path": "itsdangerous.py",
+        "target_path": "src/itsdangerous/__init__.py"
+      }
+    },
+    {
+      "case_id": "e4-f0d501daa676685477a1",
+      "repository": "click",
+      "historical_sha": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+      "target_sha": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+      "old_path": "click/exceptions.py",
+      "old_symbol": "Exit",
+      "target_path": "src/click/exceptions.py",
+      "target_symbol": "Exit",
+      "structural_event_type": "MOVE",
+      "historical_usage": {
+        "path": "click/core.py",
+        "line": 514,
+        "snippet": "Exit(code)",
+        "callee": "Exit"
+      },
+      "git_evidence": {
+        "evidence_source": "git_rename",
+        "provenance": "R100",
+        "historical_commit": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+        "target_commit": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+        "old_path": "click/exceptions.py",
+        "target_path": "src/click/exceptions.py"
+      }
+    },
+    {
+      "case_id": "e4-f763823c332b4acd958d",
+      "repository": "dateutil",
+      "historical_sha": "b21555f3b6afd2a0c660293b21e19b32f1d4f50e",
+      "target_sha": "da9ecd07a257cb5d1c7bfa08459b1ccfcabe6d23",
+      "old_path": "setup.py",
+      "old_symbol": "README",
+      "target_path": "setup.py",
+      "target_symbol": "README()",
+      "structural_event_type": "ALIAS",
+      "historical_usage": {
+        "path": "setup.py",
+        "line": 46,
+        "snippet": "README()",
+        "callee": "README"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "README()",
+        "historical_commit": "b21555f3b6afd2a0c660293b21e19b32f1d4f50e",
+        "target_commit": "da9ecd07a257cb5d1c7bfa08459b1ccfcabe6d23",
+        "old_path": "setup.py",
+        "target_path": "setup.py"
+      }
+    },
+    {
+      "case_id": "e4-fa033d912936b7fcbb05",
+      "repository": "click",
+      "historical_sha": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+      "target_sha": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+      "old_path": "click/_compat.py",
+      "old_symbol": "strip_ansi",
+      "target_path": "src/click/_compat.py",
+      "target_symbol": "_ansi_re.sub",
+      "structural_event_type": "WRAPPER",
+      "historical_usage": {
+        "path": "click/_compat.py",
+        "line": 726,
+        "snippet": "strip_ansi(x)",
+        "callee": "strip_ansi"
+      },
+      "git_evidence": {
+        "evidence_source": "target_forwarder",
+        "provenance": "_ansi_re.sub",
+        "historical_commit": "3d1dcc28e115507f1eafbdb75465223c5da58205",
+        "target_commit": "079f91a2396c5c9264f34f95894259b7b15eb89c",
+        "old_path": "click/_compat.py",
+        "target_path": "src/click/_compat.py"
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "case_id": "e4-54aa62df7581e194df4c",
+  "repository": "itsdangerous",
+  "historical": {
+    "sha": "75bbbda0c7df241636a9157cf08ad850e0ffe020",
+    "path": "itsdangerous.py",
+    "symbol": "constant_time_compare"
+  },
+  "target": {
+    "sha": "d4950c0913f7f5695b5af299c55ba40a79195b98",
+    "path": "src/itsdangerous/__init__.py",
+    "symbol": "getattr(hmac, 'compare_digest', constant_time_compare)"
+  },
+  "event_type": "ALIAS",
+  "historical_usage": {
+    "path": "itsdangerous.py",
+    "line": 249,
+    "snippet": "constant_time_compare(sig, self.get_signature(key, value))",
+    "callee": "constant_time_compare"
+  },
+  "git_evidence": {
+    "evidence_source": "target_forwarder",
+    "provenance": "getattr(hmac, 'compare_digest', constant_time_compare)",
+    "historical_commit": "75bbbda0c7df241636a9157cf08ad850e0ffe020",
+    "target_commit": "d4950c0913f7f5695b5af299c55ba40a79195b98",
+    "old_path": "itsdangerous.py",
+    "target_path": "src/itsdangerous/__init__.py"
+  }
+}
